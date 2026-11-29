@@ -6,7 +6,7 @@ A daily CEO decision game. Static site: plain HTML, CSS and JavaScript, plus one
 public/            ← the website (Cloudflare serves this folder)
   index.html       ← the game
   about.html, privacy.html
-  config.js        ← site URL, launch date, AdSense IDs
+  siteUrl: "https://playceodle.com",        ← site URL, launch date, AdSense IDs
   cases/           ← one JSON file per day, plus manifest.json (generated)
   ads.txt          ← fill in once AdSense approves you
 scripts/build.mjs  ← validates cases and writes cases/manifest.json
