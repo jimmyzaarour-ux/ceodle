@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CEOdle: the daily CEO decision game</title>
+<meta name="description" content="Step into a real CEO's shoes. Make three decisions from a famous business case, see what really happened, and share your score. A new case every day.">
+<meta property="og:title" content="CEOdle: the daily CEO decision game">
+<meta property="og:description" content="Three real decisions. One famous company. Can you beat the CEO?">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/config.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><a href="/">CEO<span>dle</span></a></div>
+    <div class="hmeta"><span id="caseNo"></span><span id="streak"></span></div>
+  </header>
+  <main id="app" class="wrap" style="gap:18px"><p class="loading">Loading today's case…</p></main>
+  <div class="ad-slot" id="ad-footer" hidden></div>
+  <footer>
+    <nav class="site"><a href="/about.html">About</a><a href="/privacy.html">Privacy</a></nav>
+    <p>A new real business case every day. Verdicts are hindsight calls based on public reporting, simplified for play. Not business or investment advice.</p>
+  </footer>
+</div>
+
+<script>
+const CFG = Object.assign({ siteUrl:"", launchDate:"2026-11-27", adsenseClient:"", adSlots:{} }, window.CEODLE_CONFIG||{});
+const MARK = ["🟥","🟨","🟩"], CLS=["r","y","g"], LETTERS=["A","B","C"];
+const VERDICT = ["Bad call in hindsight","Defensible, but not the best","Best call in hindsight"];
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+
+// Dates use the player's local calendar day, like Wordle.
+function localISO(d=new Date()){ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
+function dayNum(iso){ return Math.floor((Date.parse(iso)-Date.parse(CFG.launchDate))/86400000)+1; }
+
+const store = {
+  get(){ try{ return JSON.parse(localStorage.getItem("ceodle")||"{}"); }catch(e){ return {}; } },
+  set(v){ try{ localStorage.setItem("ceodle", JSON.stringify(v)); }catch(e){} }
+};
+
+let MANIFEST=[], TODAY=localISO(), C=null;
+let S = { date:null, num:0, picks:[], step:0, revealed:false, practice:false, encore:false };
+
+async function loadJSON(url){ const r=await fetch(url,{cache:"no-cache"}); if(!r.ok) throw new Error(r.status); return r.json(); }
+function pastCases(){ return MANIFEST.filter(m=>m.date<=TODAY); }
+
+async function startDaily(){
+  const num = Math.max(1, dayNum(TODAY));
+  let entry = MANIFEST.find(m=>m.date===TODAY), encore=false;
+  if(!entry){ const past=pastCases(); entry = past[(num-1)%past.length]; encore=true; }
+  await openCase(entry.date, {num, practice:false, encore});
+}
+async function openCase(date, opts){
+  $("#app").innerHTML = `<p class="loading">Loading case…</p>`;
+  C = await loadJSON(`/cases/${date}.json`);
+  S = { date, num:opts.num, picks:[], step:0, revealed:false, practice:opts.practice, encore:opts.encore };
+  if(!S.practice){
+    const r = (store.get().days||{})[TODAY];
+    if(r && r.date===date){
+      S.picks=r.picks.slice();
+      if(S.picks.length>=3) S.step=3; else if(S.picks.length){ S.step=S.picks.length-1; S.revealed=true; }
+    }
+  }
+  render(); window.scrollTo({top:0});
+}
+
+function persist(){
+  const db=store.get(); db.played=db.played||{};
+  if(S.picks.length===3) db.played[S.date]=true;
+  if(!S.practice){ db.days=db.days||{}; db.days[TODAY]={date:S.date, picks:S.picks}; }
+  store.set(db);
+}
+function streak(){
+  const db=store.get(); if(!db.days) return 0;
+  const done=iso=>db.days[iso] && db.days[iso].picks.length===3;
+  let d=new Date(); if(!done(localISO(d))) d.setDate(d.getDate()-1);
+  let s=0; while(done(localISO(d))){ s++; d.setDate(d.getDate()-1); }
+  return s;
+}
+const scoreOf = p=>p.reduce((a,k,i)=>a+C.decisions[i].options[k].verdict,0);
+const matchesOf = p=>p.reduce((a,k,i)=>a+(C.decisions[i].options[k].ceo?1:0),0);
+const ceoScore = ()=>C.decisions.reduce((a,d)=>a+d.options.find(o=>o.ceo).verdict,0);
+const rank = s=>s===6?"Hall of Fame CEO":s>=4?"The board is happy":s>=2?"On thin ice":"Fired by the board";
+
+function render(){
+  $("#caseNo").textContent = S.practice ? "Practice case" : `Case #${S.num}`;
+  const st=streak(); $("#streak").textContent = st?`Streak ${st}`:"";
+  const prog=[0,1,2].map(i=> i<S.picks.length ? `<i class="${CLS[C.decisions[i].options[S.picks[i]].verdict]}"></i>` : `<i class="${i===S.step?'now':''}"></i>`).join("");
+  let html = `
+  ${S.encore?`<p class="notice">Today's new case is on its way. Here's an encore from the archive.</p>`:""}
+  <section class="case">
+    <div class="tag">${esc(C.era)} · 3 decisions</div>
+    <h1>${esc(C.company)}</h1>
+    <p class="role">${esc(C.role)}</p>
+    <p class="brief">${esc(C.brief)}</p>
+  </section>
+  <div class="ticker">${C.ticker.map(t=>`<div><b>${esc(t.value)}</b><small>${esc(t.label)}</small></div>`).join("")}</div>
+  <div class="progress" aria-label="Progress">${prog}</div>`;
+  html += S.step<3 ? decisionHTML() : resultHTML();
+  if(S.step===0 && !S.picks.length) html += `<p class="how"><b>How to play:</b> make three calls as the person in charge. After each one you'll see what they actually did and how it turned out. 🟩 best call in hindsight, 🟨 defensible, 🟥 bad call. Sometimes the real CEO got it wrong, so you can beat them.</p>`;
+  $("#app").innerHTML = html;
+  bind(); ads();
+}
+
+function decisionHTML(){
+  const i=S.step, d=C.decisions[i], picked=S.revealed?S.picks[i]:null;
+  const opts=d.options.map((o,k)=>{
+    let cls="opt", badges="";
+    if(picked!==null){
+      cls += (k===picked||o.ceo) ? ` v${o.verdict}` : " dim";
+      const b=[];
+      if(k===picked) b.push(`<span class="badge you">Your call</span>`);
+      if(o.ceo) b.push(`<span class="badge ceo">What they did</span>`);
+      if(k===picked||o.ceo) b.push(`<span class="badge b${o.verdict}">${MARK[o.verdict]} ${["Bad","Defensible","Best"][o.verdict]}</span>`);
+      badges=`<div class="badges">${b.join("")}</div>`;
+    }
+    return `<button class="${cls}" data-k="${k}" ${picked!==null?"disabled":""} id="opt-${i}-${k}"><span class="k">${LETTERS[k]}</span><span>${esc(o.text)}${badges}</span></button>`;
+  }).join("");
+  let rev="";
+  if(picked!==null){
+    const o=d.options[picked];
+    rev=`<div class="reveal">
+      <div class="verdict" style="color:var(--${["bad","ok","good"][o.verdict]})">${MARK[o.verdict]} ${VERDICT[o.verdict]}${o.ceo?" · You matched the CEO":""}</div>
+      <p>${esc(d.reveal)}</p>
+      <button class="btn" id="next">${i<2?"Next decision":"See your results"}</button>
+    </div>`;
+  }
+  return `<article class="memo">
+    <div class="memo-head"><span class="tag">Decision ${i+1} of 3</span><span class="tag">${esc(d.year)}</span></div>
+    <h2>${esc(d.title)}</h2>
+    <p>${esc(d.context)}</p>
+    <div class="opts" role="group" aria-label="Your options">${opts}</div>
+    ${rev}
+  </article>`;
+}
+
+function shareText(){
+  const grid=S.picks.map((k,i)=>MARK[C.decisions[i].options[k].verdict]).join("");
+  return `CEOdle ${S.practice?"practice":"#"+S.num} · ${C.company}\n${grid} ${scoreOf(S.picks)}/6\nMatched the real CEO ${matchesOf(S.picks)}/3${CFG.siteUrl?"\n"+CFG.siteUrl:""}`;
+}
+
+function resultHTML(){
+  const s=scoreOf(S.picks), m=matchesOf(S.picks), cs=ceoScore();
+  const grid=S.picks.map((k,i)=>MARK[C.decisions[i].options[k].verdict]).join("");
+  const vs = s>cs?"You beat the real CEO.":s===cs?"You tied the real CEO.":"The real CEO did better.";
+  const played=store.get().played||{};
+  const chips=pastCases().slice().reverse().filter(x=>x.date!==S.date).slice(0,30)
+    .map(x=>`<button class="chip ${played[x.date]?'done':''}" data-date="${x.date}">${esc(x.company)}${played[x.date]?" ✓":""}</button>`).join("");
+  return `<article class="memo result">
+    <div class="memo-head"><span class="tag">Board review</span><span class="tag">${esc(C.era)}</span></div>
+    <div class="grid" aria-label="Your three results">${grid}</div>
+    <div class="score">${s}<small>/6 · ${rank(s)}</small></div>
+    <div class="stats">
+      <div><b>${m}/3</b><small>matched the CEO</small></div>
+      <div><b>${cs}/6</b><small>real CEO's score</small></div>
+      <div><b>${streak()}</b><small>day streak</small></div>
+    </div>
+    <p><b>${vs}</b> ${esc(C.epilogue)}</p>
+    <pre class="share" id="shareBox">${esc(shareText())}</pre>
+    <div class="row"><button class="btn" id="share">Copy result</button>${S.practice?`<button class="btn ghost" id="today">Back to today's case</button>`:""}</div>
+    <div class="toast" id="toast" aria-live="polite"></div>
+    ${S.practice?"":`<p class="how" id="countdown"></p>`}
+    <div><div class="tag">Sources</div><ul class="sources">${(C.sources||[]).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join("")}</ul></div>
+  </article>
+  <div class="ad-slot" id="ad-afterResult" hidden></div>
+  ${chips?`<section class="memo"><h3>Play past cases</h3><p class="how">Past cases don't count toward your streak.</p><div class="archive">${chips}</div></section>`:""}`;
+}
+
+function bind(){
+  document.querySelectorAll(".opt:not([disabled])").forEach(b=>b.onclick=()=>{
+    S.picks[S.step]=+b.dataset.k; S.revealed=true; persist(); render();
+    const n=$("#next"); if(n) n.focus({preventScroll:true});
+  });
+  const n=$("#next"); if(n) n.onclick=()=>{ S.step++; S.revealed=false; render(); window.scrollTo({top:0,behavior:"smooth"}); };
+  const sh=$("#share"); if(sh) sh.onclick=()=>{
+    const ok=()=>{$("#toast").textContent="Copied. Paste it into LinkedIn, X or a group chat.";};
+    const fail=()=>{ const r=document.createRange(); r.selectNodeContents($("#shareBox")); const sel=getSelection(); sel.removeAllRanges(); sel.addRange(r); $("#toast").textContent="Text selected. Copy it to share."; };
+    try{ navigator.clipboard.writeText(shareText()).then(ok,fail); }catch(e){ fail(); }
+  };
+  document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>openCase(b.dataset.date,{num:dayNum(b.dataset.date),practice:true,encore:false}));
+  const t=$("#today"); if(t) t.onclick=()=>startDaily();
+  tick();
+}
+
+let timer;
+function tick(){
+  clearInterval(timer); const el=$("#countdown"); if(!el) return;
+  const f=()=>{ const n=new Date(), next=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1), ms=next-n;
+    if(localISO()!==TODAY){ location.reload(); return; }
+    el.textContent=`Next case in ${Math.floor(ms/3600000)}h ${String(Math.floor(ms%3600000/60000)).padStart(2,"0")}m ${String(Math.floor(ms%60000/1000)).padStart(2,"0")}s`; };
+  f(); timer=setInterval(f,1000);
+}
+
+// Ads: off until adsenseClient and slot IDs are set in config.js.
+let adsLoaded=false;
+function ads(){
+  if(!CFG.adsenseClient) return;
+  if(!adsLoaded){ const s=document.createElement("script"); s.async=true; s.crossOrigin="anonymous";
+    s.src=`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(CFG.adsenseClient)}`; document.head.appendChild(s); adsLoaded=true; }
+  for(const [name,slot] of Object.entries(CFG.adSlots||{})){
+    const el=document.getElementById("ad-"+name); if(!el||!slot||el.dataset.filled) continue;
+    el.hidden=false; el.dataset.filled="1";
+    el.innerHTML=`<ins class="adsbygoogle" data-ad-client="${esc(CFG.adsenseClient)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
+    try{ (window.adsbygoogle=window.adsbygoogle||[]).push({}); }catch(e){}
+  }
+}
+
+(async()=>{
+  try{ MANIFEST = await loadJSON("/cases/manifest.json"); if(!pastCases().length) throw new Error("no cases"); await startDaily(); }
+  catch(e){ $("#app").innerHTML=`<p class="loading">Today's case couldn't load. Check your connection and refresh the page.</p>`; }
+})();
+</script>
+</body>
+</html>

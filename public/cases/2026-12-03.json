@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "company": "Marvel",
+  "era": "1998–2012",
+  "role": "You're running Marvel Entertainment as it comes out of bankruptcy.",
+  "brief": "Marvel owns thousands of famous characters but almost no money. Hollywood studios want your heroes, and you can't afford to make movies yourself.",
+  "ticker": [
+    {
+      "value": "1996",
+      "label": "bankruptcy filing"
+    },
+    {
+      "value": "~5,000",
+      "label": "characters"
+    },
+    {
+      "value": "$0",
+      "label": "film studio"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1998",
+      "title": "You need cash now",
+      "context": "Studios are offering money for film rights to your best-known characters.",
+      "options": [
+        {
+          "text": "Sell the whole company to a Hollywood studio.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "License characters like Spider-Man and the X-Men to studios for upfront fees and a small share.",
+          "verdict": 1,
+          "ceo": true
+        },
+        {
+          "text": "Borrow to make your own film, even though you have no studio experience.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Marvel licensed Spider-Man to Sony and the X-Men to Fox. It kept the company alive, but Marvel's share of the films' billions at the box office was small."
+    },
+    {
+      "year": "2005",
+      "title": "A risky bet",
+      "context": "Licensing has proven your characters can be big hits. A bank will lend you $525M if you put the film rights to 10 characters up as collateral.",
+      "options": [
+        {
+          "text": "Take the loan and make your own movies. If they flop, the bank gets the characters.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep licensing to studios. It's safe money.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell rights to your remaining characters while prices are high.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Marvel took the $525M from Merrill Lynch. The deal turned Marvel from a licensing company into a film studio."
+    },
+    {
+      "year": "2008",
+      "title": "How to build a film slate",
+      "context": "Your first self-made film is Iron Man, a second-tier hero, starring an actor many consider a risk.",
+      "options": [
+        {
+          "text": "Plan every film as part of one connected universe, with teasers that build to a team-up movie.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Make stand-alone films, each in its own director's style.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Make only sequels to whichever film becomes a hit.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Iron Man (2008) ended with Nick Fury mentioning \"the Avengers Initiative.\" Four years later, The Avengers (2012) grossed about $1.5B worldwide."
+    }
+  ],
+  "epilogue": "Disney bought Marvel for about $4 billion in 2009. The Marvel Cinematic Universe went on to gross more than $30 billion at the box office.",
+  "sources": [
+    {
+      "title": "Wikipedia: Marvel Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Marvel_Entertainment"
+    }
+  ]
+}

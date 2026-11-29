@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-29",
+  "company": "Johnson & Johnson",
+  "era": "1982–1986",
+  "role": "You're James Burke, chairman of Johnson & Johnson, maker of Tylenol.",
+  "brief": "Tylenol is America's best-selling pain reliever. Then, in September 1982, seven people in the Chicago area die after taking Extra-Strength Tylenol capsules laced with cyanide.",
+  "ticker": [
+    {
+      "value": "~37%",
+      "label": "Tylenol share of pain-relief market"
+    },
+    {
+      "value": "7",
+      "label": "deaths in Chicago area"
+    },
+    {
+      "value": "~1/5",
+      "label": "of J&J profits from Tylenol"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1982",
+      "title": "The poisonings",
+      "context": "Investigators believe someone tampered with bottles on store shelves in Chicago, not at your factories. A national recall would cost about $100M.",
+      "options": [
+        {
+          "text": "Recall only the affected batches in the Chicago area and cooperate with police.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pull every Tylenol capsule in the US, around 31 million bottles, stop all advertising and warn the public.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Say little publicly. It wasn't your fault, and talking about it will spread panic.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "After first recalling specific batches, J&J pulled about 31 million bottles nationwide. Tylenol's market share fell from about 37% to about 7%, but the public saw a company that put safety first."
+    },
+    {
+      "year": "1982",
+      "title": "The comeback",
+      "context": "Experts say the Tylenol brand is dead. One advertising executive predicts no one will ever sell a product under that name again.",
+      "options": [
+        {
+          "text": "Retire the Tylenol name and relaunch under a new brand.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Bring Tylenol back with new triple-sealed, tamper-resistant packaging, coupons and a big sales push to doctors.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Bring Tylenol back in the same bottle with a large ad campaign.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Tylenol returned in November 1982 in the industry's first triple-sealed package. Within about a year it had won back most of its market share. New federal tampering rules soon followed."
+    },
+    {
+      "year": "1986",
+      "title": "It happens again",
+      "context": "A woman in New York dies after taking a poisoned Tylenol capsule, despite the new seals.",
+      "options": [
+        {
+          "text": "Stop selling capsules altogether and switch customers to solid caplets.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Add even more seals to the capsule packaging.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pull Tylenol only in the New York area.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "J&J stopped selling over-the-counter capsules entirely, at a cost reported at about $150M, and promoted caplets instead. Tylenol stayed the market leader."
+    }
+  ],
+  "epilogue": "The Tylenol response is still taught as the textbook example of crisis management. The poisoner was never caught.",
+  "sources": [
+    {
+      "title": "Wikipedia: Chicago Tylenol murders",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
+    }
+  ]
+}

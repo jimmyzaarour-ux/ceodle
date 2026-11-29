@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-05",
+  "company": "Kodak",
+  "era": "1975–2012",
+  "role": "You're on Kodak's leadership team, running the world's dominant photography company.",
+  "brief": "Kodak sells most of the film in America and makes huge profits on every roll. Then one of your own engineers builds the first digital camera.",
+  "ticker": [
+    {
+      "value": "~90%",
+      "label": "US film market share"
+    },
+    {
+      "value": "1975",
+      "label": "first digital camera"
+    },
+    {
+      "value": "~145K",
+      "label": "employees at peak"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1975",
+      "title": "The digital prototype",
+      "context": "Engineer Steve Sasson shows you a toaster-sized camera that stores images electronically. It could one day replace film.",
+      "options": [
+        {
+          "text": "Keep it in the lab. Digital would hurt the film business, which earns huge margins.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Build a digital business now, even if it eats into film sales.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Patent it and license the technology to other companies.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Kodak patented the invention but held back from pushing digital, to protect film. It later earned billions from digital camera patents, but others built the market."
+    },
+    {
+      "year": "2001",
+      "title": "Online photo sharing",
+      "context": "People are starting to share photos online. You buy Ofoto, a photo-sharing website.",
+      "options": [
+        {
+          "text": "Use Ofoto mainly to get people to order prints.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Turn it into a place where people share photos with friends.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Sell Ofoto. Websites aren't your business.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Kodak used Ofoto, renamed Kodak Gallery, mainly to sell prints. In 2012 it sold the site to Shutterfly for about $24M. That same year Facebook bought Instagram for $1B."
+    },
+    {
+      "year": "2006",
+      "title": "Film is collapsing",
+      "context": "Digital cameras and then phones are destroying film sales. You need a new core business.",
+      "options": [
+        {
+          "text": "Bet on consumer inkjet printers, selling cheaper ink than rivals.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Use your chemistry know-how to move into new markets, such as medical, materials and industrial imaging.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Keep defending film and cut costs to match falling sales.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Kodak bet on home printers, and that bet lost money. Rival Fujifilm moved its chemistry into healthcare, materials and cosmetics, and did well. Kodak filed for bankruptcy in January 2012."
+    }
+  ],
+  "epilogue": "Kodak came out of bankruptcy in 2013 as a much smaller commercial printing company. Its story is the classic warning about protecting a profitable product from your own innovation.",
+  "sources": [
+    {
+      "title": "Wikipedia: Kodak",
+      "url": "https://en.wikipedia.org/wiki/Kodak"
+    }
+  ]
+}

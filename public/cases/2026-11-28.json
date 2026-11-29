@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-28",
+  "company": "Apple",
+  "era": "1997–2001",
+  "role": "You're Steve Jobs, back at the company you co-founded, now close to collapse.",
+  "brief": "Apple has dozens of confusing Mac models, falling market share, and has just lost about $1 billion in a year. Many think it is months from failure.",
+  "ticker": [
+    {
+      "value": "$1.04B",
+      "label": "net loss, FY1997"
+    },
+    {
+      "value": "~3%",
+      "label": "US PC market share"
+    },
+    {
+      "value": "Dozens",
+      "label": "of product models"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1997",
+      "title": "You need cash and credibility",
+      "context": "Developers are leaving the Mac. There is talk Microsoft might stop making Office for Mac.",
+      "options": [
+        {
+          "text": "Take a $150M investment from Microsoft, your biggest rival, in exchange for a 5-year Office for Mac commitment and settling patent fights.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep fighting Microsoft in court over patents. Apple needs to win on principle.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Raise money through bank loans and keep Microsoft at arm's length.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Jobs announced the Microsoft deal in August 1997. The crowd at Macworld booed. But it kept Office on the Mac and told the world Apple would survive."
+    },
+    {
+      "year": "1997",
+      "title": "The product lineup is a mess",
+      "context": "Retailers and customers can't tell the Macs apart. Clone makers are licensing Mac OS and stealing your sales.",
+      "options": [
+        {
+          "text": "License Mac OS to more clone makers to grow the platform.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Cut prices across the line to win back market share.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Cut the lineup to four computers (consumer and pro, desktop and laptop), kill the Newton and end the clone deals.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Jobs drew a simple 2-by-2 grid and cut nearly everything else. The Newton was killed in 1998 and the clone program ended. The iMac launched in 1998, and Apple posted a $309M profit that fiscal year."
+    },
+    {
+      "year": "2001",
+      "title": "How should people buy a Mac?",
+      "context": "Big-box stores bury Macs among Windows PCs, and salespeople can't explain them. Gateway is closing its own stores.",
+      "options": [
+        {
+          "text": "Open Apple-owned stores in busy malls, designed around trying the products.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Pay big-box chains for better shelf space and trained staff.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell only online, like Dell.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "The first Apple Stores opened in May 2001 while critics predicted they would flop. Apple retail became one of the fastest retailers ever to reach $1 billion in annual sales."
+    }
+  ],
+  "epilogue": "The iPod (2001), iPhone (2007) and iPad (2010) followed. In 2018 Apple became the first US company worth $1 trillion.",
+  "sources": [
+    {
+      "title": "Wikipedia: Apple Inc.",
+      "url": "https://en.wikipedia.org/wiki/Apple_Inc."
+    }
+  ]
+}

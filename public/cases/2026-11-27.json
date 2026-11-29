@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-27",
+  "company": "Netflix",
+  "era": "2000–2011",
+  "role": "You're Reed Hastings, co-founder and CEO of a DVD-by-mail startup.",
+  "brief": "The dot-com bubble has burst. You have a few hundred thousand subscribers, you're losing money, and investors have stopped writing checks.",
+  "ticker": [
+    {
+      "value": "~300K",
+      "label": "subscribers, 2000"
+    },
+    {
+      "value": "$57M",
+      "label": "net loss, 2000"
+    },
+    {
+      "value": "$5B+",
+      "label": "Blockbuster revenue"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2000",
+      "title": "Cash is running out",
+      "context": "Blockbuster dominates video rental. You need a lifeline or a path to profit.",
+      "options": [
+        {
+          "text": "Pitch Blockbuster on buying you for $50M and letting you run its online business.",
+          "verdict": 1,
+          "ceo": true
+        },
+        {
+          "text": "Lay off staff, cut costs hard and push the DVD subscription toward profit on its own.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Drop DVDs and pivot to internet video now, before anyone else does.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Hastings made the pitch. Blockbuster said no. Netflix then cut about a third of its staff in 2001, went public in 2002 and turned its first annual profit in 2003. The rejection was the best thing that happened to Netflix. Streaming in 2000 would have failed on dial-up internet."
+    },
+    {
+      "year": "2007",
+      "title": "Streaming is finally possible",
+      "context": "Broadband is spreading. You can stream about 1,000 titles, a tiny fraction of your DVD catalog.",
+      "options": [
+        {
+          "text": "Charge a separate monthly fee for streaming so it pays for itself.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Wait a few years until the streaming catalog is big enough to impress.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Include streaming free with every DVD plan, as a perk.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Netflix launched \"Watch Now\" in January 2007 as a free add-on. It got millions of members used to streaming at no extra cost, which built the habit long before the catalog was good."
+    },
+    {
+      "year": "2011",
+      "title": "Content costs are exploding",
+      "context": "Streaming is the future and DVDs are shrinking, but studios want far more money for licenses.",
+      "options": [
+        {
+          "text": "Keep one brand and website, add a streaming-only plan and phase price changes in slowly.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Split the company in two: separate prices (about 60% more for both) and spin DVDs into a new brand, Qwikster, with its own website.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Keep the $9.99 bundle and absorb the higher costs.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Netflix raised prices for customers on both plans by about 60% and announced Qwikster. Customers revolted. Netflix killed Qwikster about three weeks later, lost roughly 800,000 US subscribers in a quarter, and its stock fell about 75%."
+    }
+  ],
+  "epilogue": "Netflix recovered by betting on original shows like House of Cards (2013). By early 2025 it had passed 300 million paid memberships. Blockbuster filed for bankruptcy in 2010.",
+  "sources": [
+    {
+      "title": "Wikipedia: Netflix",
+      "url": "https://en.wikipedia.org/wiki/Netflix"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-02",
+  "company": "LEGO",
+  "era": "2004–2008",
+  "role": "You're Jørgen Vig Knudstorp, a 35-year-old former McKinsey consultant just named CEO of LEGO.",
+  "brief": "LEGO tried to become a lifestyle brand with theme parks, clothes, video games and TV shows. Now it is losing heavy money and is close to running out of cash.",
+  "ticker": [
+    {
+      "value": "~12,900",
+      "label": "unique brick pieces"
+    },
+    {
+      "value": "DKK 1.8B",
+      "label": "loss, 2004"
+    },
+    {
+      "value": "4",
+      "label": "Legoland parks"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2004",
+      "title": "Too complex",
+      "context": "Designers have created thousands of special pieces. Each new mold is expensive, and most sets lose money.",
+      "options": [
+        {
+          "text": "Diversify further into media and lifestyle products to find new growth.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Cut prices to move more sets.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Cut the number of unique pieces sharply and refocus on the core brick.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "LEGO cut its unique components from about 12,900 to about 7,000 and made every new set prove it could make money."
+    },
+    {
+      "year": "2005",
+      "title": "What to do with the parks",
+      "context": "The Legoland theme parks are popular but tie up lots of cash and management time.",
+      "options": [
+        {
+          "text": "Sell a majority stake in the parks to focus on making toys.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep the parks. They are a showcase for the brand.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell the whole company to a bigger toy maker.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "LEGO sold 70% of the Legoland parks to private equity firm Blackstone in 2005. The parks later became part of Merlin Entertainments."
+    },
+    {
+      "year": "2008",
+      "title": "The adult fans",
+      "context": "Adult fans are building huge creations online and even hacking your Mindstorms robotics kit.",
+      "options": [
+        {
+          "text": "Protect your intellectual property and keep fans at a distance.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Welcome them in: let fans propose sets, and feature their best ideas as products.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Focus marketing only on kids under 10.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "LEGO launched a fan-submission site in 2008 (later LEGO Ideas). Fan-designed sets went into stores, and the company started treating adult fans as a core market."
+    }
+  ],
+  "epilogue": "The LEGO Movie arrived in 2014, and that year LEGO passed Mattel to become the world's biggest toy company by revenue.",
+  "sources": [
+    {
+      "title": "Wikipedia: The Lego Group",
+      "url": "https://en.wikipedia.org/wiki/The_Lego_Group"
+    }
+  ]
+}

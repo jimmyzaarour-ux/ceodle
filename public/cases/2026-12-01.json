@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-01",
+  "company": "Domino's",
+  "era": "2009–2015",
+  "role": "You're running Domino's Pizza in the middle of the Great Recession.",
+  "brief": "Domino's is known for fast, cheap delivery, not taste. In consumer taste surveys it ranks at or near the bottom. Sales are flat and the stock has crashed.",
+  "ticker": [
+    {
+      "value": "<$5",
+      "label": "stock price, late 2008"
+    },
+    {
+      "value": "Last",
+      "label": "in taste rankings"
+    },
+    {
+      "value": "~9,000",
+      "label": "stores worldwide"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2009",
+      "title": "The pizza isn't good",
+      "context": "Research shows customers think your crust tastes like cardboard and your sauce like ketchup.",
+      "options": [
+        {
+          "text": "Keep the recipe and compete harder on price and delivery speed.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Tweak the sauce and leave the rest alone.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Rebuild the pizza from scratch: new crust, new sauce, new cheese.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Domino's spent about 18 months reworking its recipe from the crust up, a big risk for a 50-year-old brand."
+    },
+    {
+      "year": "2009",
+      "title": "How do you launch it?",
+      "context": "You have a new pizza, but customers already have a low opinion of the brand.",
+      "options": [
+        {
+          "text": "Run ads that show real focus groups trashing the old pizza and admit it was bad.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Quietly change the recipe and call it \"new and improved\".",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Hire a celebrity to front a big campaign.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "The \"Pizza Turnaround\" campaign launched in December 2009 with customers calling the old pizza terrible. US same-store sales jumped about 14% in the first quarter of 2010, a record for a big fast-food chain."
+    },
+    {
+      "year": "2012",
+      "title": "Where to invest next",
+      "context": "Online ordering is growing and smartphones are taking off.",
+      "options": [
+        {
+          "text": "Spend on building more stores faster.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Act like a tech company: build your own ordering apps and invest heavily in digital.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Let third-party delivery apps handle online orders for you.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Domino's built on its 2008 Pizza Tracker and kept adding new ways to order: apps, smart TVs, smartwatches, even tweeting a pizza emoji (2015). Within a few years, more than half its US sales came through digital channels."
+    }
+  ],
+  "epilogue": "Domino's stock went from under $5 in 2008 to more than $500 at its 2021 peak, one of the best-performing stocks of that period.",
+  "sources": [
+    {
+      "title": "Wikipedia: Domino's",
+      "url": "https://en.wikipedia.org/wiki/Domino%27s"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-04",
+  "company": "Microsoft",
+  "era": "2014–2018",
+  "role": "You're Satya Nadella, newly named the third CEO in Microsoft's history.",
+  "brief": "Microsoft missed mobile. The iPhone and Android dominate, Windows is losing relevance, and the stock has been flat for over a decade.",
+  "ticker": [
+    {
+      "value": "~3%",
+      "label": "smartphone share"
+    },
+    {
+      "value": "$7.2B",
+      "label": "Nokia phone deal"
+    },
+    {
+      "value": "14 yrs",
+      "label": "of a flat stock"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2014",
+      "title": "Office and the iPad",
+      "context": "Office is your crown jewel. Keeping it off the iPad is supposed to help sell Windows tablets.",
+      "options": [
+        {
+          "text": "Keep Office exclusive to Windows to protect the platform.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Release Office for iPad and Android, as part of a subscription.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Give Office away free everywhere to win back users.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Office for iPad launched in March 2014, weeks into Nadella's tenure. It was a clear signal that Microsoft would now serve customers on any device."
+    },
+    {
+      "year": "2015",
+      "title": "The Nokia phone business",
+      "context": "Your predecessor bought Nokia's phone unit. Windows Phone is still stuck at a tiny share.",
+      "options": [
+        {
+          "text": "Spend more on marketing to make Windows Phone a strong third platform.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Write down most of the deal, cut thousands of jobs and largely exit phones.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Switch your phones to Android.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "In July 2015 Microsoft took a $7.6B write-down on the Nokia business and cut about 7,800 jobs, then shifted its focus to cloud services."
+    },
+    {
+      "year": "2018",
+      "title": "Winning developers",
+      "context": "Developers increasingly build on Linux and open source, often on tools Microsoft doesn't own. GitHub is for sale.",
+      "options": [
+        {
+          "text": "Buy GitHub for $7.5B and keep it open to every platform.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Build your own competing code platform.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Invest in Windows-only developer tools.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Microsoft bought GitHub for $7.5B in stock in 2018 and kept it independent. GitHub later became the home of Copilot, one of the first big AI coding products."
+    }
+  ],
+  "epilogue": "Microsoft passed $1 trillion in market value in 2019 and $3 trillion in 2024, driven by its Azure cloud and AI.",
+  "sources": [
+    {
+      "title": "Wikipedia: Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Microsoft"
+    }
+  ]
+}
