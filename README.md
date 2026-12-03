@@ -6,7 +6,7 @@ A daily CEO decision game. Static site: plain HTML, CSS and JavaScript, plus one
 public/            ← the website (Cloudflare serves this folder)
   index.html       ← the game
   about.html, privacy.html
-  siteUrl: "https://playceodle.com",        ← site URL, launch date, AdSense IDs
+  siteUrl: "https://playceodle.com",        ← site URL, launch date, X profile link
   cases/           ← one JSON file per day, plus manifest.json (generated)
   ads.txt          ← fill in once AdSense approves you
 scripts/build.mjs  ← validates cases and writes cases/manifest.json
@@ -42,8 +42,8 @@ Cases are scheduled ahead as dated files. A weekly Claude scheduled task researc
 Google AdSense usually wants a custom domain, a privacy policy (included), an about page (included), real original content and some traffic history before approving a site.
 
 1. Apply at adsense.google.com with your domain.
-2. When approved, put your publisher ID (`ca-pub-…`) and ad unit IDs into `public/config.js`, and the line Google gives you into `public/ads.txt`.
+2. When approved, the ad code needs to be added back to `public/index.html` (it was removed in the design refresh; ask Claude to re-add the slots). Put the line Google gives you into `public/ads.txt`.
 3. Replace `CONTACT_EMAIL_HERE` in `public/privacy.html`.
 4. If you have visitors in the EU/UK, turn on Google's consent message (AdSense → Privacy & messaging) before serving ads there.
 
-Ad slots appear after the result card and above the footer. They stay hidden until configured.
+The site currently shows no ads.

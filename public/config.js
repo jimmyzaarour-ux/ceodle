@@ -4,8 +4,6 @@ window.CEODLE_CONFIG = {
   siteUrl: "https://playceodle.com",
   // The date of case #1. Don't change this after launch or case numbers will shift.
   launchDate: "2026-11-27",
-  // Google AdSense. Leave blank until AdSense approves the site.
-  // adsenseClient looks like "ca-pub-1234567890123456"; slots are the numeric ad unit IDs.
-  adsenseClient: "",
-  adSlots: { afterResult: "", footer: "" }
+  // Your X (Twitter) profile, shown on the About page. e.g. "https://x.com/yourhandle". Leave blank to hide the link.
+  xUrl: ""
 };
