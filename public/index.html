@@ -33,16 +33,16 @@
 <dialog class="modal" id="howModal" aria-labelledby="howTitle">
   <div class="modal-body">
     <div><div class="tag">Welcome</div><h2 id="howTitle">Can you out-decide a real CEO?</h2></div>
-    <p class="lede">Every day, a real leader at a real turning point. You make the calls. Then you find out what happened.</p>
+    <p class="lede">One case per day. A real leader at a real turning point. You make the calls, then find out what happened.</p>
     <ol class="steps">
       <li><span class="n">1</span><span><b>Read the case</b><span class="d">You're the person in charge, with only what they knew at the time.</span></span></li>
       <li><span class="n">2</span><span><b>Make three decisions</b><span class="d">Pick one of three options each time. No take-backs.</span></span></li>
       <li><span class="n">3</span><span><b>See what really happened</b><span class="d">Each call gets a hindsight verdict, plus what the CEO actually did.</span></span></li>
     </ol>
     <div class="legend" aria-label="Scoring">
-      <div class="g"><b>🟩</b>Best call<br>2 pts</div>
-      <div class="y"><b>🟨</b>Defensible<br>1 pt</div>
-      <div class="r"><b>🟥</b>Bad call<br>0 pts</div>
+      <div class="g"><b>✅ 🟩</b>Best call<br>2 pts</div>
+      <div class="y"><b>👌 🟨</b>Defensible<br>1 pt</div>
+      <div class="r"><b>❌ 🟥</b>Bad call<br>0 pts</div>
     </div>
     <p class="how">Score out of 6. Real CEOs don't always get it right, so you can beat them.</p>
     <button class="btn" id="howClose">Start playing</button>
@@ -52,7 +52,7 @@
 
 <script>
 const CFG = Object.assign({ siteUrl:"", launchDate:"2026-11-27" }, window.CEODLE_CONFIG||{});
-const MARK = ["🟥","🟨","🟩"], CLS=["r","y","g"], LETTERS=["A","B","C"];
+const MARK = ["🟥","🟨","🟩"], ICON = ["❌","👌","✅"], CLS=["r","y","g"], LETTERS=["A","B","C"];
 const VERDICT = ["Bad call in hindsight","Defensible, but not the best","Best call in hindsight"];
 const $ = s=>document.querySelector(s);
 const esc = s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
@@ -141,16 +141,16 @@ function decisionHTML(){
       const b=[];
       if(k===picked) b.push(`<span class="badge you">Your call</span>`);
       if(o.ceo) b.push(`<span class="badge ceo">What they did</span>`);
-      if(k===picked||o.ceo) b.push(`<span class="badge b${o.verdict}">${MARK[o.verdict]} ${["Bad","Defensible","Best"][o.verdict]}</span>`);
+      if(k===picked||o.ceo) b.push(`<span class="badge b${o.verdict}">${ICON[o.verdict]} ${["Bad","Defensible","Best"][o.verdict]}</span>`);
       badges=`<div class="badges">${b.join("")}</div>`;
     }
-    return `<button class="${cls}" data-k="${k}" ${picked!==null?"disabled":""} id="opt-${i}-${k}"><span class="k">${LETTERS[k]}</span><span>${esc(o.text)}${badges}</span></button>`;
+    return `<button class="${cls}" data-k="${k}" ${picked!==null?"disabled":""} id="opt-${i}-${k}"><span class="k">${picked!==null&&(k===picked||o.ceo)?ICON[o.verdict]:LETTERS[k]}</span><span>${esc(o.text)}${badges}</span></button>`;
   }).join("");
   let rev="";
   if(picked!==null){
     const o=d.options[picked];
     rev=`<div class="reveal">
-      <div class="verdict" style="color:var(--${["bad","ok","good"][o.verdict]})">${MARK[o.verdict]} ${VERDICT[o.verdict]}${o.ceo?" · You matched the CEO":""}</div>
+      <div class="verdict" style="color:var(--${["bad","ok","good"][o.verdict]})">${ICON[o.verdict]} ${VERDICT[o.verdict]}${o.ceo?" · You matched the CEO":""}</div>
       <p>${esc(d.reveal)}</p>
     </div>
     <button class="btn" id="next">${i<2?"Next decision →":"See your results →"}</button>`;
@@ -220,7 +220,7 @@ function copyResult(sel){
 function showEnd(){
   const s=scoreOf(S.picks), m=matchesOf(S.picks), cs=ceoScore();
   const lines=C.decisions.map((d,i)=>{ const o=d.options[S.picks[i]];
-    return `<li><span class="m">${MARK[o.verdict]}</span><span>${esc(d.title)}<small>${["Bad call","Defensible","Best call"][o.verdict]}${o.ceo?" · same as the real CEO":""}</small></span></li>`; }).join("");
+    return `<li><span class="m">${ICON[o.verdict]}</span><span>${esc(d.title)}<small>${["Bad call","Defensible","Best call"][o.verdict]}${o.ceo?" · same as the real CEO":""}</small></span></li>`; }).join("");
   const note = s===6 ? "A perfect board review. Every call was the best one available." :
     m===3 ? "You thought exactly like the real CEO on every decision." :
     s>cs ? `You out-scored the real ${esc(C.company)} CEO, ${s} to ${cs}.` :
