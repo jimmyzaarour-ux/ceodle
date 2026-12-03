@@ -5,9 +5,18 @@
   "role": "You're Alan Mulally, just hired from Boeing as president and CEO of Ford Motor Company.",
   "brief": "It's September 2006. Ford is heading for the biggest loss in its history, its labor costs are high, and it owns a stable of European luxury brands. You have a turnaround plan, but no money to pay for it.",
   "ticker": [
-    { "value": "$12.7B", "label": "net loss, 2006" },
-    { "value": "$76/hr", "label": "UAW labor cost" },
-    { "value": "4", "label": "European luxury brands owned" }
+    {
+      "value": "$12.7B",
+      "label": "net loss, 2006"
+    },
+    {
+      "value": "$76/hr",
+      "label": "UAW labor cost"
+    },
+    {
+      "value": "4",
+      "label": "European luxury brands owned"
+    }
   ],
   "decisions": [
     {
@@ -15,9 +24,21 @@
       "title": "Paying for the turnaround",
       "context": "Closing plants, cutting jobs and building new cars will take years and billions. Banks will lend a lot, but only if you pledge almost everything Ford owns, even its trademarks.",
       "options": [
-        { "text": "Borrow only as needed. Cut costs first and go back to the banks if things get worse.", "verdict": 0, "ceo": false },
-        { "text": "Borrow as much as you can now, pledging factories, subsidiaries and even the blue oval logo.", "verdict": 2, "ceo": true },
-        { "text": "Sell new shares to raise money, even though it dilutes the Ford family and other owners.", "verdict": 1, "ceo": false }
+        {
+          "text": "Borrow only as needed. Cut costs first and go back to the banks if things get worse.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Borrow as much as you can now, pledging factories, subsidiaries and even the blue oval logo.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Sell new shares to raise money, even though it dilutes the Ford family and other owners.",
+          "verdict": 1,
+          "ceo": false
+        }
       ],
       "reveal": "Mulally led Ford in borrowing $23.6 billion by mortgaging nearly all its assets, including the blue oval logo. He said the money was a cushion against a recession or other surprise. It came just in time: Ford's losses from 2006 through 2008 topped $30 billion."
     },
@@ -26,9 +47,21 @@
       "title": "The luxury brands",
       "context": "Ford owns Aston Martin, Jaguar, Land Rover and Volvo. They carry prestige, but they take money and attention from the core Ford brand, which needs new cars badly.",
       "options": [
-        { "text": "Keep them all. Luxury cars earn fat margins, and the brands will pay off once you fix them.", "verdict": 0, "ceo": false },
-        { "text": "Sell Aston Martin, the smallest, but keep Jaguar, Land Rover and Volvo as your premium group.", "verdict": 1, "ceo": false },
-        { "text": "Sell them, even at a loss, and put everything into one global Ford brand.", "verdict": 2, "ceo": true }
+        {
+          "text": "Keep them all. Luxury cars earn fat margins, and the brands will pay off once you fix them.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Sell Aston Martin, the smallest, but keep Jaguar, Land Rover and Volvo as your premium group.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell them, even at a loss, and put everything into one global Ford brand.",
+          "verdict": 2,
+          "ceo": true
+        }
       ],
       "reveal": "Ford sold a controlling stake in Aston Martin in 2007 for $848 million. Jaguar and Land Rover went to India's Tata Motors in 2008 for $2.3 billion, less than Ford had paid for them. Mulally said he had no regrets. Volvo, the last of the European luxury brands, went to China's Geely for $1.8 billion in 2010. The cash and focus went into the Ford brand under a plan called One Ford."
     },
@@ -37,18 +70,50 @@
       "title": "The bailout",
       "context": "The financial crisis has crushed car sales. GM and Chrysler are asking Washington for emergency loans. You are called to Congress alongside their bosses. Ford still has its 2006 loan to lean on.",
       "options": [
-        { "text": "Don't take government loans. Live off the 2006 cushion, but support loans for GM and Chrysler.", "verdict": 2, "ceo": true },
-        { "text": "Take the government money too. No one knows how deep this crisis goes.", "verdict": 1, "ceo": false },
-        { "text": "Oppose loans for rivals. If GM and Chrysler fail, Ford can win their customers.", "verdict": 0, "ceo": false }
+        {
+          "text": "Don't take government loans. Live off the 2006 cushion, but support loans for GM and Chrysler.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Take the government money too. No one knows how deep this crisis goes.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Oppose loans for rivals. If GM and Chrysler fail, Ford can win their customers.",
+          "verdict": 0,
+          "ceo": false
+        }
       ],
       "reveal": "Ford never took government loans, unlike GM and Chrysler, which both later went bankrupt. Mulally testified in favor of their loans and offered to cut his own salary to $1. Ford posted a $2.7 billion profit in 2009 and $6.6 billion in 2010, its best in more than a decade. That year it also cut its automotive debt by $14.5 billion."
     }
   ],
   "epilogue": "Ford was the only one of Detroit's big three automakers to come through the crisis without government loans or bankruptcy. Mulally stayed until July 2014, when he retired and handed the job to Mark Fields.",
   "sources": [
-    { "title": "Wikipedia: Alan Mulally", "url": "https://en.wikipedia.org/wiki/Alan_Mulally" },
-    { "title": "CNBC: Ford sells majority stake in Aston Martin for $848 million", "url": "https://www.cnbc.com/2007/03/12/ford-sells-majority-stake-in-aston-martin-for-848-million.html" },
-    { "title": "Cars.com: Ford sells Volvo to Chinese automaker", "url": "https://www.cars.com/articles/2010/03/ford-sells-volvo-to-chinese-automaker" },
-    { "title": "CBS News: Ford 2010 profit highest in decade as sales rise", "url": "https://www.cbsnews.com/news/ford-2010-profit-highest-in-decade-as-sales-rise" }
-  ]
+    {
+      "title": "Wikipedia: Alan Mulally",
+      "url": "https://en.wikipedia.org/wiki/Alan_Mulally"
+    },
+    {
+      "title": "CNBC: Ford sells majority stake in Aston Martin for $848 million",
+      "url": "https://www.cnbc.com/2007/03/12/ford-sells-majority-stake-in-aston-martin-for-848-million.html"
+    },
+    {
+      "title": "Cars.com: Ford sells Volvo to Chinese automaker",
+      "url": "https://www.cars.com/articles/2010/03/ford-sells-volvo-to-chinese-automaker"
+    },
+    {
+      "title": "CBS News: Ford 2010 profit highest in decade as sales rise",
+      "url": "https://www.cbsnews.com/news/ford-2010-profit-highest-in-decade-as-sales-rise"
+    }
+  ],
+  "takeaways": {
+    "summary": "Mulally prepared for the worst before it came: raise cash early, focus on one brand, and stay out of the government rescue.",
+    "points": [
+      "Raise money when you can, not when you must.",
+      "Focus can mean selling good brands to fund your core.",
+      "A cushion built early buys you choices when the crisis hits."
+    ]
+  }
 }

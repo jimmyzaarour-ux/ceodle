@@ -95,5 +95,13 @@
       "title": "Wikipedia: Chicago Tylenol murders",
       "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
     }
-  ]
+  ],
+  "takeaways": {
+    "summary": "J&J put public safety ahead of short-term sales, then rebuilt trust with visible changes rather than promises.",
+    "points": [
+      "In a crisis, act fast and over-correct on safety, even when it is expensive.",
+      "Rebuild trust with a real change, like new packaging, not just advertising.",
+      "When the problem returns, remove its cause for good instead of patching it."
+    ]
+  }
 }

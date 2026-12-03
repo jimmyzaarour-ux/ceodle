@@ -5,9 +5,18 @@
   "role": "You're Roberto Goizueta, chairman and CEO of The Coca-Cola Company, the maker of the world's best-selling soft drink.",
   "brief": "Coke is still the best-selling soft drink, but its lead over Pepsi in the US has shrunk for 15 straight years. Pepsi's \"Pepsi Challenge\" ads show people picking Pepsi in blind taste tests, and your own tests say the same.",
   "ticker": [
-    { "value": "99 years", "label": "since the formula changed" },
-    { "value": "~200,000", "label": "people in taste tests" },
-    { "value": "15 years", "label": "of a shrinking lead" }
+    {
+      "value": "99 years",
+      "label": "since the formula changed"
+    },
+    {
+      "value": "~200,000",
+      "label": "people in taste tests"
+    },
+    {
+      "value": "15 years",
+      "label": "of a shrinking lead"
+    }
   ],
   "decisions": [
     {
@@ -15,9 +24,21 @@
       "title": "A sweeter formula wins the tests",
       "context": "Your chemists have a sweeter recipe. In taste tests with nearly 200,000 consumers it beats both Pepsi and today's Coke. The tests measured taste, not how people feel about the brand.",
       "options": [
-        { "text": "Launch the new taste as a separate drink next to regular Coke and see which one people buy.", "verdict": 2, "ceo": false },
-        { "text": "Replace the original formula with the new one. If it tastes better, go all in.", "verdict": 0, "ceo": true },
-        { "text": "Keep the recipe. Fight Pepsi with bigger ads, better deals and wider distribution.", "verdict": 1, "ceo": false }
+        {
+          "text": "Launch the new taste as a separate drink next to regular Coke and see which one people buy.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Replace the original formula with the new one. If it tastes better, go all in.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Keep the recipe. Fight Pepsi with bigger ads, better deals and wider distribution.",
+          "verdict": 1,
+          "ceo": false
+        }
       ],
       "reveal": "On April 23, 1985, Goizueta announced in New York that the new formula would replace the original, the first change in 99 years. The old recipe went into a bank vault. The taste tests had missed one thing: people's emotional bond with the original Coke."
     },
@@ -26,9 +47,21 @@
       "title": "The backlash",
       "context": "Your hotline now gets about 1,500 calls a day, up from 400. Protest groups like Old Cola Drinkers of America have sprung up. People are hoarding the old Coke, and Pepsi is mocking you in ads.",
       "options": [
-        { "text": "Hold firm. Backlash to change usually fades, and the tests show people prefer the new taste.", "verdict": 0, "ceo": false },
-        { "text": "Admit defeat fully: pull the new formula off shelves and go back to the old Coke only.", "verdict": 1, "ceo": false },
-        { "text": "Bring back the original formula under a new name, and keep selling the new one too.", "verdict": 2, "ceo": true }
+        {
+          "text": "Hold firm. Backlash to change usually fades, and the tests show people prefer the new taste.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Admit defeat fully: pull the new formula off shelves and go back to the old Coke only.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Bring back the original formula under a new name, and keep selling the new one too.",
+          "verdict": 2,
+          "ceo": true
+        }
       ],
       "reveal": "On July 11, 1985, 79 days after the launch, the company announced the original formula would return as \"Coca-Cola Classic.\" The hotline got 31,600 calls in the next two days. The reversal was huge news, and the episode ended up boosting the Coca-Cola brand."
     },
@@ -37,17 +70,46 @@
       "title": "Two Cokes on the shelf",
       "context": "You now sell both Coca-Cola Classic and the new formula. You have to decide how hard to back each one, and for how long.",
       "options": [
-        { "text": "Keep both, give each its own ad campaign, and let sales decide which one leads.", "verdict": 2, "ceo": true },
-        { "text": "Keep pushing the new formula as your flagship and treat Classic as a niche product.", "verdict": 0, "ceo": false },
-        { "text": "Quietly drop the new formula within a few months to end the confusion.", "verdict": 1, "ceo": false }
+        {
+          "text": "Keep both, give each its own ad campaign, and let sales decide which one leads.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep pushing the new formula as your flagship and treat Classic as a niche product.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Quietly drop the new formula within a few months to end the confusion.",
+          "verdict": 1,
+          "ceo": false
+        }
       ],
       "reveal": "Coca-Cola backed both drinks with separate campaigns. Classic quickly outsold the new formula and, by the end of 1985, was ahead of Pepsi too. The new Coke fell to about 3% of the market. It was renamed Coke II in 1990 and dropped in 2002."
     }
   ],
   "epilogue": "New Coke is remembered as one of the biggest marketing blunders ever, yet Coca-Cola came out of it with a stronger brand. Goizueta later framed it as proof the company would take risks to build value. The lesson: taste tests can't measure what a brand means to people.",
   "sources": [
-    { "title": "The Coca-Cola Company: New Coke, the most memorable marketing blunder ever?", "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever" },
-    { "title": "History.com: Why Coca-Cola's 'New Coke' Flopped", "url": "https://www.history.com/news/why-coca-cola-new-coke-flopped" },
-    { "title": "Wikipedia: New Coke", "url": "https://en.wikipedia.org/wiki/New_Coke" }
-  ]
+    {
+      "title": "The Coca-Cola Company: New Coke, the most memorable marketing blunder ever?",
+      "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+    },
+    {
+      "title": "History.com: Why Coca-Cola's 'New Coke' Flopped",
+      "url": "https://www.history.com/news/why-coca-cola-new-coke-flopped"
+    },
+    {
+      "title": "Wikipedia: New Coke",
+      "url": "https://en.wikipedia.org/wiki/New_Coke"
+    }
+  ],
+  "takeaways": {
+    "summary": "Taste tests said the new formula won, but customers cared about more than taste. Coke fixed the mistake in 79 days and let sales decide.",
+    "points": [
+      "Tests measure what you ask; emotional ties are hard to test.",
+      "Admit a mistake fast and fix it in public.",
+      "When unsure, offer both and let the market decide."
+    ]
+  }
 }

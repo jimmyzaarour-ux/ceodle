@@ -5,9 +5,18 @@
   "role": "You're Brian Chesky, co-founder and CEO of Airbnb, the home-sharing company preparing to go public.",
   "brief": "It's spring 2020. Airbnb was getting ready for a stock market debut when COVID-19 shut down global travel. Guests are cancelling en masse, bookings have collapsed, and you expect this year's revenue to be less than half of last year's.",
   "ticker": [
-    { "value": "~80%", "label": "business drop in 8 weeks" },
-    { "value": "7,500", "label": "employees before cuts" },
-    { "value": "$674M", "label": "net loss in 2019" }
+    {
+      "value": "~80%",
+      "label": "business drop in 8 weeks"
+    },
+    {
+      "value": "7,500",
+      "label": "employees before cuts"
+    },
+    {
+      "value": "$674M",
+      "label": "net loss in 2019"
+    }
   ],
   "decisions": [
     {
@@ -15,9 +24,21 @@
       "title": "Cash is draining fast",
       "context": "Cancellations have wiped out bookings, and you've promised hosts payouts to soften the blow. Investment firms will lend or invest, but on tough terms during a crisis.",
       "options": [
-        { "text": "Raise about $2B right away: half as new shares at a lower valuation, half as expensive debt.", "verdict": 2, "ceo": true },
-        { "text": "Turn down costly money. Live on the cash you have and wait for travel to come back.", "verdict": 0, "ceo": false },
-        { "text": "Raise a smaller amount now, only enough for a few months, to avoid diluting shareholders.", "verdict": 1, "ceo": false }
+        {
+          "text": "Raise about $2B right away: half as new shares at a lower valuation, half as expensive debt.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Turn down costly money. Live on the cash you have and wait for travel to come back.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Raise a smaller amount now, only enough for a few months, to avoid diluting shareholders.",
+          "verdict": 1,
+          "ceo": false
+        }
       ],
       "reveal": "Airbnb raised $2 billion from Silver Lake and Sixth Street Partners: $1 billion in equity at an $18 billion valuation and $1 billion in debt at 9% to 11.5% interest. It was costly, but it meant Airbnb would not run out of money while travel stayed frozen."
     },
@@ -26,9 +47,21 @@
       "title": "Cutting the company down to size",
       "context": "Even with new cash, the company is built for a travel boom that isn't coming this year. Besides homes and experiences, you've been investing in hotels, luxury rentals, transportation and film production.",
       "options": [
-        { "text": "Avoid layoffs. Freeze hiring, cut executive pay and trim budgets evenly across every team.", "verdict": 1, "ceo": false },
-        { "text": "Make small cuts in every team so all projects survive and are ready when travel returns.", "verdict": 0, "ceo": false },
-        { "text": "Cut about a quarter of staff, pause side bets like transportation, and refocus on everyday hosts.", "verdict": 2, "ceo": true }
+        {
+          "text": "Avoid layoffs. Freeze hiring, cut executive pay and trim budgets evenly across every team.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Make small cuts in every team so all projects survive and are ready when travel returns.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Cut about a quarter of staff, pause side bets like transportation, and refocus on everyday hosts.",
+          "verdict": 2,
+          "ceo": true
+        }
       ],
       "reveal": "On May 5, Chesky told staff that nearly 1,900 people, about 25% of the company, would leave. Airbnb paused Transportation and Airbnb Studios and scaled back Hotels and Lux. US staff got 14 weeks of pay plus a week per year worked, a year of health coverage, and could keep their laptops."
     },
@@ -37,18 +70,50 @@
       "title": "When to go public",
       "context": "Travel has changed shape. In July, bookings within 50 miles of guests' homes were up 31% on a year earlier, and stays of 28+ nights grew again from May. Long trips are still down by half. Airbnb has been profitable some quarters but never a full year.",
       "options": [
-        { "text": "Wait until 2021, when vaccines may bring back long-distance travel and a cleaner story.", "verdict": 1, "ceo": false },
-        { "text": "File for an IPO now and sell investors on local trips and longer stays.", "verdict": 2, "ceo": true },
-        { "text": "Merge with a blank-check company (SPAC), a faster route to listing that's popular this year.", "verdict": 1, "ceo": false }
+        {
+          "text": "Wait until 2021, when vaccines may bring back long-distance travel and a cleaner story.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "File for an IPO now and sell investors on local trips and longer stays.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Merge with a blank-check company (SPAC), a faster route to listing that's popular this year.",
+          "verdict": 1,
+          "ceo": false
+        }
       ],
       "reveal": "Airbnb filed in November and priced its IPO at $68 a share. It began trading on Nasdaq on December 10, 2020, opened at $146 and closed at $144.71, worth about $86.5 billion. The IPO raised $3.5 billion. Airbnb still lost about $697 million in the first nine months of 2020."
     }
   ],
   "epilogue": "In eight months Airbnb went from raising emergency money at an $18 billion valuation to a market value of about $86.5 billion. Fast cash, a painful but humane layoff and a sharper focus on its core hosts helped it come out of the crisis stronger.",
   "sources": [
-    { "title": "Airbnb Newsroom: A Message from Co-Founder and CEO Brian Chesky", "url": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky/" },
-    { "title": "CNBC: Airbnb skyrockets 112% in public market debut", "url": "https://www.cnbc.com/2020/12/10/airbnb-ipo-abnb-starts-trading-on-the-nasdaq.html" },
-    { "title": "TechCrunch: 5 questions from Airbnb's IPO filing", "url": "https://techcrunch.com/2020/11/17/5-questions-from-airbnbs-ipo-filing/" },
-    { "title": "Wikipedia: Airbnb", "url": "https://en.wikipedia.org/wiki/Airbnb" }
-  ]
+    {
+      "title": "Airbnb Newsroom: A Message from Co-Founder and CEO Brian Chesky",
+      "url": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky/"
+    },
+    {
+      "title": "CNBC: Airbnb skyrockets 112% in public market debut",
+      "url": "https://www.cnbc.com/2020/12/10/airbnb-ipo-abnb-starts-trading-on-the-nasdaq.html"
+    },
+    {
+      "title": "TechCrunch: 5 questions from Airbnb's IPO filing",
+      "url": "https://techcrunch.com/2020/11/17/5-questions-from-airbnbs-ipo-filing/"
+    },
+    {
+      "title": "Wikipedia: Airbnb",
+      "url": "https://en.wikipedia.org/wiki/Airbnb"
+    }
+  ],
+  "takeaways": {
+    "summary": "Airbnb acted early and decisively in a crisis: raise cash, cut deep, refocus, then go public with a story investors believed.",
+    "points": [
+      "In a crisis, secure cash first, even if it's expensive.",
+      "Cut once and deeply, and treat people well, instead of cutting a little at a time.",
+      "Refocus on your core and tell a story the market can believe."
+    ]
+  }
 }

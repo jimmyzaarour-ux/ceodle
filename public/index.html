@@ -190,6 +190,7 @@ function resultHTML(){
       <div class="bar ceo"><span>Real CEO</span><span class="track"><span class="fill" style="width:${cs/6*100}%"></span></span><b>${cs}</b></div>
     </div>
     <p><b>${vsLine(s,cs)}</b> ${esc(C.epilogue)}</p>
+    ${C.takeaways?`<div class="take"><div class="tag">Case summary</div><p>${esc(C.takeaways.summary)}</p><div class="tag">Decision-making takeaways</div><ul>${C.takeaways.points.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
     <pre class="share" id="shareBox">${esc(shareText())}</pre>
     <div class="row"><button class="btn" id="share">Copy result</button><a class="btn x" id="shareX" href="${xLink()}" target="_blank" rel="noopener">Post on X</a></div>
     ${S.practice?`<div class="row"><button class="btn ghost" id="today">Back to today's case</button></div>`:""}

@@ -107,5 +107,13 @@
       "title": "A Letter a Day: Andy Grove and Gordon Moore (1986)",
       "url": "https://aletteraday.substack.com/p/letter-15-intel-1986?open=false"
     }
-  ]
+  ],
+  "takeaways": {
+    "summary": "Intel exited the business that made it famous, put everything behind one new chip, and kept investing in R&D through its worst years.",
+    "points": [
+      "Be willing to leave the business that made you if the numbers say it's over.",
+      "Keep control of your crown jewels, like making the 386 only in its own factories.",
+      "In a downturn, cut costs but protect the spending that builds your future."
+    ]
+  }
 }

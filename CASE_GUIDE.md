@@ -56,10 +56,20 @@ Plain, short sentences a busy reader can follow on a phone. Write in the second 
     }
   ],
   "epilogue": "How the story ended. (≤450 chars)",
+  "takeaways": {
+    "summary": "1–2 sentences on how the three decisions fit together, in plain words. (≤300 chars)",
+    "points": [
+      "A decision-making lesson, not a company fact. (≤140 chars)",
+      "Second lesson.",
+      "Third lesson."
+    ]
+  },
   "sources": [
     { "title": "Publication: article title", "url": "https://..." }
   ]
 }
 ```
 
-Rules the build checks: exactly 3 ticker items (value ≤14 chars), exactly 3 decisions, exactly 3 options each, exactly one `"ceo": true` per decision, at least one verdict of 1 or 2 per decision, at least one https source, and `date` must match the file name.
+Takeaways: shown on the results page after the epilogue. The summary must only restate facts already in the case. Each of the 3 points is a short, general lesson about decision-making (for example "Fix the core before chasing growth."), written so a reader could use it in their own work. Don't just repeat the outcome.
+
+Rules the build checks: exactly 3 ticker items (value ≤14 chars), exactly 3 decisions, exactly 3 options each, exactly one `"ceo": true` per decision, at least one verdict of 1 or 2 per decision, at least one https source, and `date` must match the file name. If `takeaways` is present it must have a summary and exactly 3 points (a missing `takeaways` only prints a note, but always include it).

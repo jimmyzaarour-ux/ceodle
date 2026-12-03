@@ -5,9 +5,18 @@
   "role": "You're Satoru Iwata, the new president of Nintendo and the first in its history from outside the founding Yamauchi family.",
   "brief": "Nintendo's GameCube is selling far below plan, trailing Sony's PlayStation 2 by a huge margin. Sony and Microsoft compete on ever more powerful hardware. You think games have become too focused on hardcore players, and that most people have stopped playing.",
   "ticker": [
-    { "value": "~22M", "label": "GameCube consoles sold, lifetime" },
-    { "value": "155M", "label": "PlayStation 2 consoles sold" },
-    { "value": "May 2002", "label": "you take over as president" }
+    {
+      "value": "~22M",
+      "label": "GameCube consoles sold, lifetime"
+    },
+    {
+      "value": "155M",
+      "label": "PlayStation 2 consoles sold"
+    },
+    {
+      "value": "May 2002",
+      "label": "you take over as president"
+    }
   ],
   "decisions": [
     {
@@ -15,9 +24,21 @@
       "title": "The next handheld",
       "context": "Sony is preparing the PSP, a handheld that will compete head-on with yours. Your engineers have a stranger idea: a clamshell with two screens, one of them a touchscreen you tap with a stylus.",
       "options": [
-        { "text": "Back the two-screen touch device. It's a new kind of machine that could invite new kinds of games.", "verdict": 2, "ceo": true },
-        { "text": "Match Sony with a powerful handheld that can show off near-console graphics and play movies.", "verdict": 1, "ceo": false },
-        { "text": "Stick with the proven Game Boy formula and release a faster, cheaper successor.", "verdict": 0, "ceo": false }
+        {
+          "text": "Back the two-screen touch device. It's a new kind of machine that could invite new kinds of games.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Match Sony with a powerful handheld that can show off near-console graphics and play movies.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Stick with the proven Game Boy formula and release a faster, cheaper successor.",
+          "verdict": 0,
+          "ceo": false
+        }
       ],
       "reveal": "Iwata backed the dual-screen design, which he called a completely different concept from existing game devices. The Nintendo DS launched in North America in November 2004 at $149.99. Counting its later DS Lite and DSi models, it sold about 154 million units. It stayed Nintendo's best-selling console until the Switch passed it in 2025."
     },
@@ -26,9 +47,21 @@
       "title": "Who are the games for?",
       "context": "The DS is out. You believe game makers focus too much on dedicated players, and that the industry has hit a dead end by serving only them while many people never play at all.",
       "options": [
-        { "text": "Pour money into big-budget sequels for dedicated fans, so the DS wins the head-to-head fight with the PSP.", "verdict": 0, "ceo": false },
-        { "text": "Bring Nintendo's classic console hits to the DS. They are safe, proven sellers with loyal fans.", "verdict": 1, "ceo": false },
-        { "text": "Back unusual games for people who don't play games, like a daily brain-training quiz and a virtual puppy.", "verdict": 2, "ceo": true }
+        {
+          "text": "Pour money into big-budget sequels for dedicated fans, so the DS wins the head-to-head fight with the PSP.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Bring Nintendo's classic console hits to the DS. They are safe, proven sellers with loyal fans.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Back unusual games for people who don't play games, like a daily brain-training quiz and a virtual puppy.",
+          "verdict": 2,
+          "ceo": true
+        }
       ],
       "reveal": "Nintendo bet on games for non-gamers. Brain Age came out in May 2005, and the series sold over 30 million copies by December 2008. In 2006 Nintendo said 44% of DS owners were female, and most Nintendogs players were women. The slimmer DS Lite, launched in 2006, was so popular that it ran short in stores through 2006 and 2007."
     },
@@ -37,18 +70,50 @@
       "title": "The home console",
       "context": "Sony and Microsoft are building more powerful machines, the PS3 and Xbox 360. Your next console, code-named Revolution, needs a direction. Matching their power would cost a lot and lead straight into the fight the GameCube lost.",
       "options": [
-        { "text": "Build the most powerful console you can, to win back serious gamers and the big outside game studios.", "verdict": 1, "ceo": false },
-        { "text": "Skip the power race. Make a cheaper, less powerful console with a motion controller anyone can pick up.", "verdict": 2, "ceo": true },
-        { "text": "Leave home consoles and put everything into handhelds, where Nintendo is already winning.", "verdict": 0, "ceo": false }
+        {
+          "text": "Build the most powerful console you can, to win back serious gamers and the big outside game studios.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Skip the power race. Make a cheaper, less powerful console with a motion controller anyone can pick up.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Leave home consoles and put everything into handhelds, where Nintendo is already winning.",
+          "verdict": 0,
+          "ceo": false
+        }
       ],
       "reveal": "Nintendo decided early not to compete on power. The Wii, built around a motion-sensing remote, launched in North America in November 2006 at $249.99. Its pack-in game, Wii Sports, sold about 83 million copies. The Wii ran short in stores for its first year, passed Xbox 360 sales by September 2007, and reportedly made a profit on each unit sold. It sold about 101.6 million consoles."
     }
   ],
   "epilogue": "The DS and Wii lifted Nintendo to record results: about ¥1.8 trillion in sales and ¥279 billion in profit in fiscal 2009, and the Wii helped nearly double its stock price. The magic faded fast. The follow-up Wii U sold poorly, and in 2012 Nintendo posted its first operating loss in over 30 years.",
   "sources": [
-    { "title": "Wikipedia: Satoru Iwata", "url": "https://en.wikipedia.org/wiki/Satoru_Iwata" },
-    { "title": "Wikipedia: Wii", "url": "https://en.wikipedia.org/wiki/Wii" },
-    { "title": "Wikipedia: Nintendo DS", "url": "https://en.wikipedia.org/wiki/Nintendo_DS" },
-    { "title": "Wikipedia: GameCube", "url": "https://en.wikipedia.org/wiki/GameCube" }
-  ]
+    {
+      "title": "Wikipedia: Satoru Iwata",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Iwata"
+    },
+    {
+      "title": "Wikipedia: Wii",
+      "url": "https://en.wikipedia.org/wiki/Wii"
+    },
+    {
+      "title": "Wikipedia: Nintendo DS",
+      "url": "https://en.wikipedia.org/wiki/Nintendo_DS"
+    },
+    {
+      "title": "Wikipedia: GameCube",
+      "url": "https://en.wikipedia.org/wiki/GameCube"
+    }
+  ],
+  "takeaways": {
+    "summary": "Iwata won by changing who Nintendo's games were for instead of racing rivals on power.",
+    "points": [
+      "Don't fight rivals on their strengths; change the game.",
+      "Widening the market can beat winning over the same fans.",
+      "Cheaper and simpler can beat more powerful."
+    ]
+  }
 }

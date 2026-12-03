@@ -103,5 +103,13 @@
       "title": "TechCrunch: How Amazon EC2 grew from a notion into a foundational element of cloud computing",
       "url": "https://techcrunch.com/2021/08/28/how-amazon-ec2-grew-from-a-notion-into-a-foundational-element-of-cloud-computing/"
     }
-  ]
+  ],
+  "takeaways": {
+    "summary": "Amazon turned its own tools into products: open to developers first, then rentable infrastructure, sold pay-as-you-go.",
+    "points": [
+      "Your internal strength may be a product.",
+      "Let others build on what you have and see what they make.",
+      "Make it easy to start: charge only for what customers use."
+    ]
+  }
 }

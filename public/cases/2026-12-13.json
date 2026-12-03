@@ -5,9 +5,18 @@
   "role": "You're Lou Gerstner, the new chairman and CEO of IBM. You come from outside the computer industry, the first outsider ever to run the company.",
   "brief": "IBM just posted the biggest annual loss in its history. Its giant mainframe computers, once a money machine, are losing ground to cheaper PCs and servers. The previous CEO was forced out, and many expect IBM to be broken up.",
   "ticker": [
-    { "value": "$4.97B", "label": "net loss, 1992" },
-    { "value": "~300K", "label": "employees" },
-    { "value": "$29B", "label": "market value, 1993" }
+    {
+      "value": "$4.97B",
+      "label": "net loss, 1992"
+    },
+    {
+      "value": "~300K",
+      "label": "employees"
+    },
+    {
+      "value": "$29B",
+      "label": "market value, 1993"
+    }
   ],
   "decisions": [
     {
@@ -15,9 +24,21 @@
       "title": "Break it up or keep it whole?",
       "context": "Your predecessor gave divisions their own brands and freedom, nicknamed the \"Baby Blues,\" and planned to split IBM into a dozen or more independent units. Supporters say smaller, focused companies would move faster.",
       "options": [
-        { "text": "Finish the plan. Spin off the units so each can compete on its own and unlock value for shareholders.", "verdict": 0, "ceo": false },
-        { "text": "Cancel the split. Keep IBM as one company that can sell customers a complete package.", "verdict": 2, "ceo": true },
-        { "text": "Sell the struggling PC business, but keep the rest of IBM together.", "verdict": 1, "ceo": false }
+        {
+          "text": "Finish the plan. Spin off the units so each can compete on its own and unlock value for shareholders.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Cancel the split. Keep IBM as one company that can sell customers a complete package.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Sell the struggling PC business, but keep the rest of IBM together.",
+          "verdict": 1,
+          "ceo": false
+        }
       ],
       "reveal": "Gerstner reversed the breakup plan. He reasoned that customers wanted one partner who could pull hardware, software and service together. He later called keeping IBM whole the most important business decision he ever made."
     },
@@ -26,9 +47,21 @@
       "title": "Fixing the core business",
       "context": "IBM is running out of money. Mainframes still bring in big profits, but sales are shrinking and customers say they're too expensive. Costs are bloated, and IBM has long avoided layoffs.",
       "options": [
-        { "text": "Cut mainframe prices to win customers back, and slash costs hard, including deep job cuts and asset sales.", "verdict": 2, "ceo": true },
-        { "text": "Keep mainframe prices high to protect margins while you cut costs slowly to avoid hurting morale.", "verdict": 0, "ceo": false },
-        { "text": "Stop investing in mainframes and move money into PCs, where the market is growing.", "verdict": 1, "ceo": false }
+        {
+          "text": "Cut mainframe prices to win customers back, and slash costs hard, including deep job cuts and asset sales.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep mainframe prices high to protect margins while you cut costs slowly to avoid hurting morale.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Stop investing in mainframes and move money into PCs, where the market is growing.",
+          "verdict": 1,
+          "ceo": false
+        }
       ],
       "reveal": "Gerstner cut mainframe prices and kept cutting them year after year. He cut 35,000 jobs, sold real estate and even IBM's art collection, and ended the culture of jobs for life. In 1994, after three straight years of losses, IBM made a profit of over $3 billion."
     },
@@ -37,18 +70,50 @@
       "title": "What should IBM become?",
       "context": "With the bleeding stopped, you need growth. Many of your customers run a mix of machines and software from many vendors and struggle to make them all work together.",
       "options": [
-        { "text": "Push IBM's own PC software, the OS/2 operating system, to take on Microsoft's Windows.", "verdict": 0, "ceo": false },
-        { "text": "Shrink to what's most profitable today: mainframes, chips and storage.", "verdict": 1, "ceo": false },
-        { "text": "Become an integrator: sell services and software that tie systems together, even other vendors' products.", "verdict": 2, "ceo": true }
+        {
+          "text": "Push IBM's own PC software, the OS/2 operating system, to take on Microsoft's Windows.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Shrink to what's most profitable today: mainframes, chips and storage.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Become an integrator: sell services and software that tie systems together, even other vendors' products.",
+          "verdict": 2,
+          "ceo": true
+        }
       ],
       "reveal": "Gerstner pushed services and \"middleware\" software that links systems, and offered to work with any vendor's gear. He dropped losing products like OS/2, bought Lotus for $2.2 billion, and bet early on the internet. Services revenue grew from $7.4 billion in 1992 to $30 billion in 2001."
     }
   ],
   "epilogue": "When Gerstner stepped down in 2002, IBM's market value had grown from $29 billion to about $168 billion, and its shares had risen about ninefold. His turnaround became one of the classic business school stories.",
   "sources": [
-    { "title": "Fortune: Lou Gerstner obituary and IBM turnaround", "url": "https://fortune.com/2025/12/28/louis-gerstner-obituary-ibm-ceo-turnaround/" },
-    { "title": "UPI: IBM posts worst year ever (1993)", "url": "https://www.upi.com/Archives/1993/01/19/IBM-posts-worst-year-ever/3920727419600/" },
-    { "title": "The Harvard Crimson: Former IBM Chief Shares Rescue Recipe", "url": "https://www.thecrimson.com/article/2002/11/21/former-ibm-chief-shares-rescue-recipe/" },
-    { "title": "Encyclopedia.com: Lou Gerstner", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lou-gerstner" }
-  ]
+    {
+      "title": "Fortune: Lou Gerstner obituary and IBM turnaround",
+      "url": "https://fortune.com/2025/12/28/louis-gerstner-obituary-ibm-ceo-turnaround/"
+    },
+    {
+      "title": "UPI: IBM posts worst year ever (1993)",
+      "url": "https://www.upi.com/Archives/1993/01/19/IBM-posts-worst-year-ever/3920727419600/"
+    },
+    {
+      "title": "The Harvard Crimson: Former IBM Chief Shares Rescue Recipe",
+      "url": "https://www.thecrimson.com/article/2002/11/21/former-ibm-chief-shares-rescue-recipe/"
+    },
+    {
+      "title": "Encyclopedia.com: Lou Gerstner",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lou-gerstner"
+    }
+  ],
+  "takeaways": {
+    "summary": "Gerstner kept IBM whole, cut prices and costs hard to save the core, and gave the company a new role as an integrator.",
+    "points": [
+      "Ask what customers want before you restructure.",
+      "Price cuts plus deep cost cuts can save a core business.",
+      "Drop pet products that lose, and sell what customers actually need."
+    ]
+  }
 }
