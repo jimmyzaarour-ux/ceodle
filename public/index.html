@@ -117,16 +117,17 @@ function render(){
     const cls = i<S.picks.length ? CLS[C.decisions[i].options[S.picks[i]].verdict] : (i===S.step?"now":"");
     return `<div class="${cls}"><i></i>Call ${i+1}</div>`;
   }).join("");
+  const done = S.step>=3;
   let html = `
   ${S.encore?`<p class="notice">Today's new case is on its way. Here's an encore from the archive.</p>`:""}
   <section class="case">
     <div class="tag">${esc(C.era)} · 3 decisions</div>
     <h1>${esc(C.company)}</h1>
     <p class="role">${esc(C.role)}</p>
-    <p class="brief">${esc(C.brief)}</p>
+    ${done?"":`<p class="brief">${esc(C.brief)}</p>`}
   </section>
-  <div class="ticker">${C.ticker.map(t=>`<div><b>${esc(t.value)}</b><small>${esc(t.label)}</small></div>`).join("")}</div>
-  <div class="progress" aria-label="Progress">${prog}</div>`;
+  ${done?"":`<div class="ticker">${C.ticker.map(t=>`<div><b>${esc(t.value)}</b><small>${esc(t.label)}</small></div>`).join("")}</div>
+  <div class="progress" aria-label="Progress">${prog}</div>`}`;
   html += S.step<3 ? decisionHTML() : resultHTML();
   $("#app").innerHTML = html;
   bind();
@@ -194,9 +195,9 @@ function resultHTML(){
     ${S.practice?`<div class="row"><button class="btn ghost" id="today">Back to today's case</button></div>`:""}
     <p class="toast" id="toast" aria-live="polite"></p>
     ${S.practice?"":`<p class="how" id="countdown"></p>`}
-    <div><div class="tag">Sources</div><ul class="sources">${(C.sources||[]).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join("")}</ul></div>
   </article>
-  ${chips?`<section class="memo"><h3>Play past cases</h3><p class="how">Past cases don't count toward your streak.</p><div class="archive">${chips}</div></section>`:""}`;
+  ${chips?`<section class="memo"><h3>Play past cases</h3><p class="how">Past cases don't count toward your streak.</p><div class="archive">${chips}</div></section>`:""}
+  <section class="srcs"><div class="tag">Sources for ${esc(C.company)}</div><ul class="sources">${(C.sources||[]).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join("")}</ul></section>`;
 }
 
 // ---- Modals
