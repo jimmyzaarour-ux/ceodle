@@ -41,7 +41,7 @@
     </ol>
     <div class="legend" aria-label="Scoring">
       <div class="g"><b>✅ 🟩</b>Best call<br>2 pts</div>
-      <div class="y"><b>👌 🟨</b>Defensible<br>1 pt</div>
+      <div class="y"><b>🤔 🟨</b>Defensible<br>1 pt</div>
       <div class="r"><b>❌ 🟥</b>Bad call<br>0 pts</div>
     </div>
     <p class="how">Score out of 6. Real CEOs don't always get it right, so you can beat them.</p>
@@ -52,7 +52,7 @@
 
 <script>
 const CFG = Object.assign({ siteUrl:"", launchDate:"2026-11-27" }, window.CEODLE_CONFIG||{});
-const MARK = ["🟥","🟨","🟩"], ICON = ["❌","👌","✅"], CLS=["r","y","g"], LETTERS=["A","B","C"];
+const MARK = ["🟥","🟨","🟩"], ICON = ["❌","🤔","✅"], CLS=["r","y","g"], LETTERS=["A","B","C"];
 const VERDICT = ["Bad call in hindsight","Defensible, but not the best","Best call in hindsight"];
 const $ = s=>document.querySelector(s);
 const esc = s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
@@ -186,11 +186,6 @@ function resultHTML(){
     <div class="vs" aria-label="You versus the real CEO">
       <div class="bar"><span>You</span><span class="track"><span class="fill" style="width:${s/6*100}%"></span></span><b>${s}</b></div>
       <div class="bar ceo"><span>Real CEO</span><span class="track"><span class="fill" style="width:${cs/6*100}%"></span></span><b>${cs}</b></div>
-    </div>
-    <div class="stats">
-      <div><b>${m}/3</b><small>matched the CEO</small></div>
-      <div><b>${cs}/6</b><small>real CEO's score</small></div>
-      <div><b>${streak()}</b><small>day streak</small></div>
     </div>
     <p><b>${vsLine(s,cs)}</b> ${esc(C.epilogue)}</p>
     <pre class="share" id="shareBox">${esc(shareText())}</pre>
