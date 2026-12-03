@@ -111,8 +111,10 @@ a.btn{text-decoration:none}
 .stats div{border:1px solid var(--line);border-radius:3px;padding:10px;text-align:center;background:var(--bg)}
 .stats b{display:block;font-family:var(--f-mono);font-size:1.3rem;font-variant-numeric:tabular-nums}
 .stats small{color:var(--muted);font-size:.75rem}
-.take{background:var(--bg);border:1px solid var(--line-soft);border-radius:3px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.take p{margin:0 0 6px}
+.take{background:var(--bg);border:1px solid var(--line-soft);border-radius:3px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.take{gap:6px}
+.take p{margin:0 0 4px}
+.take .sum-b{font-weight:700}
 .take ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
 .take li::marker{color:var(--gold)}
 pre.share{font-family:var(--f-mono);font-size:.85rem;background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:12px 14px;margin:0;white-space:pre-wrap;user-select:all}

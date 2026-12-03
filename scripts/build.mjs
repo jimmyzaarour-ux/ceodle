@@ -29,8 +29,8 @@ for (const f of files) {
   if (!Array.isArray(c.ticker) || c.ticker.length !== 3 || !c.ticker.every(t => str(t.value, 1, 14) && str(t.label, 2, 50)))
     bad(`"ticker" needs exactly 3 items with "value" (≤14 chars) and "label" (≤50 chars)`);
   if (c.takeaways === undefined) console.warn(`note: ${where} has no "takeaways" (summary + 3 points). New cases should include them.`);
-  else if (!c.takeaways || !str(c.takeaways.summary, 20, 300) || !Array.isArray(c.takeaways.points) || c.takeaways.points.length !== 3 || !c.takeaways.points.every(x => str(x, 10, 140)))
-    bad(`"takeaways" needs "summary" (20-300 chars) and exactly 3 "points" (10-140 chars each)`);
+  else if (!c.takeaways || !str(c.takeaways.summary, 20, 300) || (c.takeaways.outcome !== undefined && !str(c.takeaways.outcome, 10, 160)) || !Array.isArray(c.takeaways.points) || c.takeaways.points.length !== 3 || !c.takeaways.points.every(x => str(x, 10, 140)))
+    bad(`"takeaways" needs "summary" (20-300 chars), optional "outcome" (10-160 chars) and exactly 3 "points" (10-140 chars each)`);
   if (!Array.isArray(c.sources) || c.sources.length < 1 || !c.sources.every(s => str(s.title, 2, 140) && /^https:\/\/\S+$/.test(s.url || "")))
     bad(`"sources" needs at least one {title, url} with an https URL`);
   if (!Array.isArray(c.decisions) || c.decisions.length !== 3) { bad(`needs exactly 3 decisions`); }

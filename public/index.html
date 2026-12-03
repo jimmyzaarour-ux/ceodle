@@ -40,9 +40,9 @@
       <li><span class="n">3</span><span><b>See what really happened</b><span class="d">Each call gets a hindsight verdict, plus what the CEO actually did.</span></span></li>
     </ol>
     <div class="legend" aria-label="Scoring">
-      <div class="g"><b>✅ 🟩</b>Best call<br>2 pts</div>
-      <div class="y"><b>🤔 🟨</b>Defensible<br>1 pt</div>
-      <div class="r"><b>❌ 🟥</b>Bad call<br>0 pts</div>
+      <div class="g"><b>✅</b>Best call<br>2 pts</div>
+      <div class="y"><b>🤔</b>Defensible<br>1 pt</div>
+      <div class="r"><b>❌</b>Bad call<br>0 pts</div>
     </div>
     <p class="how">Score out of 6. Real CEOs don't always get it right, so you can beat them.</p>
     <button class="btn" id="howClose">Start playing</button>
@@ -189,8 +189,8 @@ function resultHTML(){
       <div class="bar"><span>You</span><span class="track"><span class="fill" style="width:${s/6*100}%"></span></span><b>${s}</b></div>
       <div class="bar ceo"><span>Real CEO</span><span class="track"><span class="fill" style="width:${cs/6*100}%"></span></span><b>${cs}</b></div>
     </div>
-    <p><b>${vsLine(s,cs)}</b> ${esc(C.epilogue)}</p>
-    ${C.takeaways?`<div class="take"><div class="tag">Case summary</div><p>${esc(C.takeaways.summary)}</p><div class="tag">Decision-making takeaways</div><ul>${C.takeaways.points.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+    <p><b>${vsLine(s,cs)}</b>${C.takeaways?"":" "+esc(C.epilogue)}</p>
+    ${C.takeaways?`<div class="take"><div class="tag">Case summary</div><p class="sum-b">${esc(C.takeaways.summary)}</p><p>${esc(C.takeaways.outcome||C.epilogue)}</p><div class="tag">Decision-making takeaways</div><ul>${C.takeaways.points.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
     <pre class="share" id="shareBox">${esc(shareText())}</pre>
     <div class="row"><button class="btn" id="share">Copy result</button><a class="btn x" id="shareX" href="${xLink()}" target="_blank" rel="noopener">Post on X</a></div>
     ${S.practice?`<div class="row"><button class="btn ghost" id="today">Back to today's case</button></div>`:""}
