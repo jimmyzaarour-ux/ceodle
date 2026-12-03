@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-09",
+  "company": "Burberry",
+  "era": "2006–2014",
+  "role": "You're Angela Ahrendts, the new CEO of Burberry, the British company famous for its trench coat and its check pattern.",
+  "brief": "Burberry has licensed its name to partners around the world. Its check pattern is on cheap goods, counterfeits and football terraces, and the brand has become linked with 'chav' culture. Luxury rivals are growing much faster than you.",
+  "ticker": [
+    {
+      "value": "~£2B",
+      "label": "company value, 2006"
+    },
+    {
+      "value": "23",
+      "label": "licenses held by partners"
+    },
+    {
+      "value": "~20%",
+      "label": "of revenue from Spain franchise"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2006",
+      "title": "The check is everywhere",
+      "context": "Licensees make all kinds of Burberry products for their own markets. The check shows up on low-end goods and fakes. The Spanish franchise alone brings in about a fifth of group revenue. The licensing income is easy money.",
+      "options": [
+        {
+          "text": "Lean into the popularity. Add more products and outlets while the brand is hot with a wide audience.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Buy back the licenses one by one, including Spain, even though you give up easy income for years.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep the licenses but tighten the rules on partners and go after counterfeiters harder.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Ahrendts's team bought back 23 licenses in her first couple of years, including the Spanish franchise and the fragrance and beauty licenses. Burberry also closed design offices and factories in Hong Kong, New Jersey and Wales. Burberry gave up easy income but took back control of its brand."
+    },
+    {
+      "year": "2006–07",
+      "title": "What does Burberry stand for?",
+      "context": "With the licenses coming home, you have to decide what the brand is. Products look different from market to market, and the check pattern is on everything from dog coats to polo shirts.",
+      "options": [
+        {
+          "text": "Go back to the trench coat and outerwear. Put one design chief in charge of everything customers see, and use the check far less.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Chase fashion trends with many new lines each season to win younger shoppers fast.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Make the check your signature on every product, but only on pricier versions.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Burberry refocused on the trench coat. Designer Christopher Bailey was put in charge of everything consumers saw. Dog coats and polo shirts were dropped, and the check was cut back to about 10% of products. Prices rose and the range narrowed, making the brand feel scarce again."
+    },
+    {
+      "year": "2009–10",
+      "title": "Luxury meets the internet",
+      "context": "Most luxury brands keep the web at arm's length. They worry it cheapens their image. Your younger staff and customers live on social media.",
+      "options": [
+        {
+          "text": "Keep a simple website. Exclusivity is the product, and the web is for mass brands.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell through big discount websites to reach the most shoppers online quickly.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Go all in on digital: a site of customer photos in trench coats, runway shows streamed live, and ordering straight from the show.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Burberry launched Art of the Trench, a site of customer photos in trench coats, and streamed its shows live, including a 2010 show screened in 3D in five cities. Viewers could order from the runway. By 2012 about half its media budget went to digital, and it had more Facebook and Twitter fans than any other luxury brand tracked."
+    }
+  ],
+  "epilogue": "By 2012 Burberry stock had returned nearly 300% since Ahrendts arrived. During her time, sales passed £2 billion and the company's value more than tripled to about £7 billion. She left for Apple in 2014, and Christopher Bailey became CEO.",
+  "sources": [
+    {
+      "title": "Fortune: Burberry's Angela Ahrendts, high tech's fashion model",
+      "url": "https://fortune.com/2012/06/05/burberrys-angela-ahrendts-high-techs-fashion-model"
+    },
+    {
+      "title": "The Globe and Mail: How Burberry mended its checkered reputation",
+      "url": "https://www.theglobeandmail.com/report-on-business/how-burberry-mended-its-checkered-reputation/article26558669/?cmpid=rss1"
+    },
+    {
+      "title": "Wikipedia: Burberry",
+      "url": "https://en.wikipedia.org/wiki/Burberry"
+    },
+    {
+      "title": "Wallpaper: Burberry streams 3D fashion show",
+      "url": "https://www.wallpaper.com/fashion/burberry-streams-3d-fashion-show"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-11",
+  "company": "Yahoo",
+  "era": "2002–2008",
+  "role": "You're running Yahoo, the web's best-known portal: first as CEO Terry Semel, then as co-founder Jerry Yang.",
+  "brief": "Yahoo is one of the biggest names on the internet, with news, email and search all in one place. Revenue has been growing fast. But it licenses its search technology from a small startup called Google, and the web keeps changing.",
+  "ticker": [
+    {
+      "value": "$717M",
+      "label": "revenue, 2001"
+    },
+    {
+      "value": "~$7M",
+      "label": "a year paid to Google"
+    },
+    {
+      "value": "1994",
+      "label": "year Yahoo was founded"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2002",
+      "title": "Buy Google?",
+      "context": "Google powers your search results. You open talks to buy it. Its founders don't really want to sell, and every time you get close, their price goes up, into the billions.",
+      "options": [
+        {
+          "text": "Hold the line on price. Walk away if Google won't sell for about $3B.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Pay what the founders ask. Search could become the heart of the internet.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Keep licensing Google for now and build or buy your own search ad technology.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Semel agreed to one price, then the founders asked for more. Yahoo's final offer was reported at $3B, and Google said no. In 2003 Yahoo bought Overture, which had pioneered search ads, instead. Google grew into the giant of search, and the miss is called one of the biggest strategic errors in business history."
+    },
+    {
+      "year": "2006",
+      "title": "The college social network",
+      "context": "Facebook, a fast-growing social network started at Harvard, could be for sale. Mark Zuckerberg asks for about $1B. Your board lets you pay up to about $1.2B.",
+      "options": [
+        {
+          "text": "Pass. A site for students isn't worth $1B, and you can build your own.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pay the $1B right away, before Zuckerberg changes his mind.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Keep talking, but push the price below $1B. Startups often take less once the talks get serious.",
+          "verdict": 0,
+          "ceo": true
+        }
+      ],
+      "reveal": "Semel tried to close at a lower price, reported at about $850M. Zuckerberg ended the talks. Facebook stayed independent and grew far beyond that price."
+    },
+    {
+      "year": "2008",
+      "title": "Microsoft comes calling",
+      "context": "Jerry Yang is back as CEO. On February 1, 2008, Microsoft offers $31 a share, about $44.6B in total. That is a 62% premium over Yahoo's last closing price. Microsoft wants to team up against Google in online ads.",
+      "options": [
+        {
+          "text": "Sell only your search business to Microsoft and keep the rest of Yahoo.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Reject it. The offer undervalues Yahoo, and you should demand much more.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Accept. A 62% premium is a great price for your shareholders.",
+          "verdict": 2,
+          "ceo": false
+        }
+      ],
+      "reveal": "Yahoo's board rejected the bid as undervaluing the company. Microsoft raised its offer to about $47B, but Yahoo wanted at least 10% more. Microsoft walked away in May 2008. Yang stepped down as CEO, and Carol Bartz replaced him in January 2009."
+    }
+  ],
+  "epilogue": "In 2016 Yahoo agreed to sell its core internet business to Verizon for $4.83B, a small fraction of Microsoft's offer. The price was later cut by $350M, and the deal closed in 2017. Yahoo's stake in Alibaba was split off into a separate company.",
+  "sources": [
+    {
+      "title": "Wikipedia: Yahoo",
+      "url": "https://en.wikipedia.org/wiki/Yahoo"
+    },
+    {
+      "title": "Wikipedia: Terry Semel",
+      "url": "https://en.wikipedia.org/wiki/Terry_Semel"
+    },
+    {
+      "title": "Fortune: Yahoo's identity crisis",
+      "url": "https://fortune.com/2016/07/26/yahoo-identity-crisis/"
+    },
+    {
+      "title": "Microsoft: Microsoft Proposes Acquisition of Yahoo! for $31 per Share",
+      "url": "https://news.microsoft.com/2008/02/01/microsoft-proposes-acquisition-of-yahoo-for-31-per-share/"
+    }
+  ]
+}

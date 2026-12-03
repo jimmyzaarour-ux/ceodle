@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "company": "Blockbuster",
+  "era": "2000–2010",
+  "role": "You're leading Blockbuster, the world's biggest video rental chain, as DVDs, mail-order rentals and the internet start to change the business.",
+  "brief": "Blockbuster has thousands of stores and earns money both from rentals and from late fees when customers return movies late. A small startup called Netflix rents DVDs by mail instead.",
+  "ticker": [
+    { "value": "9,094", "label": "stores worldwide, 2004 peak" },
+    { "value": "84,300", "label": "employees, 2004" },
+    { "value": "$50M", "label": "Netflix's asking price, 2000" }
+  ],
+  "decisions": [
+    {
+      "year": "2000",
+      "title": "The startup at the door",
+      "context": "It's 2000. Netflix's leaders fly to Dallas and offer to sell their small, money-losing DVD-by-mail company to you for about $50 million. They pitch Netflix running Blockbuster's brand online while your stores promote it.",
+      "options": [
+        { "text": "Pass on buying, but start a small online rental test of your own to learn the business.", "verdict": 1, "ceo": false },
+        { "text": "Pass. It's a tiny dot-com losing money, and your stores already dominate movie rentals.", "verdict": 0, "ceo": true },
+        { "text": "Buy Netflix and let its team run your online business.", "verdict": 2, "ceo": false }
+      ],
+      "reveal": "Blockbuster, led by CEO John Antioco, turned the offer down. Netflix grew into a giant worth over $200 billion. Blockbuster didn't launch its own online rental service until 2004, four years later."
+    },
+    {
+      "year": "2004–05",
+      "title": "Fighting back",
+      "context": "Netflix is growing fast. Antioco wants to answer it on two fronts, but both are expensive. Dropping late fees means giving up income, and online rentals would compete with your own stores.",
+      "options": [
+        { "text": "Launch a DVD-by-mail service and scrap late fees, even though together it costs hundreds of millions.", "verdict": 2, "ceo": true },
+        { "text": "Keep late fees and focus on the stores. Mail-order rentals are a niche for a few movie buffs.", "verdict": 0, "ceo": false },
+        { "text": "Launch an online service, but keep late fees to help pay for it.", "verdict": 1, "ceo": false }
+      ],
+      "reveal": "Blockbuster Online launched in August 2004 at $19.99 a month. In January 2005 Antioco scrapped late fees. Each move cost about $200 million. More than 40 states sued over the ads for the late-fee change, which Blockbuster settled with refunds. Its Total Access plan let mail customers swap DVDs in stores for a free rental. By the end of 2006 it had about 2 million online subscribers and was growing faster than Netflix."
+    },
+    {
+      "year": "2007",
+      "title": "New boss, new plan",
+      "context": "Activist investor Carl Icahn won board seats in 2005 and attacked Antioco's pay. In July 2007 Antioco is pushed out and Jim Keyes takes over. Total Access is winning customers, but each free in-store movie costs about $2, and the online push is losing money.",
+      "options": [
+        { "text": "Keep funding Total Access and the online push, and accept the losses to win subscribers.", "verdict": 2, "ceo": false },
+        { "text": "Sell the online business to Netflix and use the cash to fix the stores.", "verdict": 1, "ceo": false },
+        { "text": "Cut the losses. Raise online prices, end the free in-store swaps, and invest in upgrading the stores.", "verdict": 0, "ceo": true }
+      ],
+      "reveal": "Keyes rejected Netflix CEO Reed Hastings's offer to buy the online business. He raised online prices, ended the free-movie deal and put money into the stores. In 2008 he even bid for the electronics chain Circuit City, then dropped the offer. Icahn later admitted the board pulled the plug on the online spending because of the losses, and said things might have turned out differently."
+    }
+  ],
+  "epilogue": "Netflix, Redbox kiosks and video on demand kept draining store traffic. Blockbuster filed for bankruptcy in September 2010 with about $900 million in debt, down to 25,000 employees. In 2011 Dish Network bought what was left for $320 million.",
+  "sources": [
+    { "title": "Wikipedia: Blockbuster LLC", "url": "https://en.wikipedia.org/wiki/Blockbuster_LLC" },
+    { "title": "Wikipedia: John Antioco", "url": "https://en.wikipedia.org/wiki/John_Antioco" },
+    { "title": "Digital Tonto: A look back at why Blockbuster really failed", "url": "https://digitaltonto.com/2014/a-look-back-at-why-blockbuster-really-failed-and-why-it-didnt-have-to/" }
+  ]
+}

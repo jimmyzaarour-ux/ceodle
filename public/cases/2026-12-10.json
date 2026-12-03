@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "company": "Intel",
+  "era": "1984–1987",
+  "role": "You're Andy Grove, president of Intel, working alongside chairman and CEO Gordon Moore at the company that pioneered memory chips.",
+  "brief": "Intel was built on memory chips. Now Japanese makers are producing them in huge volumes, with quality reported to be better, and selling them cheaply. In mid-1984 your orders dry up and unsold chips pile up. The business is sinking.",
+  "ticker": [
+    {
+      "value": "1981",
+      "label": "IBM PC launches with Intel inside"
+    },
+    {
+      "value": "Mid-1984",
+      "label": "orders suddenly dry up"
+    },
+    {
+      "value": "1 of 8",
+      "label": "fabs making memory by 1985"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1985",
+      "title": "Memory is bleeding",
+      "context": "You and Moore have argued for about a year over what to do about memory chips (DRAM). Memory is Intel's founding business and its identity. Meanwhile, your microprocessors are inside the IBM PC.",
+      "options": [
+        {
+          "text": "Spend heavily on new factories to match Japanese scale and win back memory share.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Shrink memory to a few premium products and wait for prices to recover.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Leave the DRAM business and put the company's resources behind microprocessors.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "In mid-1985, after about a year of debate, Grove and Moore agreed to get out of memories. Intel phased out of DRAM, and the exit was done by mid-1986. Intel kept its EPROM business, a different kind of memory chip it had invented, and bet on the new 386."
+    },
+    {
+      "year": "1985",
+      "title": "Who gets to make the 386?",
+      "context": "Your new 32-bit 386 chip is ready. Big customers like having a second supplier, and Intel has licensed other chipmakers such as AMD to make its earlier processors.",
+      "options": [
+        {
+          "text": "License it to AMD and others, as usual. Customers expect a second source.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Make the 386 only in your own factories, and be its sole source.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Hold the 386 back and keep selling the 286 while the business recovers.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Intel decided not to license the 386 and made it in three of its own factories. In 1986 Compaq shipped the first 386 PC, beating IBM. AMD sued and won damages, but could no longer make new Intel designs. Sole-sourcing became a key part of Intel's success."
+    },
+    {
+      "year": "1986",
+      "title": "The toughest year",
+      "context": "With DRAM gone, Intel is posting deep losses. You have too many people and too many old factories for the business you have left.",
+      "options": [
+        {
+          "text": "Cut deep: close older plants and lay off staff, but keep spending heavily on research and development.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Avoid layoffs. Use pay cuts and time off without pay and wait for demand to return.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Cut everything, including R&D, to stop the losses as fast as possible.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Over 1985 and 1986 Intel cut its workforce by about 7,200 people and closed eight older plants. It still spent $228M on R&D in 1986, about 18% of revenue. Intel returned to profit in about 1987, a year after finishing the memory exit."
+    }
+  ],
+  "epilogue": "Grove became CEO in 1987. By 1997 Intel's revenue was $20.8B, and its market value grew from about $4B to $197B while he ran it. Grove later called the move from memory to microprocessors a strategic inflection point.",
+  "sources": [
+    {
+      "title": "Wikipedia: Intel",
+      "url": "https://en.wikipedia.org/wiki/Intel"
+    },
+    {
+      "title": "Wikipedia: Andrew Grove",
+      "url": "https://en.wikipedia.org/wiki/Andy_Grove"
+    },
+    {
+      "title": "Commoncog: Intel's transition from memories to processors",
+      "url": "https://commoncog.com/c/cases/intel-transition-memories-processors/"
+    },
+    {
+      "title": "A Letter a Day: Andy Grove and Gordon Moore (1986)",
+      "url": "https://aletteraday.substack.com/p/letter-15-intel-1986?open=false"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-15",
+  "company": "Samsung",
+  "era": "2016–2017",
+  "role": "You're DJ Koh, head of Samsung's mobile business. Your newest flagship phone, the Galaxy Note 7, has just gone on sale.",
+  "brief": "The Note 7 launches in August 2016 and starts selling well. Within weeks, reports come in of phones overheating and catching fire. Every choice from here is about customer safety, trust and the reputation of your whole phone line.",
+  "ticker": [
+    {
+      "value": "Aug 19, 2016",
+      "label": "Note 7 goes on sale"
+    },
+    {
+      "value": "~2.5M",
+      "label": "phones in circulation"
+    },
+    {
+      "value": "$850–$890",
+      "label": "US price"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2016",
+      "title": "Fires in the first weeks",
+      "context": "About two weeks after launch, Samsung counts 35 reports of battery failures, under 0.1% of phones sold. Early checks point to a manufacturing error in the battery. Phones are still being shipped to stores.",
+      "options": [
+        {
+          "text": "Keep selling. Fix the battery on the production line and swap only phones that show problems.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Stop sales and recall every phone sold, about 2.5 million. Ship replacements fast with batteries built to the fix.",
+          "verdict": 1,
+          "ceo": true
+        },
+        {
+          "text": "Stop sales and recall every phone, but hold off on replacements until outside experts confirm the root cause.",
+          "verdict": 2,
+          "ceo": false
+        }
+      ],
+      "reveal": "Samsung suspended sales on September 2 and launched a recall of about 2.5 million phones. The formal US recall followed on September 15, and replacements went out within weeks. Recalling fast was right, but experts later said Samsung may have rushed its conclusion about the cause. The replacement phones soon had problems too."
+    },
+    {
+      "year": "2016",
+      "title": "Replacements catch fire too",
+      "context": "On October 5, a Southwest Airlines flight in Louisville is evacuated after a replacement Note 7 starts smoking. More reports of overheating replacement phones follow. Carriers are nervous, and you still don't fully know why the batteries fail.",
+      "options": [
+        {
+          "text": "Recall the replacements, find the real cause, and relaunch the Note 7 once it is proven safe.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Keep the phone on sale and push a software update that limits how much the battery charges.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Stop all sales and exchanges, end production for good, and offer every owner a refund.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "On October 10, Samsung told carriers and stores to stop sales and exchanges. On October 11 it ended production for good. Shares fell 8% that day, wiping out about $19 billion in value. Samsung said ending the phone would cost about $3 billion more, bringing recall costs to at least $5.3 billion. Painful, but it stopped the risk from spreading."
+    },
+    {
+      "year": "2017",
+      "title": "Explaining what went wrong",
+      "context": "Your next flagship, the Galaxy S8, is due in the spring. Buyers, carriers and regulators want to know it will be safe. Hundreds of engineers have spent months taking apart Note 7 phones and batteries.",
+      "options": [
+        {
+          "text": "Publish the full findings and announce new battery tests for every future product before the S8 ships.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Fix the problems quietly and let the S8's marketing do the talking. Revisiting the Note 7 keeps the story alive.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Delay the S8 by a year and switch to smaller, lower-capacity batteries across the lineup.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "On January 23, 2017, Samsung said over 700 engineers had tested about 200,000 phones and 30,000 batteries. The original batteries had a flaw that could make the electrodes touch and short. Replacement batteries, from a second supplier, had welding defects, and some lacked insulation tape. Samsung added an 8-point battery safety check for future products, starting with the S8."
+    }
+  ],
+  "epilogue": "The Galaxy S8 launched in spring 2017, and no S8 fires were reported after its release. In July 2017 Samsung sold a refurbished version of the Note 7, the Galaxy Note Fan Edition, in South Korea with a smaller 3,200 mAh battery. The episode became a textbook case in product recalls.",
+  "sources": [
+    {
+      "title": "Wikipedia: Samsung Galaxy Note 7",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_7"
+    },
+    {
+      "title": "TechCrunch: Samsung kills the Galaxy Note 7 for good",
+      "url": "https://techcrunch.com/2016/10/11/samsung-kills-the-galaxy-note-7-for-good/"
+    },
+    {
+      "title": "KSL (AP): Samsung Note 7 recall to cost at least $5.3B",
+      "url": "https://www.ksl.com/article/news/business/samsung-note-7-recall-to-cost-at-least-53b/41834332"
+    },
+    {
+      "title": "MacRumors: Samsung reveals extent of Note7 battery fire investigation",
+      "url": "https://www.macrumors.com/2017/01/23/samsung-note7-battery-investigation/"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "company": "Amazon",
+  "era": "2002–2006",
+  "role": "You're Jeff Bezos, founder and CEO of Amazon. Your online store runs on software and servers your own engineers built.",
+  "brief": "By 2002 Amazon runs one of the busiest sites on the web. To grow faster, it has split its software into small internal services that teams can reuse. A question keeps coming up: could those building blocks be useful to people outside the company?",
+  "ticker": [
+    {
+      "value": "July 2002",
+      "label": "first developer services"
+    },
+    {
+      "value": "57",
+      "label": "people on first AWS team"
+    },
+    {
+      "value": "150,000+",
+      "label": "developers signed up by 2006"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2002",
+      "title": "Open the store to developers?",
+      "context": "Amazon has built Merchant.com, a platform that runs online stores for other retailers. Now outside programmers want to pull Amazon's product data into their own websites and apps.",
+      "options": [
+        {
+          "text": "Keep the catalog closed. Your product data and tools are a competitive advantage.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "License the data only to a few big partners under paid contracts.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Launch free web services that let any developer use Amazon's catalog data, and see what they build.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "In July 2002 Amazon launched its first web services, opening its platform to outside developers. By 2004 over a hundred applications had been built on it. The program, first run by Colin Bryar, was handed to Andy Jassy by summer 2003. It gave Amazon early experience serving developers as customers."
+    },
+    {
+      "year": "2003",
+      "title": "Sell the plumbing?",
+      "context": "At an executive offsite at your house, the team realizes Amazon has become very good at running reliable, low-cost data centers. Engineers propose standard, automated infrastructure, and even renting virtual servers to others.",
+      "options": [
+        {
+          "text": "Turn the infrastructure into a product: basic storage and computing that anyone can rent, run by a dedicated team.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep the know-how in-house. Cheaper infrastructure makes the store more profitable than rivals.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell a ready-made hosting and online store package to other retailers, building on Merchant.com.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Andy Jassy mapped out a plan for basic infrastructure building blocks and built a founding team of 57 people. A message queue service went into beta in November 2004. In December 2004 Amazon opened an office in Cape Town, South Africa, where a small team led by Chris Pinkham began building what became EC2, a service for renting servers."
+    },
+    {
+      "year": "2006",
+      "title": "How to sell it",
+      "context": "Your first big infrastructure products are nearly ready: S3 for storing files and EC2 for renting servers. Companies normally buy servers up front or sign long hosting contracts. Very low prices might barely make money.",
+      "options": [
+        {
+          "text": "Sell to big companies first, with annual contracts and a sales team.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Charge only for what customers use, with no minimum fee, and let anyone sign up with a credit card.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Make it free for developers to build loyalty, and start charging once they depend on it.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "S3 launched on March 14, 2006 at $0.15 per gigabyte per month, plus $0.20 per gigabyte transferred, with no minimum fee. Amazon said it was the same storage it used for its own sites. EC2 entered beta in August 2006 at 10 cents per server hour. Its first million server instances took about two years; the next million came about two months later."
+    }
+  ],
+  "epilogue": "AWS became Amazon's profit engine. When Amazon first reported its results in 2015, AWS had $1.57 billion in quarterly sales and was profitable. By 2020 its yearly revenue was about $46 billion. Jassy was made CEO of AWS in 2016. Renting computing by the hour became the norm for startups and big companies alike.",
+  "sources": [
+    {
+      "title": "Wikipedia: Amazon Web Services",
+      "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+    },
+    {
+      "title": "Amazon press release: Amazon Web Services launches Amazon S3",
+      "url": "https://press.aboutamazon.com/2006/3/amazon-web-services-launches"
+    },
+    {
+      "title": "TechCrunch: How Amazon EC2 grew from a notion into a foundational element of cloud computing",
+      "url": "https://techcrunch.com/2021/08/28/how-amazon-ec2-grew-from-a-notion-into-a-foundational-element-of-cloud-computing/"
+    }
+  ]
+}
