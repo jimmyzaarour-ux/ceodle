@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-21",
+  "company": "Alibaba (Taobao)",
+  "era": "2003–2006",
+  "role": "You're Jack Ma, founder and CEO of Alibaba, a Chinese website that connects small businesses with buyers and suppliers.",
+  "brief": "It's 2003. eBay, the world's biggest online auction site, has bought EachNet, China's leading auction site, and now holds about 80% of that market. Alibaba serves businesses, not shoppers, but eBay now has deep pockets and a head start in China.",
+  "ticker": [
+    {
+      "value": "$180M",
+      "label": "eBay's total price for EachNet"
+    },
+    {
+      "value": "~80%",
+      "label": "EachNet's auction share, 2003"
+    },
+    {
+      "value": "8%",
+      "label": "Taobao's share, 2003"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2003",
+      "title": "eBay arrives in China",
+      "context": "eBay paid $30 million for a third of EachNet in 2002 and bought the rest for $150 million in 2003. EachNet charges sellers listing fees. China's online shopping market is small but growing fast, and Alibaba has no consumer business.",
+      "options": [
+        {
+          "text": "Stay focused on business-to-business trade, where Alibaba is strong, and leave consumer auctions to eBay.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Quietly build a separate consumer site under a new brand, and let sellers list items for free.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Add a consumer auction section to Alibaba.com and charge fees like eBay, so it pays for itself.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Alibaba launched Taobao in May 2003 as a separate consumer site. It offered free listings to sellers, while eBay charged listing fees, and added instant messaging so buyers and sellers could chat. Taobao started tiny, with about 8% of the market."
+    },
+    {
+      "year": "2004",
+      "title": "Shoppers don't trust strangers",
+      "context": "Taobao is growing, but paying a stranger online is a leap of faith. If buyers fear being cheated, they will stick to deals they can do in person, and that limits how big any marketplace can grow.",
+      "options": [
+        {
+          "text": "Leave payment to buyers and sellers. Cash on delivery and bank transfers already work well enough.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Partner with banks and card firms to add card payments, and let them handle disputes.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Build your own payment service that holds the buyer's money and pays the seller only once the goods arrive.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "In 2004 Alibaba launched Alipay, an escrow service: it holds the buyer's money and releases it to the seller only when the buyer is happy with the goods. Making it standard on Taobao gave shoppers confidence to pay. eBay's PayPal didn't build escrow into sales as smoothly. Between 2003 and 2005 Taobao's share grew from 8% to 59%, while eBay's fell from 79% to 36%."
+    },
+    {
+      "year": "2005",
+      "title": "When to start charging?",
+      "context": "Taobao now leads, but makes almost no money. eBay has kept investing in China, about $300 million by the end of 2006. In August 2005 Yahoo paid $1 billion for a 40% stake in Alibaba, so you have cash. Investors want to know when Taobao will earn its keep.",
+      "options": [
+        {
+          "text": "Promise to keep Taobao free to users for three more years, and keep growing.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Start charging modest fees now. You lead the market, and users have shown they like the site.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Talk to eBay about a merger or sale while Taobao's value is high and the fight is costly.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Taobao stayed free, with no transaction fees for three years starting in 2005. eBay dropped its own listing fees in January 2006, but kept losing users. By 2006 Taobao claimed more than 30 million registered users and about 70% of the market, while eBay's share fell to about 20%."
+    }
+  ],
+  "epilogue": "On December 20, 2006, eBay gave up running its China site alone. It folded EachNet into a joint venture run by TOM Online, which took 51%; eBay kept 49% and added $40 million. In three years eBay had gone from market leader to a minority partner, and Taobao became China's dominant online marketplace.",
+  "takeaways": {
+    "summary": "Alibaba answered eBay with a separate free site, fixed the trust problem with escrow payments, and stayed free longer than eBay could match.",
+    "outcome": "eBay's China share fell from about 80% to about 20%, and it handed its site to a joint venture in 2006.",
+    "points": [
+      "Attack a leader where its business model makes it hard to follow.",
+      "Solve the customer's real blocker, not just the visible feature.",
+      "Win the market first; charging too early can hand it back."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Taobao",
+      "url": "https://en.wikipedia.org/wiki/Taobao"
+    },
+    {
+      "title": "Knowledge at Wharton: eBay's Deal with Tom Online Offers Some Timely Lessons",
+      "url": "https://knowledge.wharton.upenn.edu/article/ebays-deal-with-tom-online-offers-some-timely-lessons-for-managers-of-global-online-companies/"
+    },
+    {
+      "title": "Computerworld: eBay to replace Chinese auction site with JV",
+      "url": "https://www.computerworld.com/article/1479065/ebay-to-replace-chinese-auction-site-with-jv.html"
+    },
+    {
+      "title": "InfoWorld: Foreign Internet firms struggle in China",
+      "url": "https://www.infoworld.com/article/2659320/techology-business/foreign-internet-firms-struggle-in-china.html"
+    }
+  ]
+}

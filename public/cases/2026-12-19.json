@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-19",
+  "company": "Toyota",
+  "era": "2009–2011",
+  "role": "You're Akio Toyoda, grandson of Toyota's founder, who became president of Toyota Motor Corporation in June 2009.",
+  "brief": "Toyota is famous for quality, but its cars face a growing number of US complaints about sudden, unintended acceleration. In August 2009 a Lexus loaner crashed near San Diego, killing four people; investigators point to a floor mat that may have trapped the gas pedal. Regulators and the press are watching closely.",
+  "ticker": [
+    {
+      "value": "4.2M",
+      "label": "US cars in floor-mat recall"
+    },
+    {
+      "value": "2.3M",
+      "label": "US cars in sticky-pedal recall"
+    },
+    {
+      "value": "12M+",
+      "label": "vehicles recalled, 2009–11"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Fall 2009",
+      "title": "Is it the mats or the car?",
+      "context": "Loose or wrong-size floor mats can jam the gas pedal. Your engineers believe a properly fitted, secured mat is safe. Regulators think the pedal design itself is part of the problem. Millions of Camry, Prius and Lexus cars could be affected.",
+      "options": [
+        {
+          "text": "Recall the cars now to reshape the pedals, add a brake override, and review every acceleration complaint.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Treat it as a mat problem: tell owners to remove the driver's mat and stress the cars have no defect.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Issue a safety warning about mats, then wait for regulators to finish their review before any recall.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "On October 5, 2009, Toyota asked US owners to remove driver's floor mats until a fix was ready. In early November it said regulators had confirmed no defect if mats were fitted properly. NHTSA, the US safety agency, publicly rebuked that as misleading. On November 25 Toyota agreed to shorten and later replace pedals in about 3.8 million US cars, and add a brake override to some models."
+    },
+    {
+      "year": "January 2010",
+      "title": "A second pedal problem",
+      "context": "A separate flaw has appeared: some pedals made by supplier CTS can stick or return slowly as they wear. On January 21 you recall 2.3 million US cars, but there's no fix ready yet. The eight models involved include the Camry and Corolla, your best sellers.",
+      "options": [
+        {
+          "text": "Keep selling. The flaw is rare, no crashes are tied to it, and a fix is weeks away.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Keep selling only cars built with pedals from a different supplier, and halt the rest quietly.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Stop selling all eight models and pause their North American production until a fix is ready.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "On January 26, 2010, Toyota halted US sales of all eight models and paused production at North American plants. US officials said they had pushed for it. On February 1 Toyota announced its fix, a small steel bar fitted inside the pedal in about 30 minutes, and rushed parts to dealers. The halt was costly and hurt Toyota's image, but it showed the company putting safety ahead of sales."
+    },
+    {
+      "year": "Feb. 2010",
+      "title": "Called before Congress",
+      "context": "Total recalls have passed 8 million cars worldwide, and a Prius brake recall followed in February. A US House committee invites you to testify. Critics say Toyota grew too fast and was slow to listen. Many suspect the cars' electronics, though your engineers say they are sound.",
+      "options": [
+        {
+          "text": "Testify in person, apologize, take responsibility, and announce a quality overhaul that you lead yourself.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Send your US executives to testify and firmly defend the electronics while engineers gather evidence.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pause all US sales until outside experts finish a full review of your electronic throttle system.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "On February 24, 2010, Toyoda told the committee he feared Toyota had grown too quickly and that its priorities had become confused. He promised outside quality advisers and a customer-first recall process. In March he chaired a new Special Committee for Global Quality, with regional quality chiefs, and Toyota began adding brake override to models worldwide. Still, the US fined Toyota a record $48.8 million in 2010 for slow defect reporting."
+    }
+  ],
+  "epilogue": "In February 2011 a 10-month NASA and NHTSA study found no electronic cause of unintended acceleration; the known causes were the mechanical faults already recalled. But in 2014 Toyota paid $1.2 billion to end a US criminal probe, admitting it had misled regulators and the public about those problems.",
+  "takeaways": {
+    "summary": "Toyota first treated the crisis as a floor-mat issue and was rebuked. It then halted sales and Toyoda took responsibility in person, but its early handling still cost it record fines.",
+    "outcome": "No electronic defect was found, but Toyota paid a record $48.8M in 2010 US fines and $1.2B in 2014.",
+    "points": [
+      "In a safety crisis, act on the worst case, not the most convenient one.",
+      "Short-term sales losses are cheaper than lost trust.",
+      "Being right on the technical facts doesn't excuse being slow to disclose."
+    ]
+  },
+  "sources": [
+    {
+      "title": "MPR News (AP): Toyota to replace 3.8M gas pedals",
+      "url": "https://www.mprnews.org/story/2009/11/25/toyota-to-replace-38m-gas-pedals"
+    },
+    {
+      "title": "NBC News: Toyota suspending sales of eight recalled cars",
+      "url": "https://www.nbcnews.com/id/wbna35086922"
+    },
+    {
+      "title": "Toyota: Testimony of Akio Toyoda, Feb. 24, 2010",
+      "url": "https://global.toyota/en/detail/2364044"
+    },
+    {
+      "title": "MPR News (AP): Government finds no electronic flaws in Toyotas",
+      "url": "https://www.mprnews.org/story/2011/02/08/toyota-investigation"
+    }
+  ]
+}

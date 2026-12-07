@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-22",
+  "company": "J.C. Penney",
+  "era": "2011–2013",
+  "role": "You're Ron Johnson, the new CEO of J.C. Penney. You built Apple's hugely successful retail stores and were hired to reinvent an aging US department store chain.",
+  "brief": "Penney has about 1,100 stores and $17.26 billion in yearly sales, but growth has stalled and its shoppers skew older. It runs roughly 600 sales events a year, and shoppers are trained to wait for a coupon. Activist investors pushed for a new leader, and you have promised a full transformation.",
+  "ticker": [
+    {
+      "value": "$17.26B",
+      "label": "revenue, fiscal 2011"
+    },
+    {
+      "value": "~600",
+      "label": "sales events a year"
+    },
+    {
+      "value": "~1,100",
+      "label": "stores"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Jan 2012",
+      "title": "What to do about endless sales",
+      "context": "Shoppers wait for coupons and markdowns, so the regular price means little. Margins suffer, and the constant promotions cost money to run. You think shoppers would prefer honest prices they can trust every day.",
+      "options": [
+        {
+          "text": "Keep the sales calendar and coupons, but cut the weakest promotions and put the savings into better brands.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "End coupons and nearly all sales. Cut regular prices about 40% and run a simple three-tier \"fair and square\" price plan.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Lower everyday prices over a year or two while keeping coupons for loyal shoppers, then phase them out slowly.",
+          "verdict": 2,
+          "ceo": false
+        }
+      ],
+      "reveal": "Johnson unveiled \"Fair and Square\" on January 25, 2012. Prices were cut about 40% for good, with three tiers: everyday prices, month-long values, and \"best prices\" on the first and third Friday of each month. Coupons and most sales events were gone. Investors loved it: the stock jumped 24% to about $43."
+    },
+    {
+      "year": "Feb 2012",
+      "title": "Test it first, or go all in?",
+      "context": "The new pricing is due to start on February 1. Penney has over 1,000 stores, so you could try the plan in a group of them first. But a test takes time, and running two systems would delay the cost savings you are counting on.",
+      "options": [
+        {
+          "text": "Run the new pricing in a few dozen stores for several months and compare results before going chainwide.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Launch chainwide, but keep a backup plan to bring back some coupons if traffic drops sharply.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Launch everywhere on day one with no customer testing. A half-measure would only confuse shoppers.",
+          "verdict": 0,
+          "ceo": true
+        }
+      ],
+      "reveal": "The new pricing went live in every store on February 1 without being tested first. Board members later admitted that was a problem. In the first quarter, sales fell 20% and same-store sales dropped 18.9%. Penney lost $163 million, against a $64 million profit a year earlier. The stock fell 19.7% in one day, its biggest drop since at least 1972."
+    },
+    {
+      "year": "Summer 2012",
+      "title": "Sales are falling. Now what?",
+      "context": "Shoppers used to coupons and markdowns aren't buying into the new prices. Rivals like Kohl's are offering more deals. Your plan also calls for turning each store into 80 to 100 branded \"shops,\" like a street of small boutiques, finished by 2015.",
+      "options": [
+        {
+          "text": "Stay the course: simplify pricing even further and speed up the new brand shops to give shoppers a reason to come.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Bring back coupons and regular sales now to win back core shoppers, and slow down the shops rollout.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Keep everyday pricing but add a loyalty program and some targeted deals while the shops are tested.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "From August 1, Penney dropped the month-long deals and turned the Friday deals into clearance. Johnson summed it up as going \"from 590 to 3 to 1.\" Brand shops for Levi's, Joe Fresh and others began opening and did better than the rest of the store. But it wasn't enough. For 2012, revenue fell 25% to $12.98 billion and Penney lost $985 million."
+    }
+  ],
+  "epilogue": "In April 2013, after about 16 months, the board ousted Johnson and brought back Mike Ullman, the CEO he had replaced. Shares had lost half their value since Johnson took over. Penney quickly brought back coupons and weekly sales. The episode became a classic warning about changing what loyal customers expect without testing it first.",
+  "takeaways": {
+    "summary": "Johnson scrapped coupons and sales overnight, launched without testing, and stuck with the plan as shoppers left. Penney's sales fell 25% in a year.",
+    "outcome": "Penney lost $985 million in 2012, and Johnson was ousted after about 16 months.",
+    "points": [
+      "Test a big change on a small scale before betting the whole company.",
+      "Customer habits are part of what you sell; change them gradually.",
+      "When early data turns bad, question the plan, not just the details."
+    ]
+  },
+  "sources": [
+    {
+      "title": "CBS News Texas: JC Penney Ousts CEO Ron Johnson",
+      "url": "https://www.cbsnews.com/texas/news/jc-penney-ousts-ceo-ron-johnson-fired-after-months"
+    },
+    {
+      "title": "The Daily Record (AP): JC Penney tweaks pricing strategy again",
+      "url": "https://thedailyrecord.com/2012/07/26/jc-penney-tweaks-pricing-strategy-again/"
+    },
+    {
+      "title": "PR Newswire: jcpenney's Transformation Plans Revealed at Launch Event in New York City",
+      "url": "https://prnewswire.com/news-releases/jcpenneys-transformation-plans-revealed-at-launch-event-in-new-york-city-138045223.html"
+    },
+    {
+      "title": "JCK: Learning the Wrong Lessons From the J.C. Penney Disaster",
+      "url": "https://www.jckonline.com/editorial-article/learning-the-wrong-lessons-from-the-jc-penney-disaster/"
+    }
+  ]
+}

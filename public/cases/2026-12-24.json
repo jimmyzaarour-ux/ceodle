@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24",
+  "company": "Fiat",
+  "era": "2004–2009",
+  "role": "You're Sergio Marchionne, just named CEO of Fiat, the Italian industrial group that makes Fiat cars.",
+  "brief": "It's June 2004. Fiat lost more than €6 billion from 2001 to 2003, and chairman Umberto Agnelli has just died. Fiat's car unit is weighed down by debt. Its one big card is a deal from 2000 with General Motors that may let Fiat force GM to buy the car business.",
+  "ticker": [
+    { "value": "€6B+", "label": "losses, 2001–2003" },
+    { "value": "$10.4B", "label": "Fiat Auto debt, early 2005" },
+    { "value": "90%", "label": "of Fiat Auto GM could be forced to buy" }
+  ],
+  "decisions": [
+    {
+      "year": "Early 2005",
+      "title": "The GM option",
+      "context": "Under a 2000 pact, Fiat holds a \"put\": the right to make GM buy the 90% of Fiat Auto it doesn't own. GM says changes at Fiat have voided it. Mediation that began in December has failed. GM is also cutting about 12,000 jobs of its own in Europe.",
+      "options": [
+        { "text": "Exercise the put and take GM to court. If you win, GM must buy Fiat's car business and its losses.", "verdict": 0, "ceo": false },
+        { "text": "Use the threat of a court fight to make GM pay for Fiat to give up the put, and end the partnership.", "verdict": 2, "ceo": true },
+        { "text": "Drop the dispute quietly to keep GM as a friendly partner for shared engines and parts.", "verdict": 1, "ceo": false }
+      ],
+      "reveal": "On February 13, 2005, Marchionne and GM boss Rick Wagoner signed a deal. GM agreed to pay Fiat $2 billion, partly for Fiat assets, and to hand back its 10% stake in Fiat Auto. Fiat gave up the put. Fiat shares opened 7.6% higher the next day. GM's Wagoner said the deal avoided a likely long and bitter legal fight."
+    },
+    {
+      "year": "2005–2007",
+      "title": "What to do with the cash",
+      "context": "Fiat is free of GM and has fresh cash, but its cars still sell poorly. You need a hit. One idea is a modern take on the classic tiny Fiat 500, a car many Italians love. Small cars earn thin margins, though, and a retro car could look like a gimmick.",
+      "options": [
+        { "text": "Use the money to pay down debt and cut costs. Hold off on big new car launches until Fiat is stable.", "verdict": 1, "ceo": false },
+        { "text": "Look for a new merger partner right away. A carmaker this size may not survive alone.", "verdict": 0, "ceo": false },
+        { "text": "Fix costs and invest in new cars, with a stylish new 500 as the brand's flagship.", "verdict": 2, "ceo": true }
+      ],
+      "reveal": "Helped by the GM money, Fiat returned to profit in 2005, Marchionne's first full year. The new Fiat 500 debuted on July 4, 2007, with about 250,000 people at the launch events and models on show in 30 Italian cities. It was named 2008 European Car of the Year. The millionth new 500 was built in 2012."
+    },
+    {
+      "year": "2009",
+      "title": "Chrysler in bankruptcy",
+      "context": "Chrysler filed for bankruptcy on April 30, 2009. It needs small, fuel-efficient cars and engines, which Fiat has. US taxpayer money is funding its rescue, but a partner is needed. Fiat is far stronger than in 2004.",
+      "options": [
+        { "text": "Stay out. Chrysler is bankrupt and risky, and Fiat should focus on its own markets.", "verdict": 1, "ceo": false },
+        { "text": "Take a stake in Chrysler in return for Fiat's small-car and engine technology, putting in no cash.", "verdict": 2, "ceo": true },
+        { "text": "Buy control of Chrysler for cash now, while its price is at rock bottom.", "verdict": 0, "ceo": false }
+      ],
+      "reveal": "On June 10, 2009, about five weeks after the filing, Fiat closed the deal. It put in no money, only small-car and engine technology, and got 20% of the new Chrysler, with a path to 35%. A union retiree health trust got 55%, and the US and Canadian governments 10% combined. Marchionne became Chrysler's CEO."
+    }
+  ],
+  "epilogue": "Fiat later raised its stake and completed the takeover of Chrysler. From 2004, Marchionne tripled Fiat's revenue, operating profit and share price, according to the Irish Times. The new 500 passed two million built in 2017. The turnaround showed how a weak hand can be played well with patience and leverage.",
+  "takeaways": {
+    "summary": "Marchionne turned a contract clause into $2 billion, used it to rebuild Fiat around new cars like the 500, then used Fiat's technology instead of cash to win a stake in Chrysler.",
+    "outcome": "Fiat went from billions in losses to owning Chrysler, with revenue, operating profit and share price tripled.",
+    "points": [
+      "Know exactly what your leverage is worth, and to whom.",
+      "Fresh cash buys time; spend it on what customers want.",
+      "Trade what you have in surplus for what you can't afford."
+    ]
+  },
+  "sources": [
+    { "title": "NBC News (AP): GM to pay Fiat $2 billion to resolve dispute", "url": "https://www.nbcnews.com/news/amp/wbna6964545" },
+    { "title": "Wikipedia: Fiat 500 (2007)", "url": "https://en.wikipedia.org/wiki/Fiat_500_(2007)" },
+    { "title": "Irish Times: Sergio Marchionne: Fiat's fix-it man is out to prove he's a car guy too", "url": "https://www.irishtimes.com/life-and-style/motors/sergio-marchionne-fiat-s-fix-it-man-is-out-to-prove-he-s-a-car-guy-too-1.1819403" },
+    { "title": "MPR News (AP): Fiat acquisition of Chrysler complete", "url": "https://www.mprnews.org/story/2009/06/10/fiat_chrysler" }
+  ]
+}

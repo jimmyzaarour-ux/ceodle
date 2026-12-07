@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-23",
+  "company": "Xerox",
+  "era": "2000–2005",
+  "role": "You're Anne Mulcahy, a Xerox veteran of more than 20 years, most of them in sales. You became president in May 2000 and take over as CEO in August 2001.",
+  "brief": "Xerox, the company that made \"xerox\" a verb, is running out of money. Debt is over $17 billion, cash has dropped to about $100 million, and the SEC is probing accounting problems at its Mexico unit. Your outside advisers think the company should file for bankruptcy.",
+  "ticker": [
+    { "value": "$17B+", "label": "in debt" },
+    { "value": "~$100M", "label": "cash at the low point" },
+    { "value": "58", "label": "banks on the credit line" }
+  ],
+  "decisions": [
+    {
+      "year": "2000–2001",
+      "title": "File for bankruptcy?",
+      "context": "Xerox lost $273 million in 2000. Its credit line needs all 58 lending banks to agree to keep it going. Advisers say Chapter 11 court protection would freeze the debts and give you room to restructure. Customers and staff are nervous.",
+      "options": [
+        { "text": "Take the advice and file for Chapter 11. A court-run reset of the debt is cleaner than months on the edge.", "verdict": 1, "ceo": false },
+        { "text": "Refuse to file. Lobby the banks one by one, raise cash fast by selling assets, and fix costs yourself.", "verdict": 2, "ceo": true },
+        { "text": "Look for a buyer or merger partner with deep pockets, and let them carry the debt.", "verdict": 0, "ceo": false }
+      ],
+      "reveal": "Mulcahy refused to file. Wharton reports Xerox probably would have filed but for her strong opposition. She won over all but two of the 58 banks, and Xerox raised about $2.5 billion quickly. The market was not convinced at first: the stock fell 15% the day she was named CEO in 2001."
+    },
+    {
+      "year": "2001",
+      "title": "Where to cut",
+      "context": "You need deep savings now. Your small office and home office arm, which sells inkjet printers through retail, is a division you started. It lost $82 million before tax in early 2001 on $139 million of sales. Research labs are a big cost too, and Xerox hasn't brought new products to market in a long time.",
+      "options": [
+        { "text": "Keep the inkjet arm, since home printing is a growth market, and fund it by trimming research spending.", "verdict": 0, "ceo": false },
+        { "text": "Cut every unit by the same share, research included, so the pain is spread fairly.", "verdict": 1, "ceo": false },
+        { "text": "Shut the inkjet arm, slash spending and overhead hard, but leave the research budget untouched.", "verdict": 2, "ceo": true }
+      ],
+      "reveal": "In June 2001 Xerox said it would wind down its personal inkjet and copier products within six months. It cut capital spending by half and sales and admin costs by a third. Staff fell from about 80,000 to 58,000. But Mulcahy did not take money out of research, arguing that without new products the recovery would only be temporary."
+    },
+    {
+      "year": "2002",
+      "title": "Facing the SEC",
+      "context": "The SEC says Xerox misled investors from 1997 to 2000, mainly by booking lease revenue up front instead of over the life of each contract. A long fight would drag on while you try to win back banks and customers. A settlement means rewriting years of results in public.",
+      "options": [
+        { "text": "Settle now: pay a fine, restate four years of results without admitting guilt, and move on.", "verdict": 2, "ceo": true },
+        { "text": "Fight the charges in court. The cash was real, and only the timing of revenue is in question.", "verdict": 0, "ceo": false },
+        { "text": "Keep negotiating for a narrower restatement, even if it takes many more months to settle.", "verdict": 1, "ceo": false }
+      ],
+      "reveal": "In April 2002 Xerox settled. It paid a $10 million penalty, neither admitted nor denied wrongdoing, and restated 1997–2000, shifting more than $2 billion of equipment sales between periods. With the probe behind it, Xerox returned to full-year profit by the end of 2002."
+    }
+  ],
+  "epilogue": "In 2004 Xerox earned $859 million on $15.7 billion of sales, and sales grew for the first time since 2000. It halved its debt and doubled its equity. In the five years to late 2005 its stock returned 75%, while the broad US market lost 6%. Mulcahy stayed CEO until 2009.",
+  "takeaways": {
+    "summary": "Mulcahy refused bankruptcy, cut deep but spared research, and settled with the SEC to clear the decks. Each step bought time and trust for the next.",
+    "outcome": "Xerox avoided bankruptcy and earned $859 million in 2004, with debt cut in half.",
+    "points": [
+      "Outside advice is input, not a verdict; you own the call.",
+      "When cutting costs, protect what creates your future.",
+      "Settle old problems fast so you can focus on the fix."
+    ]
+  },
+  "sources": [
+    { "title": "Knowledge at Wharton: The Cow in the Ditch: How Anne Mulcahy Rescued Xerox", "url": "https://knowledge.wharton.upenn.edu/article/the-cow-in-the-ditch-how-anne-mulcahy-rescued-xerox/" },
+    { "title": "Stanford GSB: Anne Mulcahy: The Keys to Turnaround at Xerox", "url": "https://www.gsb.stanford.edu/insights/anne-mulcahy-keys-turnaround-xerox" },
+    { "title": "The Register: Xerox abandons SOHO sector", "url": "https://www.theregister.com/2001/06/14/xerox_abandons_soho_sector/" },
+    { "title": "Wikipedia: Xerox", "url": "https://en.wikipedia.org/wiki/Xerox" }
+  ]
+}

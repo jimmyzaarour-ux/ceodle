@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-20",
+  "company": "Continental Airlines",
+  "era": "1994–1997",
+  "role": "You're Gordon Bethune, a former Boeing executive who joined Continental Airlines in 1994 and became its CEO late that year.",
+  "brief": "Continental has been through bankruptcy twice and just lost $613 million in 1994. It sits near the bottom of government rankings for customer service. A cash crunch is looming, the fleet is old, and staff morale is low.",
+  "ticker": [
+    {
+      "value": "$613M",
+      "label": "net loss, 1994"
+    },
+    {
+      "value": "2",
+      "label": "past bankruptcies"
+    },
+    {
+      "value": "60%",
+      "label": "of flights on low-fare Lite"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Early 1995",
+      "title": "What to do about Continental Lite",
+      "context": "Continental Lite, a short-hop, low-fare network launched in late 1993, grew to about 1,000 daily flights and now makes up about 60% of departures. It copies Southwest's model but has never turned a profit. Cash is running low.",
+      "options": [
+        {
+          "text": "Keep Lite, but slash its costs harder. Low fares are the future, and you've already invested heavily in it.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Scrap Lite, cut the money-losing routes, and focus flying on your big hubs in Newark, Houston and Cleveland.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Shrink Lite to its best routes and keep it as a separate brand while you work out a long-term plan.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Bethune's \"Go Forward\" plan had four parts: Fly to Win, Fund the Future, Make Reliability a Reality and Working Together. Under it, Continental pulled out of unprofitable routes, mostly Lite flights, and scrapped Lite. Domestic capacity fell about 18% in a year, 24 wide-body jets were retired, and Greensboro was cut from 43 daily departures to 11. A debt deal deferred about $370 million in payments."
+    },
+    {
+      "year": "Feb 1995",
+      "title": "Getting planes to leave on time",
+      "context": "Continental has never ranked first in monthly on-time results since the government began publishing them in 1987. Late flights cost money, and customers notice. Workers have been through layoffs and are paid below industry rates.",
+      "options": [
+        {
+          "text": "Hire consultants to redesign operations and tie managers' bonuses to on-time results.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pad the schedules so more flights count as on time, and save money for new planes.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Pay every employee below manager level $65 for each month Continental ranks in the top half for on-time flights.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Starting in February 1995, staff up to the manager level got $65 for each month Continental ranked in the top half of major carriers. It placed in the top half in nine of the next 11 months, was first in three, and was first for the fourth quarter. In 1995 Continental earned a record $224 million, its first annual profit since 1986, after paying $31 million in employee profit sharing."
+    },
+    {
+      "year": "1996",
+      "title": "Sharing the gains",
+      "context": "The airline is profitable again and has over $1 billion in cash, but it still carries about $1.9 billion in long-term debt. Employees took deep cuts in the bad years and their base pay is still behind other airlines.",
+      "options": [
+        {
+          "text": "Raise pay toward industry levels over three years, and lift the on-time bonus to $100 for months ranked first.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep wages flat and use the profits to pay down debt fast. One good year doesn't make a recovery.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Use the cash to expand quickly into new cities and grab market share while rivals are weak.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "From July 1996, non-union staff got raises under a three-year plan to bring base pay closer to industry levels. The bonus became $65 for ranking second or third and $100 for first. Continental ranked first five times in 1996, won the J.D. Power award for customer satisfaction among major carriers, and earned $319 million."
+    }
+  ],
+  "epilogue": "In 1997 Continental earned $385 million, including $126 million in profit sharing and on-time bonuses. During Bethune's time as CEO its share price rose from about $2 to over $50. Fortune named it the most admired global airline in 2004, the year he retired.",
+  "takeaways": {
+    "summary": "Bethune first stopped the cash drain by cutting Lite and money-losing routes, then paid every worker to fix reliability, then shared the profits once they came.",
+    "outcome": "Continental went from a $613 million loss in 1994 to a $385 million profit in 1997.",
+    "points": [
+      "Stop doing what loses money before trying anything new.",
+      "Pick one clear, measurable goal and reward everyone for hitting it.",
+      "Share the gains with the people who made them, or they won't do it twice."
+    ]
+  },
+  "sources": [
+    {
+      "title": "SEC: Continental Airlines 10-K for 1995",
+      "url": "https://www.sec.gov/Archives/edgar/data/319687/000095012996000217/0000950129-96-000217.txt"
+    },
+    {
+      "title": "SEC: Continental Airlines 10-K for 1996",
+      "url": "https://www.sec.gov/Archives/edgar/data/319687/000031968797000002/0000319687-97-000002.txt"
+    },
+    {
+      "title": "Aviation Strategy: Continental: balancing rapid growth and profit margins",
+      "url": "https://aviationstrategy.aero/newsletter/Sep-1998/7/Continental:balancing-rapid-growth-and-profit-margins"
+    },
+    {
+      "title": "Wikipedia: Gordon Bethune",
+      "url": "https://en.wikipedia.org/wiki/Gordon_Bethune"
+    }
+  ]
+}

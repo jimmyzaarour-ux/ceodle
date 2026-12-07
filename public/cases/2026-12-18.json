@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-18",
+  "company": "Quaker Oats",
+  "era": "1994–1997",
+  "role": "You're William Smithburg, chairman and CEO of Quaker Oats, the Chicago maker of oatmeal, cereal and Gatorade.",
+  "brief": "Quaker bought Gatorade in 1983, and you turned it into a big success. Now Snapple, the quirky iced tea and juice brand, is for sale. You think you can repeat the Gatorade story, but Snapple's growth is starting to slow.",
+  "ticker": [
+    {
+      "value": "$1.7B",
+      "label": "price to buy Snapple"
+    },
+    {
+      "value": "1983",
+      "label": "year Quaker bought Gatorade"
+    },
+    {
+      "value": "~$1B",
+      "label": "too much, some analysts said"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1994",
+      "title": "Buy Snapple?",
+      "context": "Snapple can be had for about $1.7 billion. Wall Street says that's too high, maybe by $1 billion. Snapple's sales were slipping even as talks went on. But a second \"good for you\" drink next to Gatorade is tempting.",
+      "options": [
+        {
+          "text": "Walk away. The price assumes years of fast growth that is already fading.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Pay the $1.7 billion. Gatorade proves you know how to grow a drink brand.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Make a much lower offer and be ready to lose the deal to another buyer.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "In late 1994 Quaker bought Snapple for $1.7 billion. Smithburg was sure he could repeat Gatorade's success, even though Wall Street thought he had overpaid. The deal also added debt, and Quaker later sold its frozen food plant partly to pay it down."
+    },
+    {
+      "year": "1995",
+      "title": "Merging two drink businesses",
+      "context": "Gatorade sells mostly in supermarkets. Snapple sells mostly one bottle at a time in convenience stores, through independent distributors who push it hard. Running both through one system would save money.",
+      "options": [
+        {
+          "text": "Move Snapple's supermarket sales into Gatorade's warehouse system. Leave distributors the small stores.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Keep Snapple's distributors and their routes as they are. Share only back-office costs.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Test the merged system in a few regions first, with distributors' input, before going national.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Quaker sold Snapple straight to supermarkets through Gatorade's chain, without consulting the distributors. They were left with drugstores and small shops, earned less, and lost their reason to push Snapple. Sales and market share fell. Analysts later said Quaker had completely disrupted Snapple's distribution system."
+    },
+    {
+      "year": "Early 1997",
+      "title": "Fix it or sell it?",
+      "context": "Quaker scrapped Snapple's quirky ads, cut flavors and changed the packaging. In summer 1996 it gave away $40 million of free drinks. None of it lifted sales. Sales fell to about $550 million and Snapple lost over $100 million. A new Snapple boss from smaller drink brands started in August 1996.",
+      "options": [
+        {
+          "text": "Spend more under Quaker: a bigger ad push and new flavors to win back shoppers.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Spin Snapple off as its own company with drink-industry managers, and keep a stake in any rebound.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Sell Snapple now to the best bidder, take the loss, and refocus on Gatorade and cereal.",
+          "verdict": 1,
+          "ceo": true
+        }
+      ],
+      "reveal": "In March 1997 Quaker agreed to sell Snapple to Triarc, owner of RC Cola and Arby's, for $300 million. Quaker took a charge of about $1.4 billion. An analyst worked out that Quaker had lost $1.6 million for every day it owned Snapple. In April 1997 Smithburg resigned."
+    }
+  ],
+  "epilogue": "Selling stopped the bleeding, but at the bottom. In September 2000, about three years later, Triarc sold Snapple to Cadbury Schweppes for $1.45 billion. Quaker's new CEO, Robert Morrison, came from Kraft. Snapple is often called a textbook example of what can go wrong in a merger.",
+  "takeaways": {
+    "summary": "Quaker overpaid for Snapple, then forced it into Gatorade's system and drove off the distributors who made it work. It sold out at a huge loss.",
+    "outcome": "Bought for $1.7 billion in 1994, Snapple was sold for $300 million in 1997.",
+    "points": [
+      "Past success in one business doesn't prove it will work in another.",
+      "Before merging systems, learn why the one you bought works.",
+      "Keep partners who drive sales on board, or they'll stop selling."
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Moscow Times: Quaker Sells Snapple for Over $1Bln Loss",
+      "url": "https://www.themoscowtimes.com/archive/quaker-sells-snapple-for-over-1bln-loss"
+    },
+    {
+      "title": "Encyclopedia.com: Snapple Beverage Corp.",
+      "url": "https://www.encyclopedia.com/economics/economics-magazines/snapple-beverage-corp"
+    },
+    {
+      "title": "Wikipedia: Snapple",
+      "url": "https://en.wikipedia.org/wiki/Snapple"
+    },
+    {
+      "title": "Encyclopedia.com: Quaker Oats Co.",
+      "url": "https://encyclopedia.com/economics/economics-magazines/quaker-oats-co"
+    }
+  ]
+}
