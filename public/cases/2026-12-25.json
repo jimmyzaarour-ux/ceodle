@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-25",
+  "company": "Disney",
+  "era": "2005–2006",
+  "role": "You're Bob Iger, the new CEO of the Walt Disney Company. You were promoted from chief operating officer to succeed Michael Eisner in October 2005.",
+  "brief": "Disney's own animation studio is slumping, and its best animated hits now come from Pixar, a partner it does not own. Pixar's boss, Steve Jobs, feuded openly with Eisner, and talks to extend the partnership collapsed in 2004. The current deal ends in June 2006 with the release of \"Cars.\" Disney's stock has gone nowhere for years.",
+  "ticker": [
+    {
+      "value": "$3B+",
+      "label": "box office of Disney-Pixar films"
+    },
+    {
+      "value": "60%",
+      "label": "Disney's share of Pixar film profits"
+    },
+    {
+      "value": "June 2006",
+      "label": "Pixar distribution deal ends"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Fall 2005",
+      "title": "What to do about Pixar",
+      "context": "Pixar wants to own its future films outright and pay Disney only a flat fee to distribute them. Under Eisner, Disney set up Circle Seven, a unit to make sequels to Pixar hits like \"Toy Story\" without Pixar. Your own animated film, \"Chicken Little,\" is about to open.",
+      "options": [
+        {
+          "text": "Repair things with Steve Jobs and explore buying Pixar outright, so its films and its people become part of Disney.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Let the deal lapse and have Circle Seven make sequels to the Pixar films Disney co-made, without Pixar.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Give Pixar the distribution deal it wants: it owns its films, and Disney earns a fee for releasing them.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Iger made fixing the relationship with Jobs an early priority. After a 2005 parade at the new Hong Kong Disneyland, he noticed none of the recent characters on show were Disney-made. An analysis he ordered found Disney had lost money on animation over the past decade. He concluded that Disney needed to buy Pixar. \"Chicken Little\" made about $315 million worldwide but got poor reviews."
+    },
+    {
+      "year": "Jan 2006",
+      "title": "How much to pay for Pixar?",
+      "context": "Jobs is willing to sell, but Pixar is not cheap, and Jobs owns about half of it. Paying in Disney shares would make him a major Disney owner with real influence. Critics will say Disney is overpaying for a studio that has released only six feature films.",
+      "options": [
+        {
+          "text": "Make a lower bid in cash so Jobs gets no big stake in Disney, and walk away if he says no.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Skip the purchase. Sign a new long-term distribution deal and keep building up Disney's own studio instead.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pay a full price in Disney stock, making Jobs Disney's largest shareholder and giving him a board seat.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "On January 24, 2006, Disney agreed to buy Pixar in an all-stock deal worth $7.4 billion, or $6.3 billion after Pixar's cash of just over $1 billion. Pixar holders got 2.3 Disney shares for each Pixar share. Jobs became Disney's largest individual shareholder, with about 7%, and joined its board. The deal closed on May 5, 2006."
+    },
+    {
+      "year": "2006",
+      "title": "Who runs Disney animation now?",
+      "context": "You now own both Pixar, in Emeryville near San Francisco, and Disney's own struggling studio in Burbank. Pixar's leaders are Ed Catmull, its president, and John Lasseter, its creative chief. Many fear Disney's bigger, slower culture will smother Pixar.",
+      "options": [
+        {
+          "text": "Merge both studios into one Disney animation unit so the best people and tools can be shared across every film.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Put Catmull and Lasseter in charge of Disney's own studio too, but keep the two studios fully separate.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Leave Pixar alone to run itself, and keep Disney's own studio under its current leaders.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Catmull became president and Lasseter chief creative officer of both Pixar and Disney Animation. They kept the studios distinct, with no borrowing of staff between them. Circle Seven closed in May 2006, and Pixar made its own \"Toy Story 3.\" Disney Animation slowly recovered: \"Tangled\" made $592 million in 2010, and \"Frozen\" made $1.29 billion in 2013 and won the Oscar."
+    }
+  ],
+  "epilogue": "Pixar stayed in Emeryville with its own culture, while its leaders rebuilt Disney's home studio. \"Frozen\" became Disney Animation's first film to pass $1 billion worldwide and won the studio its first Oscar for best animated feature. Pixar itself made \"Cars\" and \"Toy Story 3\" under Disney ownership.",
+  "takeaways": {
+    "summary": "Iger mended ties with Jobs, paid $7.4 billion in stock for Pixar, then put Pixar's leaders over Disney's own studio while keeping the two apart. Disney Animation went on to make \"Frozen.\"",
+    "outcome": "Disney Animation recovered, and \"Frozen\" made $1.29 billion and won the studio's first animated-feature Oscar.",
+    "points": [
+      "When a feud blocks a vital deal, a new leader can reset it by starting fresh.",
+      "Sometimes you buy a company for its people and culture, not just its products.",
+      "After a deal, protect what made the target great instead of merging it away."
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Walt Disney Company: Disney to Acquire Pixar",
+      "url": "https://thewaltdisneycompany.com/disney-to-acquire-pixar/"
+    },
+    {
+      "title": "CBS News: Disney Seals Pixar Deal",
+      "url": "https://www.cbsnews.com/news/disney-seals-pixar-deal"
+    },
+    {
+      "title": "Wikipedia: Circle 7 Animation",
+      "url": "https://en.wikipedia.org/wiki/Circle_7_Animation"
+    },
+    {
+      "title": "Wikipedia: Walt Disney Animation Studios",
+      "url": "https://en.wikipedia.org/wiki/Walt_Disney_Animation_Studios"
+    }
+  ]
+}

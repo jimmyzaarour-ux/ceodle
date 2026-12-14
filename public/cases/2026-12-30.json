@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-30",
+  "company": "Adobe",
+  "era": "2011–2014",
+  "role": "You're Shantanu Narayen, CEO of Adobe. Your Photoshop, Illustrator and other creative apps are industry standards, sold as boxed Creative Suite software.",
+  "brief": "Adobe sells Creative Suite as a perpetual license. Customers pay once, often over $1,000 for a bundle, and many skip upgrades. A new version ships about every two years, so revenue comes in bursts. Piracy is common. Online services are growing, and you wonder if a monthly subscription would work better for Adobe and its users.",
+  "ticker": [
+    {
+      "value": "$1,899",
+      "label": "boxed CS6 Design & Web Premium"
+    },
+    {
+      "value": "~2 yrs",
+      "label": "between Creative Suite releases"
+    },
+    {
+      "value": "~9%",
+      "label": "growth Wall Street was told for FY2012"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Oct 2011",
+      "title": "How do you introduce subscriptions?",
+      "context": "You want to move toward a monthly plan that bundles the apps with online services. But millions of loyal users like owning their software, and the boxed suite is a big, profitable business. Nobody knows how many will pay every month.",
+      "options": [
+        {
+          "text": "Launch a subscription called Creative Cloud next to the boxed suite. Let customers choose, and learn what they like.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep selling boxes, but change upgrade rules and raise prices so more users buy each new version.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Go subscription-only right away. Running two models at once will just slow the switch and confuse buyers.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Adobe announced Creative Cloud in October 2011 and launched it in 2012 alongside Creative Suite 6. Buyers could still get the box, or pay monthly for every app plus online services. Adobe's plans assumed about $40 a month per subscriber. Running both gave Adobe real data on demand before it bet everything on the new model."
+    },
+    {
+      "year": "Nov 2011",
+      "title": "What do you tell Wall Street?",
+      "context": "Subscriptions bring in less money up front than a one-time box sale, so short-term revenue will look worse. At your analyst day, investors expect about 9% growth next year. You're also exiting some slow-growing business lines.",
+      "options": [
+        {
+          "text": "Keep the 9% forecast and count on strong CS6 upgrade sales to cover any gap from subscriptions.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Cut the forecast now, explain the subscription hit, and set long-term goals for recurring revenue and subscribers.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Give no new long-term targets. Wait until subscriptions are big enough that the results speak for themselves.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Adobe cut its fiscal 2012 growth forecast to 4–6%, from about 9%. Roughly $40 million of the gap came from the move to subscriptions. It set new targets: recurring revenue at 40% of sales by fiscal 2015, and about 800,000 added subscribers. The stock fell, closing one day that week down 7.7% at $28.08. But investors now knew what to measure."
+    },
+    {
+      "year": "May 2013",
+      "title": "Is it time to stop selling the box?",
+      "context": "Creative Cloud has about 500,000 paying subscribers, and the next big update is ready. You could keep both models, or put all new features only in the cloud. Users are vocal, and many hate the idea of renting tools they've used for years.",
+      "options": [
+        {
+          "text": "Keep both: ship a boxed Creative Suite 7 alongside Creative Cloud, and let users move at their own pace.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Announce cloud-only, but back down and bring back a boxed version if the user backlash gets loud.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "End Creative Suite. No CS7: new features come only through Creative Cloud. CS6 stays on sale with bug fixes only.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "On May 6, 2013, Adobe said there would be no CS7. A petition to bring back perpetual licenses got over 4,400 signatures in four days and over 30,000 within weeks. Adobe held firm. Fiscal 2013 revenue fell to $4.06 billion from $4.40 billion, and profit dropped by about two-thirds. But paid subscriptions hit about 1.44 million, and the stock jumped about 10% on the year-end results."
+    }
+  ],
+  "epilogue": "Adobe reported Creative recurring revenue of $768 million at the end of 2013. By mid-2014 it had 2.3 million Creative Cloud subscribers, and recurring revenue was slightly over half of total sales. The CFO told investors to judge the business by annualized recurring revenue. Adobe shares hit record highs, and the switch became a model for software companies moving to subscriptions.",
+  "takeaways": {
+    "summary": "Narayen tested subscriptions next to the box, reset Wall Street's expectations early, then went cloud-only despite a user petition. Revenue dipped, but recurring revenue grew fast.",
+    "outcome": "By mid-2014 Adobe had 2.3 million Creative Cloud subscribers and record-high shares.",
+    "points": [
+      "Run the new model next to the old one before you bet on it.",
+      "When a change will hurt short-term numbers, say so early and explain what to watch.",
+      "Once the data backs a hard change, commit; half-measures keep both costs."
+    ]
+  },
+  "sources": [
+    {
+      "title": "IBTimes: Adobe Outlines Major Changes at Analyst Day",
+      "url": "https://www.ibtimes.com/adobe-outlines-major-changes-analyst-day-367830"
+    },
+    {
+      "title": "Computerworld: Backlash begins against Adobe's subscription-only plan",
+      "url": "https://www.computerworld.com/article/2497273/backlash-begins-against-adobe-s-subscription-only-plan.html"
+    },
+    {
+      "title": "SEC (Adobe 8-K): Q4 and fiscal 2013 financial results",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634313000061/adbeex991q413.htm"
+    },
+    {
+      "title": "Fortune: For Adobe, cloud traction leads to record high stock price",
+      "url": "https://fortune.com/2014/06/18/for-adobe-cloud-traction-leads-to-record-high-stock-price/"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-29",
+  "company": "Ørsted (DONG Energy)",
+  "era": "2012–2017",
+  "role": "You're Henrik Poulsen, the new CEO of DONG Energy, Denmark's state-controlled energy company. You came over from telecom firm TDC in 2012, after your predecessor left abruptly.",
+  "brief": "DONG drills for oil and gas, sells gas and runs coal plants. In 2008, 85% of its heat and power came from fossil fuels. Its \"85/15\" vision aims to flip that to 85% green, and it builds offshore wind farms. But gas prices have fallen, gas contracts are losing money, and debt is climbing. In October 2012, S&P cut its credit rating.",
+  "ticker": [
+    {
+      "value": "BBB+",
+      "label": "S&P rating after Oct 2012 cut"
+    },
+    {
+      "value": "DKK -4.0B",
+      "label": "net result, 2012"
+    },
+    {
+      "value": "85%",
+      "label": "fossil share of power and heat, 2008"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Late 2012",
+      "title": "Debt is rising and the rating is slipping",
+      "context": "Gas losses are eating cash, while offshore wind farms need billions of kroner up front. Net debt is heading past DKK 33 billion. Another downgrade would make borrowing much more expensive. You need a plan fast.",
+      "options": [
+        {
+          "text": "Pause new offshore wind projects to save cash, and lean on the oil, gas and power plants that still bring money in.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Launch an action plan: cut costs, sell assets that aren't core, and bring in at least DKK 6–8 billion of new equity.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Ask the Danish state, the main owner, to cover the gap with fresh money and keep the current strategy unchanged.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Poulsen called the 2012 results \"not satisfactory.\" DONG lost DKK 4.0 billion, against a DKK 2.9 billion profit in 2011, mostly from gas losses and provisions. In late 2012 and early 2013 he set out an action plan: cost cuts, sales of non-core assets and at least DKK 6–8 billion of new equity. He also made return on capital the company's main financial target."
+    },
+    {
+      "year": "2013",
+      "title": "Who puts in the new money?",
+      "context": "You need billions in fresh equity, meaning new shares sold to investors. The state wants to keep control. A stock market listing would take time, and markets are shaky. A big outside investor could move faster, but selling a stake in a national energy company will be politically touchy.",
+      "options": [
+        {
+          "text": "Sell new shares to Goldman Sachs funds and two Danish pension funds, with a plan to list the company on the stock market later.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Hold off and rush a stock market listing instead, even if a weak market means selling shares cheaply.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Skip new equity and sell big stakes in your best offshore wind farms to raise cash quickly.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "In October 2013, DONG agreed a DKK 11 billion capital increase: DKK 8 billion from Goldman Sachs funds, DKK 2.2 billion from pension fund ATP and DKK 0.8 billion from PFA. It valued DONG at DKK 31.5 billion before the new money. The state's stake fell from about 81% to about 60%. The deal was so controversial in Denmark that a party quit the government over it."
+    },
+    {
+      "year": "2016",
+      "title": "What to do with oil and gas?",
+      "context": "In June 2016, DONG listed on the Copenhagen stock exchange at a value of about DKK 98 billion. Offshore wind is now cost-competitive with new coal and gas power. But DONG still owns an oil and gas business pumping about 100,000 barrels a day, and it has tried to sell it before without success.",
+      "options": [
+        {
+          "text": "Keep oil and gas as a cash cow. Its earnings can help pay for building new wind farms.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Keep the business but slowly shrink it, running down the fields over many years instead of selling.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell the whole oil and gas business and become a pure renewable energy company, with offshore wind at the core.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "DONG decided in 2016 to sell. In May 2017 it agreed to sell the whole oil and gas unit to INEOS for $1.05 billion, plus up to $250 million more depending on later events. INEOS also took on about DKK 7 billion of clean-up obligations. Poulsen said the deal completed DONG's change into \"a leading, pure play renewables company.\""
+    }
+  ],
+  "epilogue": "In 2017, DONG decided to phase out coal by 2023 and changed its name to Ørsted, after Danish scientist Hans Christian Ørsted. By then it held about a quarter of the offshore wind market. The company says it reversed its 85/15 fossil-to-green mix in about ten years, instead of the 40 it had planned. It went from a crisis case to a model for green transition.",
+  "takeaways": {
+    "summary": "Poulsen fixed the balance sheet first, took outside money to fund the wind build-out, then sold oil and gas to become a pure green company.",
+    "outcome": "DONG became Ørsted, a leading offshore wind company, flipping its 85% fossil mix in about ten years.",
+    "points": [
+      "Stabilize the finances first; a bold strategy needs a solid base.",
+      "The right partner can buy you time, even if the deal is unpopular.",
+      "Once the future is clear, sell what no longer fits, even if it pays."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ørsted: History and transformation",
+      "url": "https://orsted.com/da/explore/business-transformation"
+    },
+    {
+      "title": "DONG Energy: Annual results 2012 (company announcement)",
+      "url": "https://orsted.com/pl-pl/company-announcement-list/2013/02/1161411"
+    },
+    {
+      "title": "DONG Energy: Goldman Sachs, ATP and PFA to invest DKK 11 billion",
+      "url": "https://orsted.com/de/company-announcement-list/2013/10/1212180"
+    },
+    {
+      "title": "CleanTechnica: DONG Energy Divests Upstream Oil & Gas Business To INEOS",
+      "url": "https://cleantechnica.com/2017/05/24/dong-energy-divests-upstream-oil-gas-business-ineos-1-billion/"
+    }
+  ]
+}

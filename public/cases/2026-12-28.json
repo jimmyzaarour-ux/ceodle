@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-28",
+  "company": "AOL Time Warner",
+  "era": "2000–2003",
+  "role": "You're Gerald Levin, chairman and CEO of Time Warner, owner of HBO, CNN, Warner Bros., Time magazine and the No. 1 US cable operator. Everyone says the internet will change media.",
+  "brief": "It's the peak of the dot-com boom. America Online, the biggest internet service, has more than 22 million subscribers and a stock worth more than your whole company, even though you have far more revenue and assets. AOL's Steve Case wants to combine. Old media looks slow next to internet stocks, and you fear being left behind.",
+  "ticker": [
+    {
+      "value": "~$182B",
+      "label": "AOL's offer, stock and debt"
+    },
+    {
+      "value": "55%",
+      "label": "of new company for AOL holders"
+    },
+    {
+      "value": "13M",
+      "label": "Time Warner cable subscribers"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Jan 2000",
+      "title": "Sell to AOL for its high-flying stock?",
+      "context": "AOL offers 1.5 shares of the new company for each Time Warner share, all in stock. That's about a 70% premium at today's prices. But AOL holders would own 55% of the new company, and the value rests on AOL's sky-high share price. You'd become CEO of the combined giant.",
+      "options": [
+        {
+          "text": "Say no to a sale. Instead, build or buy smaller internet businesses and use your cable lines to sell high-speed access yourself.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Agree only if the price is protected: insist on cash or a collar that adjusts the share count if AOL's stock falls before closing.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Accept the all-stock deal. A 70% premium is huge, and the merged company could lead the digital age.",
+          "verdict": 0,
+          "ceo": true
+        }
+      ],
+      "reveal": "Levin agreed. The deal was announced on January 10, 2000, with a combined value of about $350 billion. There was no collar to protect the price. Within days AOL's stock slid and the premium shrank to about 15%. Levin argued internet valuations reflected future cash flows. Critics warned that the gap between AOL and Time Warner shareholders could cause trouble if AOL's stock fell far enough."
+    },
+    {
+      "year": "Jan 2001",
+      "title": "What to promise Wall Street",
+      "context": "Regulators approved the deal, and it closed on January 11, 2001. AOL's stock was worth about $68 a share when the deal was announced and about $46 now. Investors want proof the merger will pay off fast. The dot-com bubble is deflating and ad spending is wobbling.",
+      "options": [
+        {
+          "text": "Give cautious guidance built up from each division's budget, and promise only modest gains while the businesses learn to work together.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Stand by bold goals: about $40 billion in revenue and $11 billion in operating cash flow in year one, up 33%.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Set bold targets, but tie them clearly to the ad market and say you'll update them each quarter.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "The company stood by the goals, which Wall Street shortened to \"40 and 11.\" They were set from the top down, and some insiders thought they were unrealistic from the start. Operating cash flow here means EBITDA: earnings before interest, taxes, depreciation and amortization. Ad sales soon fell at the TV networks, then at Time Inc.'s magazines, and later at AOL itself."
+    },
+    {
+      "year": "Mid 2001",
+      "title": "The ad market is sinking",
+      "context": "Ad sales are falling at your TV networks and magazines, and \"40 and 11\" looks out of reach. Promised wins from combining AOL with Time Warner content, like bundling AOL discs with magazines, are thin. The stock has slid. Your credibility with investors is on the line.",
+      "options": [
+        {
+          "text": "Hold to the targets publicly and trim them only step by step, hoping the ad market recovers before year-end.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Reset guidance at once to realistic numbers, explain why, and cut costs hard where the merger isn't paying off.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Keep the targets for now but stop giving full-year numbers, and report only quarterly progress.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "The company kept its targets for months as ad sales fell. The finance chief began lowering expectations in July 2001, and after the September 11 attacks they were cut again. In 2001, revenue rose about 5% to roughly $38 billion and EBITDA rose 18% to about $9.8 billion, well short of \"40 and 11.\" In December 2001, Levin announced he would retire early, in May 2002."
+    }
+  ],
+  "epilogue": "Richard Parsons replaced Levin and dropped the targets. In 2002 the company wrote down the inflated value it had booked for AOL and its cable business, and reported a loss of $98.7 billion, then the largest ever by a US company. Shares fell from $71 just after the deal to a low of $8.70 in July 2002. In 2003 the company dropped \"AOL\" from its name and went back to being Time Warner.",
+  "takeaways": {
+    "summary": "Levin sold Time Warner for AOL's inflated stock, promised Wall Street bold goals, and held to them as ads collapsed. The company missed its targets, and Levin left early.",
+    "outcome": "AOL Time Warner lost $98.7 billion in 2002, then the biggest loss by any US company.",
+    "points": [
+      "When paid in stock, judge what that stock is really worth.",
+      "Build targets from the bottom up, not from what investors want to hear.",
+      "When conditions change, reset expectations early and in one clear step."
+    ]
+  },
+  "sources": [
+    {
+      "title": "HISTORY: AOL-Time Warner merger announced",
+      "url": "https://www.history.com/this-day-in-history/january-10/aol-time-warner-formed"
+    },
+    {
+      "title": "Broadcasting & Cable: The big one: AOL buys Time Warner",
+      "url": "https://nexttv.com/news/big-one-aol-buys-time-warner-160115"
+    },
+    {
+      "title": "Fortune: AOL Time Warner's New Math",
+      "url": "https://fortune.com/2002/02/04/aol-time-warners-new-math"
+    },
+    {
+      "title": "PBS NewsHour: AOL Time Warner reports record loss",
+      "url": "https://www.pbs.org/newshour/nation/media-jan-june03-aoltw_01-30"
+    }
+  ]
+}

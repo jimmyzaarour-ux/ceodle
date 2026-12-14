@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-31",
+  "company": "Tata Motors (Jaguar Land Rover)",
+  "era": "2008–2013",
+  "role": "You're Ratan Tata, chairman of the Tata Group and of Tata Motors, India's biggest carmaker. Your company is known for trucks and cheap cars, and now you're eyeing two famous British luxury brands.",
+  "brief": "Ford is selling Jaguar and Land Rover. Jaguar is losing money, and the US economy is sliding toward recession. Tata Motors mostly sells trucks and small cars in India. Buying would make you the owner of two of Britain's best-known car names, but analysts warn it could stretch your money and your managers.",
+  "ticker": [
+    {
+      "value": "$2.3B",
+      "label": "Ford's asking price"
+    },
+    {
+      "value": "~$600M",
+      "label": "Ford's pension top-up"
+    },
+    {
+      "value": "Loss-making",
+      "label": "Jaguar in 2008"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Mar 2008",
+      "title": "Buy two British luxury brands?",
+      "context": "Ford will sell Jaguar and Land Rover together for about $2.3 billion and put roughly $600 million into their pension plans. Ford will keep supplying engines and parts for a few years. Critics say Jaguar loses money, luxury demand may fall, and the deal could strain Tata's finances.",
+      "options": [
+        {
+          "text": "Walk away. A truck and small-car maker has no business running loss-making luxury brands while a recession looms.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Buy both brands for about $2.3 billion. Keep their British identity and management, and give them the long-term owner Ford couldn't be.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Bid only for Land Rover, the stronger brand, and leave Ford to find another buyer for Jaguar.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Tata Motors agreed to buy both brands from Ford on March 26, 2008, for $2.3 billion, the biggest deal yet in India's car industry. Ford agreed to add about $600 million to the pension plans and keep supplying engines and parts. The deal closed on June 2, 2008. The timing looked terrible: within months, the global financial crisis hit."
+    },
+    {
+      "year": "2009",
+      "title": "The crisis hits your new prize",
+      "context": "Car sales have collapsed. From October 2008 to March 2009, Jaguar sales fell 20% and Land Rover deliveries fell 51%. JLR lost about £376 million before tax in its first year. Banks are barely lending. You've asked the UK government for about £500 million in loan guarantees, but ministers say JLR is private and should go to the banks.",
+      "options": [
+        {
+          "text": "Cut your losses. Sell JLR or put it into administration (UK bankruptcy) to protect the rest of Tata Motors.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Freeze all new model spending and wait until the UK government agrees to help, however long it takes.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Stand behind JLR. Cut costs hard, raise money from private lenders instead of waiting on the government, and keep the new models coming.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Tata kept JLR. Workers at six UK sites agreed to a shorter week and a one-year pay freeze, and consultants were hired to find savings. The government aid never came. In August 2009, JLR said it had secured about £175 million in private funding and no longer needed state help. Launches of the new Jaguar XJ and Land Rover's LR4 stayed on track."
+    },
+    {
+      "year": "2010",
+      "title": "Recovery begins. How hard to push?",
+      "context": "JLR scraped a small profit of about £51 million before tax in the year to March 2010. The market is still shaky. You could bank the profit and pay down debt, or spend big on new models, engineering and new markets such as China. JLR also needs a new chief executive.",
+      "options": [
+        {
+          "text": "Go big. Hire veteran car executive Ralf Speth as CEO, pour money into new models like a small Range Rover, and push hard into China.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Play it safe. Use the profits to pay down debt and only update existing models until demand fully returns.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Cut costs by moving engineering and some production to India, and run JLR as a cheaper, high-volume brand.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Speth, who spent about 20 years at BMW, became CEO in February 2010. JLR hired 1,500 staff at its Halewood plant to build the new Range Rover Evoque, a smaller, stylish SUV. It became a hit. In the year to March 2012, JLR sold a record 314,433 vehicles and made about £1.5 billion before tax, helped by the Evoque and China. In 2012, JLR and Chery agreed on a joint venture to build cars in China."
+    }
+  ],
+  "epilogue": "By 2013, China was JLR's biggest market. In the first nine months of 2013, JLR's pre-tax profit rose 65% to £1.9 billion, and it brought in 85% of Tata Motors' revenue and almost all of its profit. The deal critics called reckless in 2008 had become the engine of the whole company.",
+  "takeaways": {
+    "summary": "Tata bought Jaguar Land Rover just before the crash, refused to let it go when losses and failed aid talks hit, then spent heavily on new models and China. JLR came to carry its parent.",
+    "outcome": "By 2013, JLR earned 85% of Tata Motors' revenue and almost all of its profit.",
+    "points": [
+      "A good long-term bet can look terrible in the short term; judge it on the right timeline.",
+      "In a crisis, find money you control instead of waiting on someone else's rescue.",
+      "Once you survive the storm, invest boldly in the products customers will want next."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Autocar Professional: Tata buys Jaguar and Land Rover",
+      "url": "https://www.autocarpro.in/news-national/tata-buys-jaguar-land-rover-2199"
+    },
+    {
+      "title": "WardsAuto: Tata Secures Private Funding; JLR Product Cadence on Track",
+      "url": "https://wardsauto.com/industry/tata-secures-private-funding-jlr-product-cadence-on-track"
+    },
+    {
+      "title": "Wikipedia: Jaguar Land Rover",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover"
+    },
+    {
+      "title": "City A.M.: Land Rovers drive revenues at Tata Motors",
+      "url": "https://cityam.com/?p=555018"
+    }
+  ]
+}

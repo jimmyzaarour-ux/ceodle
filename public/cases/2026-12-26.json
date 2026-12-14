@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-26",
+  "company": "Harley-Davidson",
+  "era": "1981–1987",
+  "role": "You're Vaughn Beals, CEO of Harley-Davidson. In 1981 you and a group of fellow Harley executives bought the company from its owner, AMF, for about $80 million, much of it borrowed.",
+  "brief": "Harley is the last US motorcycle maker, and its bikes have a reputation for poor quality. Honda, Yamaha, Suzuki and Kawasaki sell big bikes that are cheaper and more reliable. Harley's share of the US market for the biggest bikes has fallen from 100% to under 15% in about a decade. You own the company now, along with a lot of debt.",
+  "ticker": [
+    {
+      "value": "~$80M",
+      "label": "1981 buyout price, mostly debt"
+    },
+    {
+      "value": "<15%",
+      "label": "share of US 1,000cc+ bike market"
+    },
+    {
+      "value": "$1.5K–$2K",
+      "label": "Japanese price edge per bike"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1981",
+      "title": "How to fix bikes that customers mock",
+      "context": "Under AMF, production was rushed and quality slipped. Riders joke about the brand. Japanese rivals build better bikes for less, partly because their factories run very differently: little stockpiled inventory, and workers on the line who check and fix quality themselves.",
+      "options": [
+        {
+          "text": "Compete on price: cut costs hard and launch a cheaper, simpler Harley to win back buyers who chose Japanese bikes.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Spend heavily on marketing and the Harley legend. Loyal riders love the brand; remind them why, and fix quality slowly.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Copy the Japanese playbook: just-in-time parts delivery, workers measuring their own quality, and real input from the factory floor.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "The new owners adopted Japanese-style methods. They launched \"MAN\" (Materials As Needed), a just-in-time program that cut stockpiled parts, plus a system where operators tracked quality with statistics, and more worker involvement. It was the right fix, but it took time. Meanwhile sales fell from $289 million in 1980 to about $200 million by 1982, unsold bikes piled up, and workers lost hours and pay."
+    },
+    {
+      "year": "1982",
+      "title": "Ask Washington for help?",
+      "context": "Japanese makers are undercutting you by $1,500 to $2,000 a bike, and your quality fixes need years to pay off. Your lenders are nervous. US trade law has an \"escape clause\" that lets an industry hurt by a surge of imports ask for temporary protection.",
+      "options": [
+        {
+          "text": "File for temporary tariff relief on big imported bikes, set to shrink each year, to buy time to finish the turnaround.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Stay out of politics. Ask the Japanese makers for financial help, such as loan guarantees for a new engine.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Lobby for permanent quotas on all Japanese motorcycles, so Harley never has to fight on price again.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Harley filed in 1982. The trade commission backed it 2–1, and on April 1, 1983, Reagan ordered an extra 45% tariff on imported bikes over 700cc. It fell each year, to 10% in year five, and was due to end in April 1988. Japanese makers dodged it with bikes just under 700cc, and US-built Hondas and Kawasakis were exempt. The direct effect was small, but it reassured lenders. Even so, Citicorp pulled back, and in late 1985 Harley was near bankruptcy until Heller Financial stepped in."
+    },
+    {
+      "year": "1987",
+      "title": "The tariff has a year left. Keep it?",
+      "context": "The turnaround is working. In 1986 Harley passed Honda in big US bikes with a 33.3% share and made $4.3 million on $295 million in sales. You went public, raising about $20 million in stock and $70 million in notes, and bought motor-home maker Holiday Rambler. The tariff still has a year to run.",
+      "options": [
+        {
+          "text": "Keep the protection to the end and quietly push for an extension. Honda is still a tough rival, and you carry new debt.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Ask the government to end the tariff a year early. Show the world Harley can now compete on its own.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Say nothing and let the tariff run out on schedule in 1988. It's small now, so why give up free help?",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "In March 1987, Harley took the unusual step of asking for the tariff to be lifted. Beals told the trade commission: \"We're profitable again. We're recapitalized. We're diversified. We don't need any more help.\" Reagan ended the tariff on October 9, 1987, about six months early. The move turned a protectionist favor into a powerful comeback story for the brand."
+    }
+  ],
+  "epilogue": "Harley's comeback became one of the best-known turnarounds in American business. Better quality, an owners' club started in 1983, and the brand's loyal riders kept sales climbing. By 1990, sales reached $864.6 million and Harley held 62.3% of the US heavyweight motorcycle market.",
+  "takeaways": {
+    "summary": "Beals fixed quality with Japanese methods, used a shrinking tariff to buy time while lenders wavered, then asked to end it early once Harley was profitable and public again.",
+    "outcome": "By 1990, Harley held 62.3% of the US heavyweight market, on sales of $864.6 million.",
+    "points": [
+      "Learn from the rival that is beating you, even if it hurts your pride.",
+      "Temporary help works best with an end date and a plan to outgrow it.",
+      "Giving up an advantage you no longer need can build more trust than keeping it."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: 1983 motorcycle tariff",
+      "url": "https://en.wikipedia.org/wiki/1983_motorcycle_tariff"
+    },
+    {
+      "title": "RevZilla Common Tread: Motorcycle tariffs and Harley-Davidson",
+      "url": "https://www.revzilla.com/common-tread/motorcycle-tariffs-and-harley-davidson"
+    },
+    {
+      "title": "Encyclopedia.com: Harley-Davidson, Inc.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/harley-davidson-inc"
+    },
+    {
+      "title": "Wikipedia: Harley-Davidson",
+      "url": "https://en.wikipedia.org/wiki/Harley-Davidson"
+    }
+  ]
+}

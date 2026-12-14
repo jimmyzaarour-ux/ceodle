@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-27",
+  "company": "Ryanair",
+  "era": "1991–1997",
+  "role": "You're Michael O'Leary, a former accountant and Tony Ryan's right-hand man at Ryanair, a small Irish airline owned by the Ryan family. Later you'll run it.",
+  "brief": "Ryanair began in 1985 as a cheaper rival to Aer Lingus, but it tried to be a full-service airline and kept losing money. By 1990 it had run up about £20 million in losses and gone through several chief executives. It flies a mixed fleet to about 19 destinations, and the owners are tired of funding the losses.",
+  "ticker": [
+    { "value": "£20M", "label": "losses run up by 1990" },
+    { "value": "19", "label": "destinations served" },
+    { "value": "4 types", "label": "of plane in an 8-plane fleet, 1988" }
+  ],
+  "decisions": [
+    {
+      "year": "1990–91",
+      "title": "A loss-making airline: fix it, sell it, or reinvent it?",
+      "context": "Ryanair is squeezed by Aer Lingus, which matches its fares on key routes. You've studied Southwest Airlines in the US, which makes money with cheap fares, quick turnarounds and no extras. The Ryan family will put in more money only for a plan that works.",
+      "options": [
+        { "text": "Go upmarket: add business-class service and frequent flights to win profitable business travellers from Aer Lingus.", "verdict": 0, "ceo": false },
+        { "text": "Copy Southwest: cut to a few busy routes, slash fares, drop the frills and obsess over keeping costs low.", "verdict": 2, "ceo": true },
+        { "text": "Seek a buyer or partner, such as a larger airline, while the brand and routes still have some value.", "verdict": 1, "ceo": false }
+      ],
+      "reveal": "O'Leary came back from Southwest with a low-cost plan, and Tony Ryan put in another £20 million. The network shrank from 19 destinations to 6. The London base moved from Luton to cheaper Stansted, and the cheapest fare fell from £99 to £59 return. In 1991 Ryanair made its first profit, about £300,000, and O'Leary became chief operating officer."
+    },
+    {
+      "year": "1993–94",
+      "title": "What planes should a low-cost airline fly?",
+      "context": "Ryanair has flown a jumble of aircraft: BAC One-Elevens, ATR turboprops and more. Each type needs its own pilots, spare parts and training. Southwest flies just one type, the Boeing 737, and turns planes around fast to keep them flying more hours a day.",
+      "options": [
+        { "text": "Keep the mixed fleet you already have. It's paid for, and small turboprops suit the thinner routes.", "verdict": 1, "ceo": false },
+        { "text": "Buy a modern mix: small planes for quiet routes, bigger jets for busy ones, matched route by route.", "verdict": 0, "ceo": false },
+        { "text": "Move to one type, the Boeing 737, and aim for 30-minute turnarounds to squeeze more flights from each plane.", "verdict": 2, "ceo": true }
+      ],
+      "reveal": "Ryanair went all-Boeing 737, with a 30-minute turnaround goal. Its first 737 arrived in January 1994, the year O'Leary became chief executive. He also cut wages by 25%. By the mid-1990s Ryanair had 11 Boeing 737s and carried over 2 million passengers a year. Aer Lingus had three times the planes but only twice the passengers. Profit rose to about IR£5 million in 1994–95."
+    },
+    {
+      "year": "1997",
+      "title": "Europe is opening up. How big do you go?",
+      "context": "EU deregulation is ending the old limits on who can fly where, with the last step in April 1997. Ryanair is profitable, mostly on Ireland–UK routes. A US investor group bought 20% in 1996. You could raise money from the public to expand, but the giant national airlines will fight back.",
+      "options": [
+        { "text": "Float the company on the stock market and use the cash and planes to open cheap routes to secondary airports on the Continent.", "verdict": 2, "ceo": true },
+        { "text": "Stay focused on Ireland and the UK, where you know the market, and grow only from your own profits.", "verdict": 1, "ceo": false },
+        { "text": "Join an alliance with a big national airline, sharing codes and connecting flights to feed your network.", "verdict": 0, "ceo": false }
+      ],
+      "reveal": "Ryanair listed on the Dublin and Nasdaq exchanges in May 1997, raising about £116.5 million for the company and the Ryan family. All staff got free shares, and the share price doubled within four months. Ryanair avoided alliances and code-sharing to keep costs down. Around 1997–98 it opened routes to Beauvais near Paris, Charleroi near Brussels and Sweden. It carried 3.7 million passengers in 1997."
+    }
+  ],
+  "epilogue": "Growth sped up. In 1998 Ryanair carried more passengers than Go, easyJet and Debonair combined. In 1999 it ordered 45 Boeing 737-800s for about $2 billion, and in 2000 it launched its own booking website. The loss-making airline of 1990 became one of Europe's biggest carriers, and its no-frills model was copied across the continent.",
+  "takeaways": {
+    "summary": "O'Leary copied a proven low-cost model, standardized on one plane to cut costs, then used a stock listing and deregulation to take that model across Europe.",
+    "outcome": "From £20 million in losses, Ryanair reached a £45.3 million after-tax profit in 1998–99.",
+    "points": [
+      "When the business is failing, borrow a model that already works elsewhere.",
+      "Simplicity cuts costs: fewer kinds of everything means cheaper operations.",
+      "Prove the model small, then raise money to scale it when the market opens."
+    ]
+  },
+  "sources": [
+    { "title": "Wikipedia: Ryanair", "url": "https://en.wikipedia.org/wiki/Ryanair" },
+    { "title": "The Irish Times: From small airline to leading carrier", "url": "https://www.irishtimes.com/business/from-small-airline-to-leading-carrier-1.1047906" },
+    { "title": "FundingUniverse: Ryanair Holdings plc History", "url": "https://www.fundinguniverse.com/company-histories/ryanair-holdings-plc-history/" }
+  ]
+}
