@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-07",
+  "company": "Swatch",
+  "era": "1982–1986",
+  "role": "You're Nicolas Hayek, a business consultant in Zurich. Swiss banks have asked you what to do with the country's two biggest watch groups, which are close to collapse.",
+  "brief": "Cheap, accurate battery-powered watches from Japan have crushed the Swiss watch industry. The two giants, SSIH (owner of Omega and Tissot) and ASUAG (owner of Longines), are being kept alive by the banks. The banks want their money back and are ready to break up the groups. Foreign rivals would love to buy the famous names.",
+  "ticker": [
+    {
+      "value": "1,600 → 600",
+      "label": "Swiss watchmakers, 1970 to 1983"
+    },
+    {
+      "value": "CHF 900M+",
+      "label": "put in by Swiss banks, 1981–83"
+    },
+    {
+      "value": "2",
+      "label": "giant groups near collapse"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1982–83",
+      "title": "What do you tell the banks?",
+      "context": "The banks expect your report to say that watches can't be made in Switzerland anymore, because labor is cheaper in Asia. Foreign companies are offering to buy brands such as Omega and Tissot. ASUAG alone is a tangle of more than 100 companies, many doing the same work.",
+      "options": [
+        {
+          "text": "Sell the famous brands to foreign buyers now, while they still fetch a good price, and close the rest.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Keep the luxury brands, but buy cheap parts from Asia and close most of the Swiss factories.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Merge the two groups into one, end the duplicated work, and keep making watches in Switzerland.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Hayek told the banks the industry could be saved. His report called for merging the two rivals, and the banks agreed. They became one group in 1983. Factories that had done the same job in different places were combined, and shared parts brought costs down. The famous brands stayed in Swiss hands."
+    },
+    {
+      "year": "1983",
+      "title": "A plastic Swiss watch?",
+      "context": "Engineers at ETA, the group's movement maker, have designed a plastic battery-powered watch with 51 parts instead of the usual 91 or so. Machines can build it cheaply. It could sell for about 50 Swiss francs. But Swiss watches stand for luxury and craft, and many in the trade think a plastic one is a bad joke.",
+      "options": [
+        {
+          "text": "Back it, and sell it as a colorful fashion item that people can own several of, like ties.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Drop it. A cheap plastic watch would damage the \"Swiss made\" name that the luxury brands depend on.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Sell the design and parts to other watch companies, and keep the group's own name off it.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Hayek pushed for a low-cost Swiss watch, and ETA's boss Ernst Thomke and his engineers had made one. The first 12 Swatch models went on sale in Zurich on March 1, 1983, priced at about 40 to 50 francs. Bright colors and new collections twice a year made it a fashion item. More than 2.5 million were sold in under two years. The group had a hit at the cheap end, where Japan had been winning."
+    },
+    {
+      "year": "1985",
+      "title": "The banks want out",
+      "context": "The merged group is still seen as risky. The banks have put in hundreds of millions of francs and want to leave. They offer you control: 51% of the company for a little over 150 million francs. If the Swatch craze fades, you and your fellow investors could lose it all.",
+      "options": [
+        {
+          "text": "Turn it down and stay on as a paid adviser. You're a consultant, not a watchmaker.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Gather a group of investors, buy the 51%, and run the company for the long term.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Buy only the Swatch brand, and let the banks sell Omega, Longines and the other old names.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Hayek and a group of investors bought 51% and took control. The company was named SMH, and Hayek became chairman in 1986. The bet paid off quickly. Swatch sales in the US leapt from $3 million in 1984 to $105 million in 1985. SMH was profitable by the middle of the decade. The money helped the group rebuild its older brands, including Omega and Tissot."
+    }
+  ],
+  "epilogue": "Swatch made its 100 millionth watch in 1992. By 1997, the group had sales of about 3 billion Swiss francs and a profit of 332 million. In 1998 it took the name of its plastic star and became the Swatch Group. It still owns Omega, Longines and Tissot, the brands the banks once thought of selling.",
+  "takeaways": {
+    "summary": "Hayek persuaded the banks to merge two failing groups, backed a cheap plastic watch that many scoffed at, then bought control himself when the banks wanted out.",
+    "outcome": "By 1997, the group made a profit of 332 million Swiss francs on about 3 billion in sales.",
+    "points": [
+      "Check the \"obvious\" answer yourself, even when the people paying you expect it.",
+      "Defend the cheap end of your market, or rivals will use it to climb up to you.",
+      "If you believe in your own advice, be willing to put money behind it."
+    ]
+  },
+  "sources": [
+    {
+      "title": "FundingUniverse: The Swatch Group SA History",
+      "url": "https://www.fundinguniverse.com/company-histories/the-swatch-group-sa-history/"
+    },
+    {
+      "title": "Historical Dictionary of Switzerland: Swatch Group",
+      "url": "https://hls-dhs-dss.ch/fr/articles/041990/2018-01-23/"
+    },
+    {
+      "title": "Mental Floss: A Timeless History of the Swatch Watch",
+      "url": "https://www.mentalfloss.com/article/581875/swatch-watch-history"
+    },
+    {
+      "title": "Wikipedia: Quartz crisis",
+      "url": "https://en.wikipedia.org/wiki/Quartz_crisis"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-05",
+  "company": "Safaricom (M-Pesa)",
+  "era": "2006–2009",
+  "role": "You're Michael Joseph, CEO of Safaricom, Kenya's biggest mobile phone company. A small team has been testing a way to move money by text message.",
+  "brief": "Most Kenyans have no bank account. Workers in the city send cash home to their villages by bus or with a stranger, and it can be stolen. With your part-owner Vodafone and a UK government grant, you've tested a phone service called M-Pesa (\"pesa\" is Swahili for money). The trial was meant to help people repay small loans. It hasn't gone quite as planned.",
+  "ticker": [
+    {
+      "value": "~19%",
+      "label": "of Kenyans with formal financial services"
+    },
+    {
+      "value": "8, then 15",
+      "label": "agent shops in the trial"
+    },
+    {
+      "value": "350,000",
+      "label": "customers planned for year one"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2006",
+      "title": "The trial surprises you",
+      "context": "The trial let small borrowers repay loans by phone. Customers liked it, but the lender's paper-based systems couldn't cope. You also noticed something odd: people were using it to send money to others far away. Now you must decide what to launch, if anything.",
+      "options": [
+        {
+          "text": "Launch it as planned, as a loan service. Fix the lender's systems first, then sign up more lenders.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Drop the loans. Launch one simple thing: send money home by phone, with cash in and out at local shops.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Stop here. You're a phone company, and handling other people's money is too risky.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Safaricom dropped the loan features and kept three simple ones: deposit or withdraw cash at a shop, send money to someone, and buy phone credit. The message was just as simple: \"Send Money Home.\" Kenya's central bank had no rules for a service like this, so the team explained it in detail. It launched in March 2007, about ten days after the bank said it had no objection."
+    },
+    {
+      "year": "Mar 2007",
+      "title": "How fast should you grow?",
+      "context": "The business plan calls for 350,000 customers in the first year. At launch there are only a few hundred agents (the local shops that take in and pay out cash). Customers won't join without agents nearby, and agents won't stay without customers. Early sign-ups are modest: about 52,000 by the end of April.",
+      "options": [
+        {
+          "text": "Aim for a million customers. Spend heavily to sign up customers and train agents at the same time.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Stick to the plan. Get the service running perfectly in Nairobi before going to the rest of the country.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Skip the small shops. Offer the service only through banks and Safaricom's own stores, where cash is easier to control.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Joseph pushed his team to aim for a million customers. Safaricom spent heavily on advertising and hired an outside firm to train agents across the country. M-Pesa passed a million users in about nine months and had around two million by its first birthday. Agents grew from about 355 to more than 2,300. The rush strained the technology, and early outages had to be fixed on the fly."
+    },
+    {
+      "year": "Dec 2008",
+      "title": "The banks want you stopped",
+      "context": "M-Pesa now has around five million users, and banks complain that you're running a bank without a license. The finance minister says publicly that he isn't sure M-Pesa will end well, and orders the central bank to audit it. Customers' money sits in a separate trust account, not in Safaricom's own funds.",
+      "options": [
+        {
+          "text": "Fight back in public. Run ads accusing the banks of trying to protect their profits.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Stop signing up new customers until parliament passes a law that covers mobile money.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Work openly with the audit. Show how customers' money is protected, and keep running.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Safaricom worked to show the government that M-Pesa was safe. Customers' cash was held in trust, and outside experts had already checked the system. In January 2009, the Treasury said M-Pesa had passed its checks and was a money transfer service, not a bank. The threat faded. Banks later joined in, with many linking their accounts to M-Pesa and some acting as agents."
+    }
+  ],
+  "epilogue": "By March 2011, M-Pesa had 13.8 million customers and nearly 27,000 agents in Kenya. By its tenth birthday in 2017, it served almost 30 million people in 10 countries. Later efforts in India, Romania and Albania were closed, but in Kenya it changed how a nation handles money.",
+  "takeaways": {
+    "summary": "Joseph's team followed what customers really did with the trial, pushed hard to sign up users and agents together, then won over regulators by being open.",
+    "outcome": "By 2017, M-Pesa had almost 30 million customers across 10 countries.",
+    "points": [
+      "Watch what people actually do with your product, then build around that.",
+      "If two groups need each other to join, grow both at the same time.",
+      "Bring regulators in early, so you have trust to draw on when you're attacked."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Vodafone: How M-Pesa was created, by Michael Joseph",
+      "url": "https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created"
+    },
+    {
+      "title": "Business Daily: Michael Joseph looks back at M-Pesa growth seven years later",
+      "url": "https://www.businessdailyafrica.com/bd/corporate/companies/michael-joseph-looks-back-at-m-pesa-growth-seven-years-later--2053346"
+    },
+    {
+      "title": "World Bank/IFC: M-PESA case study",
+      "url": "https://documents1.worldbank.org/curated/en/832831500443778267/pdf/117403-WP-KE-Tool-6-7-Case-Study-M-PESA-Kenya-Series-IFC-mobile-money-toolkit-PUBLIC.pdf"
+    },
+    {
+      "title": "CGAP: Banking in the M-PESA Age",
+      "url": "https://www.cgap.org/sites/default/files/Working-Paper-Banking-in-the-M-PESA-Age-Sep-2017.pdf"
+    }
+  ]
+}

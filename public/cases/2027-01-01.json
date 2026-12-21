@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-01",
+  "company": "Slack",
+  "era": "2012–2014",
+  "role": "You're Stewart Butterfield, co-founder of the photo site Flickr and now CEO of Tiny Speck, a small startup making an unusual online game called Glitch.",
+  "brief": "Glitch is a gentle, funny online world with no combat. Its fans adore it, but there aren't enough of them. It runs in web browsers on Adobe Flash, a technology that is falling out of favor. You've raised more than $17 million since 2009 and have about $4 million left. What you do next decides whether your startup survives.",
+  "ticker": [
+    {
+      "value": "$17M+",
+      "label": "raised since 2009"
+    },
+    {
+      "value": "~$4M",
+      "label": "cash left"
+    },
+    {
+      "value": "40+",
+      "label": "employees"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Late 2012",
+      "title": "The game isn't growing",
+      "context": "Glitch launched in September 2011, then went back to test mode two months later so you could improve it. A year on, it still hasn't found a big enough audience. It's built on Flash, so moving it to phones would be very hard. You have about $4 million left and more than 40 employees.",
+      "options": [
+        {
+          "text": "Rebuild Glitch for phones and tablets with the remaining money. The fans are loyal, and mobile gaming is booming.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Shut the game down while there's still money left. Keep a small core team and look for a new idea.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Cut staff to a handful and keep the game running cheaply for its fans while you hope it catches on.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Butterfield closed Glitch. The game world went dark on December 9, 2012. Most of the team lost their jobs, and he worked to help them find new ones. The founders and a few key people stayed. Investors Andreessen Horowitz and Accel told him to use the remaining cash, about $4 million, on a new idea. Stopping early is what left enough money to try again."
+    },
+    {
+      "year": "Early 2013",
+      "title": "What should the small team build?",
+      "context": "While making Glitch, your team was spread across several cities. The old chat software you used wasn't good enough, so you built your own tool with shared channels, file sharing and a searchable history. Nobody planned to sell it. Investors think the market for team chat is already crowded.",
+      "options": [
+        {
+          "text": "Turn your internal chat tool into a product for other companies. You use it every day and know it solves a real problem.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Make another game. Games are what the team knows, and you can avoid the mistakes you made with Glitch.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "License the chat technology to a bigger software company and use the income to fund your next idea.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "The team turned its own tool into Slack. By March 2013 they were using an early version themselves. Then they begged friends at other companies, such as the music service Rdio, to try it. Rdio's use spread to all 120 of its staff, which showed the team what broke when bigger groups used it. They fixed problems, added larger teams, and repeated the process."
+    },
+    {
+      "year": "Aug 2013",
+      "title": "8,000 requests on day one",
+      "context": "You announce a \"preview release\" and ask people to request an invitation. On the first day, 8,000 do. Two weeks later it's 15,000. Demand is hot and rivals already exist. But if one person on a team hates the product, the whole team may drop it.",
+      "options": [
+        {
+          "text": "Open the doors to everyone right now. Press attention fades fast, and rivals could copy you.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pause sign-ups and hire a sales team to go after a few very large companies first.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Let teams in gradually, in batches. Watch how they use it, fix what confuses them, and launch fully only when it's ready.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Slack let teams in by batches for about six months, improving the first-time experience after each one. Butterfield personally answered many of the messages from users. The full launch came in February 2014. By early August, more than 120,000 people were using it every day. In October 2014, investors valued the company at about $1.2 billion."
+    }
+  ],
+  "epilogue": "Tiny Speck renamed itself Slack Technologies in August 2014. The company listed on the New York Stock Exchange in 2019. In December 2020, Salesforce announced it would buy Slack for $27.7 billion, and the deal closed in July 2021. It all came from a side tool built for a game that failed.",
+  "takeaways": {
+    "summary": "Butterfield closed a game that wasn't growing while he still had cash, turned the team's own chat tool into a product, and let users in slowly until it worked well.",
+    "outcome": "Slack went from a failed game's side tool to a $27.7 billion sale to Salesforce.",
+    "points": [
+      "Quit a failing plan while you still have the money to try another one.",
+      "The tools you build to solve your own problems may be worth more than your product.",
+      "When first impressions matter, fix the experience before you chase scale."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Andreessen Horowitz: Slack",
+      "url": "https://a16z.com/announcement/slack/"
+    },
+    {
+      "title": "First Round Review: From 0 to $1B, Slack's Founder Shares Their Epic Launch Strategy",
+      "url": "https://review.firstround.com/From-0-to-1B-Slacks-Founder-Shares-Their-Epic-Launch-Strategy/"
+    },
+    {
+      "title": "Nira: How Slack Became a $16 Billion Business",
+      "url": "https://nira.com/slack-history/"
+    },
+    {
+      "title": "Wikipedia: Slack Technologies",
+      "url": "https://en.wikipedia.org/wiki/Slack_Technologies"
+    }
+  ]
+}

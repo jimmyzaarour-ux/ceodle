@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-04",
+  "company": "Royal Bank of Scotland",
+  "era": "2007–2008",
+  "role": "You're Fred Goodwin, chief executive of the Royal Bank of Scotland (RBS). The takeover of the much larger NatWest in 2000 made your name.",
+  "brief": "RBS has grown fast by buying other banks, and profits have soared. After investors complained, you promised no more big takeovers. But now the Dutch bank ABN AMRO is up for grabs, and your rival Barclays has agreed to buy it. With two partner banks, you could outbid them and split it three ways. It would be one of the biggest bank deals ever.",
+  "ticker": [
+    {
+      "value": "£9.2B",
+      "label": "RBS pre-tax profit, 2006"
+    },
+    {
+      "value": "€71B",
+      "label": "value of the group's offer"
+    },
+    {
+      "value": "38%",
+      "label": "RBS's share of the price"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Apr 2007",
+      "title": "Bid against Barclays?",
+      "context": "You could team up with Fortis of Belgium and Santander of Spain. The part you want most is LaSalle, ABN's bank in Chicago. You asked to see ABN's books, but received only two folders and a CD. RBS already runs with a thin cushion of spare capital to absorb losses.",
+      "options": [
+        {
+          "text": "Lead the group and make an offer. Limited information is normal in contested takeovers, and a chance like this is rare.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Stay out. Keep your promise to investors and build up the bank's cushion against losses.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Wait, then offer to buy only the pieces you want from whoever wins.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Goodwin led the bid. RBS was the largest partner, paying about 38% of the price. Regulators later found that the checks on ABN were clearly inadequate for the size of the risk, although such limited checks were common in contested takeovers. More than half of the cash RBS paid was borrowed for a year or less."
+    },
+    {
+      "year": "Jul 2007",
+      "title": "The prize is gone",
+      "context": "ABN has sold LaSalle, the part you wanted most, to Bank of America for $21 billion, and a Dutch court has let the sale stand. What's left for RBS is mainly ABN's investment bank and its Asian business. Meanwhile, worries are growing about risky US home loans. You haven't yet made a binding offer.",
+      "options": [
+        {
+          "text": "Cut your offer sharply to reflect the loss of LaSalle, even if it means Barclays wins.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Walk away. The main reason for the deal has gone, and you said you would only buy at the right price.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Go ahead at the same price per share. The rest of ABN still gives you global reach.",
+          "verdict": 0,
+          "ceo": true
+        }
+      ],
+      "reveal": "RBS went ahead, with 93% of the offer in cash. Shareholders backed it, with 94.5% of votes in favor. As markets worsened in August and September, the board took legal advice on whether it could cut the price, but still wanted the deal. Barclays dropped out on October 5, and the group took over ABN on October 17, just as the financial crisis was building. RBS also inherited ABN's risky mortgage-related investments."
+    },
+    {
+      "year": "Apr 2008",
+      "title": "The cushion is too thin",
+      "context": "Losses on mortgage-related investments are mounting, and ABN has stretched RBS's finances. The bank depends heavily on short-term loans from other banks and investors. The regulator is pressing you to raise capital. Asking shareholders for money means admitting there's a problem.",
+      "options": [
+        {
+          "text": "Ask shareholders for £12 billion in new money, admit about £5.9 billion of write-downs, and try to sell some businesses.",
+          "verdict": 1,
+          "ceo": true
+        },
+        {
+          "text": "Tell investors the bank is sound, and avoid raising money while the share price is low.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Raise the money, and also cut lending and trading fast so the bank relies far less on short-term loans.",
+          "verdict": 2,
+          "ceo": false
+        }
+      ],
+      "reveal": "RBS asked shareholders for £12 billion, then the biggest such share sale in British corporate history. It was the right direction, but late. Investors still doubted the bank, a plan to sell its insurance arm found no buyer, and RBS kept relying on short-term money. When lending between banks froze that autumn, the £12 billion wasn't enough. From October 7, RBS was relying partly on emergency loans from the Bank of England."
+    }
+  ],
+  "epilogue": "On October 13, 2008, the UK government stepped in and Goodwin's exit was announced. Taxpayers put in £45.5 billion in all. RBS reported a £24.1 billion loss for 2008, the biggest in UK corporate history at the time, with £16.8 billion of it tied to ABN AMRO. The other big partner, Fortis, was also broken up and rescued.",
+  "takeaways": {
+    "summary": "Goodwin bid for ABN AMRO with little information, kept going after the best part was sold, then raised new money too late. The bank had no cushion left when the crisis hit.",
+    "outcome": "RBS lost £24.1 billion in 2008 and needed a £45.5 billion taxpayer rescue.",
+    "points": [
+      "If you can't see what you're buying, make the price or the deal reflect that.",
+      "When the main reason for a deal disappears, stop and decide again from scratch.",
+      "Raise money before you need it, because it's hardest to get when you do."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Financial Services Authority: The Failure of the Royal Bank of Scotland (2011)",
+      "url": "https://www.fca.org.uk/publication/corporate/fsa-rbs.pdf"
+    },
+    {
+      "title": "Wikipedia: ABN AMRO",
+      "url": "https://en.wikipedia.org/wiki/ABN_AMRO"
+    },
+    {
+      "title": "Wikipedia: Fred Goodwin",
+      "url": "https://en.wikipedia.org/wiki/Fred_Goodwin"
+    }
+  ]
+}

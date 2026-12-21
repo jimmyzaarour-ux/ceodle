@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-02",
+  "company": "Southwest Airlines",
+  "era": "1971–1973",
+  "role": "You're Lamar Muse, president of Southwest Airlines. It's a brand-new Texas airline with a handful of planes, little cash and much bigger rivals who want you gone.",
+  "brief": "Rivals fought for years in court to keep Southwest from ever taking off. You finally started flying in June 1971 between Dallas, Houston and San Antonio. Your fares are lower than the big airlines', but too few people are flying and the losses are piling up. You need to find a way to make money before the cash runs out.",
+  "ticker": [
+    {
+      "value": "$3.8M",
+      "label": "loss in 1971"
+    },
+    {
+      "value": "4",
+      "label": "planes at the end of 1971"
+    },
+    {
+      "value": "3",
+      "label": "Texas cities served"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "May 1972",
+      "title": "Money is short. Do you sell a plane?",
+      "context": "You bought a fourth Boeing 737 so you could fly hourly between Dallas and Houston. Now you can't really afford it. Selling it would bring in cash. But with three planes, your current schedule doesn't work, because each plane spends about 25 minutes at the gate between flights.",
+      "options": [
+        {
+          "text": "Sell the plane and cut the schedule by about a quarter. Match your flights to the planes you can afford.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Keep all four planes and borrow more. Hourly flights are your main selling point, so don't risk them.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Sell the plane but keep the full schedule. Get each plane emptied, filled and flying again in about 10 minutes.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Muse's team sold the plane for a small gain and kept the schedule. To do that, the crews had to turn planes around in about 10 minutes instead of 25. It worked. Planes earn money only when they're flying, so quick turns cut the cost of each trip. Fast turnarounds stayed at the heart of Southwest's low costs for decades."
+    },
+    {
+      "year": "1972",
+      "title": "How do you fill empty seats?",
+      "context": "You've aimed at business travelers, who fly on weekdays. Your lower fares haven't drawn many more of them. But one oddity stands out: a cheap Friday night flight, run just to move a plane into position, keeps getting fuller with no advertising at all.",
+      "options": [
+        {
+          "text": "Use two simple prices: full fare at busy times, and very cheap seats on nights and weekends to attract people who'd normally drive.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Raise fares and add extras such as meals, to win business travelers from the big airlines.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Cut every fare on every flight to the Friday night price and make it up on volume.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Southwest set up two fares: \"Executive\" for busy times and \"Pleasure\" for nights and weekends. The cheap seats brought in people who wouldn't have flown otherwise. Planes flew more hours, with more people on each. From 1972 to 1973, passengers per trip rose 75%, while the operating cost per passenger fell 37%."
+    },
+    {
+      "year": "Feb 1973",
+      "title": "Braniff halves its price",
+      "context": "Braniff, a far bigger airline, starts a \"Get Acquainted\" sale: Dallas to Houston for $13, half the usual $26. That's your most important route. Braniff can afford to lose money there for months. You can't. Many of your passengers fly for work.",
+      "options": [
+        {
+          "text": "Hold your price at $26 and advertise your better schedule and service. Don't get dragged into a price war.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Match the $13 fare, but let anyone who pays the full $26 have a free bottle of premium liquor.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Drop out of the Houston route until the sale ends, and put your planes on San Antonio flights instead.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Muse ran an ad saying nobody would shoot Southwest out of the sky \"for a lousy $13.\" Passengers could pay $13, or pay $26 and get a free bottle. Plenty chose the bottle. For about two months, Southwest was reportedly the biggest distributor of Chivas, Crown Royal and Smirnoff in Texas. The airline survived the fare war."
+    }
+  ],
+  "epilogue": "Southwest made its first annual profit in 1973, about $175,000. It wouldn't have another losing year until the pandemic in 2020. By May 1976, it held 73% of the market on its four routes. Muse left in 1978 after a clash with the board, but his low-fare, fast-turnaround approach remained.",
+  "takeaways": {
+    "summary": "Muse sold a plane but kept the schedule with 10-minute turnarounds, filled quiet flights with cheap fares, then beat a rival's half-price sale with a free bottle of liquor.",
+    "outcome": "Southwest turned its first profit in 1973 and stayed profitable every year through 2019.",
+    "points": [
+      "A shortage can force you to find a better way of working.",
+      "Pay attention to odd successes you didn't plan; they show you hidden demand.",
+      "Against a richer rival, change the offer instead of just matching the price."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: History of Southwest Airlines",
+      "url": "https://en.wikipedia.org/wiki/History_of_Southwest_Airlines"
+    },
+    {
+      "title": "Wikipedia: Lamar Muse",
+      "url": "https://en.wikipedia.org/wiki/Lamar_Muse"
+    },
+    {
+      "title": "AviationPros: Love Triangle",
+      "url": "https://www.aviationpros.com/home/article/10386110/love-triangle"
+    },
+    {
+      "title": "FundingUniverse: Southwest Airlines Co. History",
+      "url": "https://www.fundinguniverse.com/company-histories/southwest-airlines-co-history/"
+    }
+  ]
+}

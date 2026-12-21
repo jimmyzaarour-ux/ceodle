@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-03",
+  "company": "Fujifilm",
+  "era": "2004–2008",
+  "role": "You're Shigetaka Komori, CEO of Fujifilm, the Japanese company known around the world for its green boxes of camera film.",
+  "brief": "Camera film made Fujifilm rich. In 2000, photo products brought in about 60% of sales and as much as 70% of profit. That was also the year world demand for film peaked. Now digital cameras are taking over and film sales are falling fast. Your great rival, Kodak, faces the same threat. You still have money and time, but not much of either to waste.",
+  "ticker": [
+    {
+      "value": "~60%",
+      "label": "of sales from photo products, 2000"
+    },
+    {
+      "value": "2000",
+      "label": "the year film demand peaked"
+    },
+    {
+      "value": "~70%",
+      "label": "of profit from photo products, 2000"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2004",
+      "title": "Your main product is dying",
+      "context": "Film sales are shrinking and won't come back. Your engineers know a lot about chemistry, very thin coatings and tiny particles. Film still brings in money for now, but the clock is ticking. You must set a plan for the next several years.",
+      "options": [
+        {
+          "text": "Put everything into digital cameras. Photos are your business, and people will always take pictures.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "List every technology the company has mastered, then launch a multi-year plan to cut film costs and use those skills in new fields.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Protect film. Lower prices and advertise hard to win Kodak's customers as the market shrinks.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Komori had the company's technologies reviewed, looking at what it knew instead of what it sold. In 2004 he launched VISION 75, a plan named for the company's 75th anniversary. It combined deep cuts, new businesses and tighter management. The skills behind film pointed to other uses, such as coated films for flat-screen displays and products for health care."
+    },
+    {
+      "year": "2006",
+      "title": "Film is falling faster than planned",
+      "context": "The film business was built for a much bigger market. It has too many factories and too many people. Japanese companies tend to avoid large job cuts, and film is the company's pride. But new businesses need money, and film is starting to drain it.",
+      "options": [
+        {
+          "text": "Cut hard now. Remove about 5,000 jobs, mostly in film, close plants, and put the savings into new businesses.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Shrink slowly. Let people retire and avoid job cuts, even if it takes many years.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell the whole film business and the Fujifilm photo brand to another company while they're still worth something.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "In 2006, Komori announced 5,000 job cuts, mainly in film. Plants closed, and the value of film equipment was written down. He moved some workers into growing areas and paid for retraining. The company kept making film, but on a smaller scale. Research money went to medicine and to films for LCD screens. By 2010, world film demand had fallen about 90% from its peak."
+    },
+    {
+      "year": "Feb 2008",
+      "title": "How far from film should you go?",
+      "context": "Fujifilm already makes medical imaging gear. In 2007 it even launched a skincare line, Astalift, using what it knew from film chemistry. Now you can buy control of Toyama Chemical, a Japanese drug maker, for up to about ¥155 billion ($1.45 billion). New drugs are slow, costly and often fail.",
+      "options": [
+        {
+          "text": "Stay close to home. Pass on drugs and use the money to grow in cameras, printers and photo paper.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Take a small stake and sign a research deal with Toyama, to learn about drugs before you commit.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Buy control of Toyama and make health care one of the company's main businesses.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Fujifilm bought a majority of Toyama in 2008. It gave the company skills in drug development and a list of drugs in progress, including the antiviral later sold as Avigan. Critics had doubted that a film company belonged in medicine or skincare. Over the years Fujifilm spent roughly $9 billion on about 40 companies, and later became a major contract maker of biologic drugs for other firms."
+    }
+  ],
+  "epilogue": "Kodak filed for bankruptcy in January 2012. Fujifilm is thriving. In the year to March 2026, it had about ¥3.36 trillion in sales. Health care alone brought in about ¥1.1 trillion, nearly a third of the total. It still sells instant cameras and film, and its imaging arm is highly profitable.",
+  "takeaways": {
+    "summary": "Komori faced the end of film early. He asked what the company knew how to do, cut the film business hard, and used the money and skills to move into health care and other fields.",
+    "outcome": "Health care now brings in nearly a third of Fujifilm's sales; rival Kodak went bankrupt in 2012.",
+    "points": [
+      "Define your business by what you know how to do, not just by what you sell.",
+      "Make painful cuts while you're still strong enough to invest in what's next.",
+      "Use the money from a fading business to build its replacement, not to prop it up."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fstoppers: Why Fujifilm Survived While Kodak Failed",
+      "url": "https://fstoppers.com/business/why-fujifilm-survived-digital-apocalypse-killed-kodak-904196"
+    },
+    {
+      "title": "Stratrix: Fujifilm Pivots Beyond Film",
+      "url": "https://www.stratrix.com/analysis/turning-points/fujifilm-pivot"
+    },
+    {
+      "title": "BioSpace/Reuters: Fujifilm Launches $1.45B Bid for Toyama Chemical",
+      "url": "https://www.biospace.com/article/releases/fujifilm-holdings-corporation-launches-1-45b-bid-for-toyama-chemical-company-"
+    }
+  ]
+}

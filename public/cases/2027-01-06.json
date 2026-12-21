@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-06",
+  "company": "Best Buy",
+  "era": "2012–2019",
+  "role": "You're Hubert Joly, the new CEO of Best Buy, America's biggest electronics chain. You've run a hotel and travel group, but never a store.",
+  "brief": "Best Buy is in trouble. Shoppers come in, try out a TV, then buy it cheaper on Amazon. The last CEO left after a scandal. The founder resigned as chairman and now wants to buy the company back. The share price has collapsed, and many experts expect Best Buy to go the way of its old rival Circuit City, which has already closed.",
+  "ticker": [
+    {
+      "value": "~$11",
+      "label": "share price at its low, 2012"
+    },
+    {
+      "value": "$8.8B",
+      "label": "founder's proposed buyout"
+    },
+    {
+      "value": "~2 years",
+      "label": "of falling same-store sales"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Late 2012",
+      "title": "Shoppers look here, then buy online",
+      "context": "People call it \"showrooming\": customers use your stores to test products, then order from Amazon for less. Your stores cost money to run, so matching online prices will hurt profit on each sale. Some analysts say a store chain can never match Amazon's costs. The holidays are coming.",
+      "options": [
+        {
+          "text": "Match the prices of Amazon and other big online sellers, and win on advice, speed and service instead.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep prices higher and make showrooming harder, by stocking models and codes that shoppers can't easily compare online.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Leave the price fight. Move toward expensive, high-end products that bring in more profit per sale.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Joly offered to match prices, including Amazon's, starting with the 2012 holidays. He then made it permanent. Once price was off the table, staff could focus on helping people buy on the spot. Some analysts feared it would wreck profits, but Best Buy said the hit was small. It found savings elsewhere, including hundreds of corporate jobs."
+    },
+    {
+      "year": "Feb 2013",
+      "title": "The founder's offer",
+      "context": "Founder Dick Schulze owns about a fifth of the shares. His plan to buy the whole company for up to $8.8 billion has stalled. Instead, private equity firms he brought in would invest money for a minority stake and seats on the board. The cash would help, but you'd have to issue new shares, leaving current owners with a smaller slice.",
+      "options": [
+        {
+          "text": "Take the money. A company in this much trouble can't be picky, and it would end the fight with the founder.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Reject the offer and cut all ties with Schulze, so that everyone knows who's in charge.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Turn down the investment as too costly for shareholders, but look for a way to bring the founder back on your side.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Best Buy turned the investment down, calling it excessive and dilutive for shareholders. Schulze's deadline passed with no bid. But the door stayed open: in March 2013, he came back as chairman emeritus, an honorary role, and two of his close allies joined the board. A fight that had hung over the company for months was over, and Joly could get on with the turnaround."
+    },
+    {
+      "year": "Spring 2013",
+      "title": "What are all these stores for?",
+      "context": "You have more than 1,000 big stores in the US. Many experts call them a burden in the age of online shopping. Brands such as Samsung, meanwhile, have few places of their own to show off their products. Your website also loses sales when its warehouses run out of stock.",
+      "options": [
+        {
+          "text": "Close a large share of the stores quickly and put the savings into the website.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Keep the stores and make them work harder: rent space to brands for mini-shops, and ship online orders from store shelves.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Fill the extra space with other goods, such as clothes, toys and groceries, to bring in more shoppers.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Joly called the stores a magnificent asset. In April 2013, Samsung said it would open mini-shops in about 1,400 Best Buy locations. Apple, Microsoft and others had their own spaces too. Stores also began shipping online orders, so they doubled as local warehouses. By late 2013 the share price had climbed from about $11 to over $40. Steady sales growth took longer, returning in 2014."
+    }
+  ],
+  "epilogue": "Joly declared the \"Renew Blue\" turnaround complete in 2017. Best Buy had cut well over $1 billion in costs, and same-store sales grew for five years in a row. By 2019, about 40% of online orders were picked up in stores. Joly handed over to Corie Barry that June, leaving behind a healthy company that many had written off.",
+  "takeaways": {
+    "summary": "Joly matched Amazon's prices, turned down costly outside money while making peace with the founder, and turned big stores from a burden into showrooms and mini-warehouses.",
+    "outcome": "Best Buy's shares went from about $11 in 2012 to over $40 a year later.",
+    "points": [
+      "Remove the customer's main reason to leave, then compete on what you do best.",
+      "You can turn down a bad deal and still keep the person who offered it on side.",
+      "Before you cut something, ask whether it could do a more useful job."
+    ]
+  },
+  "sources": [
+    {
+      "title": "CBS News Minnesota: New CEO Single-Handedly Turning Best Buy Around",
+      "url": "https://www.cbsnews.com/minnesota/news/new-ceo-single-handedly-turning-best-buy-around"
+    },
+    {
+      "title": "MPR News: Schulze's best falls short of buy, Best Buy financials impress",
+      "url": "https://www.mprnews.org/story/2013/03/01/schulzes-best-falls-short-of-buy-best-buy-financials-impress"
+    },
+    {
+      "title": "9to5Google: Samsung confirms 1,400 Experience Shops coming to Best Buy",
+      "url": "https://9to5google.com/2013/04/04/samsung-confirms-1400-samsung-experience-shops-coming-to-best-buy-locations-by-summer/"
+    },
+    {
+      "title": "Digiday: Best Buy's blueprint for surviving as a big-box retailer",
+      "url": "https://digiday.com/marketing/best-buys-blueprint-surviving-big-box-retailer-amazon-age"
+    }
+  ]
+}
