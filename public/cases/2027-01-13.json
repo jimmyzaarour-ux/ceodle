@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-13",
+  "company": "Gucci",
+  "era": "1999–2001",
+  "role": "You're Domenico De Sole, CEO of Gucci. With designer Tom Ford, you've taken the brand from near bankruptcy to one of the hottest names in fashion.",
+  "brief": "Gucci is on the stock market, and no single owner controls it. In January 1999 a friend at Louis Vuitton calls to say its parent, LVMH, has bought 5% of your shares. He calls it a friendly investment. Within weeks LVMH, run by Bernard Arnault, holds 34.4%. LVMH owns several of your rivals, and it hasn't offered to buy the rest.",
+  "ticker": [
+    {
+      "value": "34.4%",
+      "label": "of Gucci held by LVMH, late Jan 1999"
+    },
+    {
+      "value": "$22",
+      "label": "Gucci share price at its 1995 listing"
+    },
+    {
+      "value": "$70M",
+      "label": "Gucci ad budget in 1997, up from $6M"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Jan 1999",
+      "title": "A rival wants seats on your board",
+      "context": "You meet Arnault in Paris. He praises your team and says he doesn't want a fight. He asks for three seats on Gucci's board. That would let a direct rival see your plans. But he's your biggest shareholder, and a flat no could make him more aggressive.",
+      "options": [
+        {
+          "text": "Give him the three seats. It's better to have your biggest shareholder inside and friendly.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Offer two seats, but only if LVMH cuts its stake to 20% and promises to leave you independent.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Refuse any seats, and dare LVMH to make a full offer for the company.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "De Sole turned down the three seats and offered two with strict limits. Arnault said no and asked for a shareholder meeting to put his own person on the board. De Sole then said LVMH could buy the whole company for $85 a share, but Arnault didn't take it. Finally Gucci sent an agreement for LVMH to stop buying shares in return for board seats. It came back on the February 17 deadline, unsigned."
+    },
+    {
+      "year": "Feb 1999",
+      "title": "The agreement comes back blank",
+      "context": "You believe LVMH will keep buying until it controls Gucci without ever paying the other shareholders for it. Gucci is registered in the Netherlands, where the law may give you some unusual ways to defend yourself. LVMH would certainly sue.",
+      "options": [
+        {
+          "text": "Issue a huge block of new shares to an employee plan, so LVMH's share of the votes shrinks overnight.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Take it to the shareholders. Ask them to vote against LVMH's board candidate at the meeting.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Call LVMH and accept its terms before it buys any more shares.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Within a day, Gucci created an employee share plan and issued 37 million new shares. LVMH's stake dropped from 34.4% to about 20%. It was a drastic step, and LVMH went to court, calling it a legal trick. But it bought De Sole time to look for a friendly partner. A court later found the employee plan legal."
+    },
+    {
+      "year": "Mar 1999",
+      "title": "A new partner appears",
+      "context": "French businessman François Pinault, whose company PPR runs stores, offers about $3 billion for roughly 40% of Gucci. That's $75 a share. He'd also bring you the Yves Saint Laurent brand. Talks with LVMH are still going, and it could offer more for the whole company.",
+      "options": [
+        {
+          "text": "Hold out for a full LVMH bid. A higher price for everyone would be the simplest outcome.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Turn both down. The new employee shares are enough to keep Gucci independent.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Sell the stake to PPR, and use the money to build a group of luxury brands.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "De Sole chose PPR. LVMH then offered $81 and later $85 a share for all of Gucci. Gucci said no, and LVMH sued. A Dutch court let the PPR deal stand in May 1999. Gucci added Yves Saint Laurent, Bottega Veneta and Balenciaga. In September 2001 the sides settled, with PPR buying part of LVMH's stake at $94 a share. PPR agreed to offer the remaining shareholders $101.50 in 2004."
+    }
+  ],
+  "epilogue": "PPR owned almost all of Gucci by 2004. De Sole and Ford couldn't agree on new contracts, left that year, and later started the Tom Ford brand together. PPR became Kering, one of the world's biggest luxury groups. LVMH lost the fight but still made about $700 million on its Gucci shares.",
+  "takeaways": {
+    "summary": "De Sole refused to let a rival in cheaply, cut its voting power overnight, then brought in a friendly partner with cash to build a group of brands.",
+    "outcome": "Gucci stayed out of LVMH's hands, and shareholders were later offered $101.50 a share.",
+    "points": [
+      "Before giving a rival access, set terms that protect you if things turn sour.",
+      "A defensive move only buys time. Use it to find a lasting answer.",
+      "The highest price isn't always the best deal. Look at what the partner lets you do next."
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Fashion Law: The Battle for the Gucci Group, Part I",
+      "url": "https://www.thefashionlaw.com/the-battle-for-the-gucci-group-part-i/"
+    },
+    {
+      "title": "The Fashion Law: A \"Hostile Takeover\" & a \"Poison Pill\" (Part II)",
+      "url": "https://www.thefashionlaw.com/the-battle-for-the-gucci-group-a-hostile-takeover-and-a-poison-pill/"
+    },
+    {
+      "title": "The Fashion Law: The Ugly Legal Aftermath (Part III)",
+      "url": "https://www.thefashionlaw.com/the-battle-for-the-gucci-group-the-legal-aftermath/"
+    },
+    {
+      "title": "Wikipedia: Gucci",
+      "url": "https://en.wikipedia.org/wiki/Gucci"
+    }
+  ]
+}

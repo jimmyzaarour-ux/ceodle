@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-14",
+  "company": "Porsche",
+  "era": "1992–2009",
+  "role": "You're Wendelin Wiedeking, an engineer in charge of production at Porsche, the German sports car maker. In 1993, at about 40, you become its CEO.",
+  "brief": "Porsche is close to bankruptcy. A recession in the US, its biggest market, has crushed demand, and its models look dated. Cars take too long to build, and parts are stacked to the ceiling. Many expect a bigger carmaker to buy it. You want it to stay independent.",
+  "ticker": [
+    {
+      "value": "50,000",
+      "label": "Porsches sold in the peak year, 1986"
+    },
+    {
+      "value": "14,000",
+      "label": "sold in 1993"
+    },
+    {
+      "value": "120 hours",
+      "label": "to build one 911, 1992–93"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1992–1993",
+      "title": "Saving a proud company",
+      "context": "Porsche's engineers believe they build the best cars in the world. You've toured Japanese factories and seen how far behind you are on cost and waste. Money is running out, and the unions are strong. What do you do first?",
+      "options": [
+        {
+          "text": "Look for a larger carmaker to buy a stake. Porsche is too small to survive alone.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Bring in Japanese experts to rebuild how you work, cut a third of managers, and drop weak models.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Leave the factory alone and launch a four-door sedan quickly to bring in new buyers.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Wiedeking hired Japanese consultants. He took a saw to the factory's tall storage shelves himself, to show there would be no more piles of parts. He cut managers by 35% and dropped two unprofitable models. The hours needed to build a 911 fell from 120 to 60. A cheaper new sports car, the Boxster, shared many parts with the 911 and arrived in 1996. By 1998–99, pre-tax profit was $368 million."
+    },
+    {
+      "year": "Late 1990s",
+      "title": "What comes after sports cars?",
+      "context": "Porsche is healthy again, but it depends on two sports cars, which people stop buying when times are hard. You want a third model. Purists say Porsche should only make sports cars. Developing the new model will cost about $500 million.",
+      "options": [
+        {
+          "text": "Build an SUV, sharing the costly basic parts with Volkswagen, and pay for it from your own savings.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Stay with sports cars. Add more versions of the 911 and Boxster, and protect the brand.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Design an SUV entirely on your own and borrow the money, so nobody can say it isn't a real Porsche.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Porsche built the Cayenne SUV with Volkswagen, which sold its own version as the Touareg. Fans of the 911 were upset. But the Cayenne, launched in 2002, brought in a new kind of buyer, and Porsche made more than 276,000 of the first version. Sharing the work with Volkswagen kept the cost down for a small company."
+    },
+    {
+      "year": "Oct 2008",
+      "title": "Swallow Volkswagen?",
+      "context": "Since 2005 you've been buying shares in Volkswagen, a far bigger company. You now hold about 35%, enough for strong influence. Contracts tied to VW's share price have made you huge profits on paper. But a financial crisis is spreading, and car sales are falling.",
+      "options": [
+        {
+          "text": "Stop here. Keep your large stake, pay down debt, and protect Porsche's own business.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Offer to merge the two companies now, while you're strong enough to get good terms.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Go for 75% of Volkswagen, which would also give you access to its cash.",
+          "verdict": 0,
+          "ceo": true
+        }
+      ],
+      "reveal": "Porsche announced it was going for 75% and passed 50% in January 2009. But car sales were falling, and it couldn't carry the debt it had taken on. By July 2009 it owed more than €10 billion. Tax due on its paper profits made things worse. Porsche had to turn to Qatar for money and agree to join Volkswagen's group. Wiedeking left on July 23, 2009."
+    }
+  ],
+  "epilogue": "The hunter became the prey. Volkswagen bought 49.9% of Porsche's car business and took over the rest in 2012. The Porsche and Piëch families still came out well: their holding company has most of the votes in Volkswagen. The Porsche brand kept growing, and the Cayenne became one of its best-selling cars.",
+  "takeaways": {
+    "summary": "Wiedeking rescued Porsche by cutting waste, then widened its range with a shared SUV. But he borrowed heavily to take over a far bigger company just as a crisis hit.",
+    "outcome": "Porsche ran up more than €10 billion of debt, and Volkswagen ended up owning its car business.",
+    "points": [
+      "Learning from a rival takes humility, and it can save you years.",
+      "Share costs where customers won't notice, and spend where they will.",
+      "Success in your own business doesn't make a huge bet with borrowed money safe."
+    ]
+  },
+  "sources": [
+    {
+      "title": "IndustryWeek: Back In High Gear",
+      "url": "https://www.industryweek.com/leadership/companies-executives/article/21954759/back-in-high-gear"
+    },
+    {
+      "title": "CBS News: Wiedeking Leaves Big Shoes to Fill at Porsche",
+      "url": "https://www.cbsnews.com/news/wiedeking-leaves-big-shoes-to-fill-at-porsche"
+    },
+    {
+      "title": "Wikipedia: Porsche SE",
+      "url": "https://en.wikipedia.org/wiki/Porsche_SE"
+    },
+    {
+      "title": "Wikipedia: Porsche Cayenne",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+    }
+  ]
+}

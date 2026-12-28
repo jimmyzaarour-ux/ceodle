@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-12",
+  "company": "FedEx",
+  "era": "1973–1977",
+  "role": "You're Fred Smith, the 28-year-old founder of Federal Express. You served in Vietnam, and you've put about $4 million of family money into this idea.",
+  "brief": "Your plan is to fly small packages at night on your own jets. Every package goes to one sorting center in Memphis, then out again by morning, even if it's only going to the next state. Experts doubt it will work. Two research firms you hired say the demand is real. You need a whole network of cities running before the idea makes sense.",
+  "ticker": [
+    {
+      "value": "~$4M",
+      "label": "of Smith's family money invested"
+    },
+    {
+      "value": "1",
+      "label": "sorting center, in Memphis"
+    },
+    {
+      "value": "7,500 lb",
+      "label": "most each plane may carry by law"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Mar 1973",
+      "title": "Launch night: six packages",
+      "context": "After two years of planning, you run your first night of flights. Six jets bring in just six packages. Investors are watching, and you're paying for planes, pilots and drivers whether or not anyone uses them.",
+      "options": [
+        {
+          "text": "Pause for a few weeks, rework your network of cities, then hold a proper launch.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Keep flying the same routes and spend on advertising. Customers just haven't heard of you yet.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Drop the idea of your own network, and rent out your jets to companies with urgent cargo.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Smith treated the March night as a trial and set a new start date. His team redrew the network. On April 17, 1973, Federal Express launched again with 14 jets serving 25 cities. By most accounts it carried 186 packages that night. That was still a poor result, but each added city made the service useful to more people. By the end of the year it reached more than 50 cities."
+    },
+    {
+      "year": "Mid-1974",
+      "title": "Losing $1 million a month",
+      "context": "An oil crisis has sent fuel prices soaring. Packages are growing, but costs are growing faster. You need more cash soon. Your investors are unhappy, and those still willing to help want high interest and a large slice of the company.",
+      "options": [
+        {
+          "text": "Cut back to the ten busiest cities until you make money, then grow again.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Sell to a bigger air freight company that can afford the losses.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Accept the harsh terms, keep the full network, and work on making the name known.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Smith took about $11 million on harsh terms, giving up a lot of company stock. He kept the network whole, because its value came from reaching many cities. A new marketing chief aimed ads at office workers instead of shipping departments. By early 1975 the center was handling more than 12,000 packages a night, and the company had its first profitable months that year. It had lost about $29 million in its first 26 months."
+    },
+    {
+      "year": "1975–1977",
+      "title": "The law keeps your planes small",
+      "context": "You're now making money, but your small jets are full on busy routes. Federal rules limit the weight your planes can carry. You ask the regulator for an exception, and it says no. Passenger airlines and freight companies want the rule to stay.",
+      "options": [
+        {
+          "text": "Buy more small jets and fly several to the same city each night. It's costly, but it's allowed.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Go to Congress. Bring lawmakers to Memphis, show them how it works, and push to change the law.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Stop adding customers and raise prices until demand fits the planes you have.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Smith took his case to Congress. The first try failed in 1976, but he kept going, and dozens of lawmakers visited Memphis to see the operation. In November 1977 President Carter signed a law that let cargo airlines fly larger planes. Within weeks the company bought seven Boeing 727s, each able to carry several times as much as its old jets. By spring 1978 it was moving more than 35,000 packages a night."
+    }
+  ],
+  "epilogue": "Federal Express sold shares to the public in 1978. In 1983 it became the first American company to reach $1 billion in yearly sales within ten years of starting, without buying other companies. It later shortened its name to FedEx and grew into one of the world's largest delivery companies. Smith died in June 2025, aged 80.",
+  "takeaways": {
+    "summary": "Smith relaunched after a dismal first night, paid a high price to keep his whole network alive, then changed the law that was holding it back.",
+    "outcome": "Federal Express reached $1 billion in yearly sales within ten years of starting.",
+    "points": [
+      "Treat a bad first try as a test. Change the plan, then go again.",
+      "Know which part of your idea can't be cut without breaking the rest.",
+      "If a rule blocks you, making the case to change it can be worth the slow work."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Memphis Magazine: Federal Express – The Million-Dollar Dream Machine",
+      "url": "https://memphismagazine.com/features/fred-smith-dream-machine/"
+    },
+    {
+      "title": "EBSCO: Federal Express Begins Operations",
+      "url": "https://ebsco.com/research-starters/history/federal-express-begins-operations"
+    },
+    {
+      "title": "Washington Post (1981) via Kellogg School: Overnight Success",
+      "url": "https://www.kellogg.northwestern.edu/faculty/matsa/441/articles/Federal%20Express.htm"
+    },
+    {
+      "title": "Encyclopedia.com: Fred Smith",
+      "url": "https://www.encyclopedia.com/people/social-sciences-and-law/business-leaders/fred-smith"
+    }
+  ]
+}

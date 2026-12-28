@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-08",
+  "company": "Instagram",
+  "era": "2010–2012",
+  "role": "You're Kevin Systrom, co-founder and CEO of a tiny San Francisco startup. Your app is called Burbn. You haven't launched Instagram yet.",
+  "brief": "Burbn lets people check in to places, share plans with friends, earn points and post photos. You've raised about $500,000 and brought in a co-founder, Mike Krieger. But the app has few users beyond your friends, and Foursquare, Facebook and Twitter already do much of what it does. Even one of your own investors seems unsure what it's for.",
+  "ticker": [
+    {
+      "value": "~$500K",
+      "label": "seed money raised for Burbn"
+    },
+    {
+      "value": "2",
+      "label": "co-founders"
+    },
+    {
+      "value": "Dozens",
+      "label": "of early users, mostly friends"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "2010",
+      "title": "Too many features",
+      "context": "You list what people like most about Burbn: sharing plans, winning prizes and posting photos. Phone photos look poor and load slowly, but phone cameras are getting better. Mike has only just joined full time, and starting over would be a big risk for you both.",
+      "options": [
+        {
+          "text": "Keep Burbn whole, but polish it. A proper iPhone version could finally win people over from the bigger check-in apps.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Test two or three small apps at once, one for each feature people like, and see which one catches on.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Drop almost everything and build a new app that only does photos, with quick posting and filters to make them look good.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Systrom and Krieger started again with photos only. They built the new app in about eight weeks. Filters made weak phone photos look good, and small square images loaded quickly. Users could also post to Facebook and Twitter, which spread the word for free. Instagram launched on October 6, 2010. About 25,000 people used it on the first day, and it passed one million users by December."
+    },
+    {
+      "year": "2011",
+      "title": "Users want a share button",
+      "context": "Instagram has millions of users and only a handful of staff. People keep asking for a button to repost other people's photos, like Twitter's retweet. It would help posts spread and could speed up growth. Mike has already built a version of it.",
+      "options": [
+        {
+          "text": "Hold it back. People follow someone to see that person's own photos, and reposts would change what the app feels like.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Release it. Your users are asking for it, and faster growth matters most while bigger rivals are watching.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Try it with a small group of users first, then decide from how they behave.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "They didn't release it. Reposts might have brought faster growth, but the founders believed people followed an account to see what that person saw and made. Growth didn't suffer: Instagram passed 10 million users by September 2011 and reached about 30 million in 2012. Keeping the app simple also helped a very small team keep up."
+    },
+    {
+      "year": "Apr 2012",
+      "title": "A call from Mark Zuckerberg",
+      "context": "You're about to sign a $50 million funding round that values Instagram at $500 million. Then Facebook's CEO offers about double that value to buy the whole company. He promises you can keep running it separately. You have just 13 employees.",
+      "options": [
+        {
+          "text": "Sign the funding round and stay independent. You're growing fast, and the company could be worth far more later.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Sell to Facebook for about $1 billion in cash and stock, with a promise that Instagram will run as its own company.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Turn both down. Start charging users and selling ads now, so you never need outside money.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Systrom sold for $1 billion in cash and stock. Instagram got Facebook's computing power and business know-how, and the founders kept running it. In hindsight the price looks low, so staying independent was a fair choice too. But Instagram had 13 people and a huge rival worried about mobile. The final value was also lower than announced, because part was paid in Facebook shares that then fell."
+    }
+  ],
+  "epilogue": "Instagram became one of the most successful purchases in tech history. By September 2025 it had 3 billion users, and it now brings Facebook's parent company, Meta, billions of dollars a year. Systrom and Krieger kept running it for six years, then left in 2018.",
+  "takeaways": {
+    "summary": "Systrom cut a cluttered app down to its one useful feature, kept it simple even when users asked for more, then sold to a giant that could help it grow.",
+    "outcome": "Facebook paid $1 billion for a 13-person company that later passed 3 billion users.",
+    "points": [
+      "If people can't tell what your product is for, remove things before you add more.",
+      "Requests tell you what users want today. Check them against why people came to you.",
+      "Judge an offer by what the buyer can add and what you'd risk alone, not only by price."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Commoncog: Instagram – The Bigger Picture",
+      "url": "https://commoncog.com/case/instagram-the-bigger-picture/"
+    },
+    {
+      "title": "The Next Web: Instagram – a brief history",
+      "url": "https://thenextweb.com/news/instagram-a-brief-history"
+    },
+    {
+      "title": "Wikipedia: Kevin Systrom",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Systrom"
+    }
+  ]
+}

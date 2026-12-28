@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-11",
+  "company": "Target Canada",
+  "era": "2011–2015",
+  "role": "You're the CEO of Target, the big US discount chain. You start as Gregg Steinhafel. For the last decision, you're Brian Cornell, who took over in August 2014.",
+  "brief": "Target has nearly 1,800 stores in the US and none abroad. Canada looks like the natural first step: it's next door, and many Canadians already cross the border to shop with you. Now Zellers, a fading Canadian discount chain, is willing to give up the leases on up to 220 of its stores.",
+  "ticker": [
+    {
+      "value": "~1,800",
+      "label": "Target stores in the US"
+    },
+    {
+      "value": "0",
+      "label": "Target stores outside the US"
+    },
+    {
+      "value": "220",
+      "label": "Zellers store leases on offer"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Jan 2011",
+      "title": "How to enter Canada",
+      "context": "The Zellers leases would put you across the whole country almost at once. But many of those stores are run down, poorly laid out for Target, or in the wrong areas. You've also looked at growing one province at a time, which would take years.",
+      "options": [
+        {
+          "text": "Buy the leases for about C$1.8 billion and open across the country in one big push.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Start with one province. Open a few stores, learn what works, then expand.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Take only the few dozen best Zellers sites, and open them over several years.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Target agreed to pay C$1.825 billion and planned to open 124 stores in 2013. It expected to make a profit within about a year. Many saw it as a brilliant shortcut. But Target now had to build new warehouses, computer systems and a team in about two years, and many of the stores were a poor fit. It was also paying for buildings that earned nothing until they opened."
+    },
+    {
+      "year": "Early 2013",
+      "title": "The systems aren't ready",
+      "context": "The first stores are due to open in March. But product details in your new computer system are full of errors, and goods are getting stuck in the warehouses. Every month of delay means more rent on empty stores, and shoppers have been promised a 2013 opening.",
+      "options": [
+        {
+          "text": "Open a few test stores on time, and hold back all the rest until the shelves stay full.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Push every opening back by six months, and use the time to fix the systems.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Keep to the plan. Open on schedule and fix the problems as you go.",
+          "verdict": 0,
+          "ceo": true
+        }
+      ],
+      "reveal": "Target kept to its schedule. Three stores opened on March 5, 2013, and 124 were open by the end of the year. Warehouses filled up because barcodes and box sizes often didn't match the computer. Shoppers found empty shelves and prices above those in Target's US stores. Many didn't come back. The Canadian business lost $941 million, before interest and tax, in its first year."
+    },
+    {
+      "year": "Jan 2015",
+      "title": "Fix it or leave?",
+      "context": "You're Brian Cornell now. Target has 133 stores in Canada and has lost about $2 billion there. You hoped for a big improvement over Christmas, but it didn't come. Even on a hopeful forecast, Canada won't make a profit until at least 2021. The US stores need money too.",
+      "options": [
+        {
+          "text": "Close about half the stores, keep the best ones, and give the team two more years.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Close all 133 stores, take the loss, and put the money and attention into the US.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Stay the course. You've already spent billions, and the supply problems are starting to ease.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Cornell closed everything. Target Canada went into court protection in January 2015, and the last stores shut by April 12. About 17,600 people lost their jobs, and Target took a $5.4 billion charge. It was painful, but it ended losses that were growing every day and let the company focus on its US stores, where sales were starting to improve."
+    }
+  ],
+  "epilogue": "Target's first move abroad lasted about two years and is now a common example of how not to enter a new country. Some of its stores became Walmarts. The Canadian business lost about $2.1 billion over its life.",
+  "takeaways": {
+    "summary": "Target bought its way into a whole country at once, opened before its systems worked, then closed everything when the numbers showed no way back.",
+    "outcome": "All 133 Canadian stores closed within about two years, and Target took a $5.4 billion charge.",
+    "points": [
+      "Try a new market on a small scale before you commit to all of it.",
+      "A deadline that costs money to miss can cost far more to meet unprepared.",
+      "Judge what to do next by future returns, not by what you've already spent."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Reuters via Yahoo Finance: Target Canada's supply chain gridlock",
+      "url": "https://ca.finance.yahoo.com/news/exclusive-target-canadas-supply-chain-052647551.html"
+    },
+    {
+      "title": "Fortune: Why Target Canada failed (2015)",
+      "url": "https://fortune.com/2015/01/15/target-canada-fail/"
+    },
+    {
+      "title": "MPR News: The downfall of Target Canada",
+      "url": "https://mprnews.org/story/2016/01/29/target-canada-failure"
+    },
+    {
+      "title": "Wikipedia: Target Canada",
+      "url": "https://en.wikipedia.org/wiki/Target_Canada"
+    }
+  ]
+}

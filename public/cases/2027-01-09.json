@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-09",
+  "company": "Schlitz",
+  "era": "1970–1976",
+  "role": "You're Robert Uihlein Jr., president and chairman of the Joseph Schlitz Brewing Company in Milwaukee. Your family has run it for about a century.",
+  "brief": "Schlitz was once America's best-selling beer. Budweiser took the lead for good in 1957, and you're now number two. Demand is growing, but Budweiser is pulling further ahead. If you can't sell more beer than your rival, you'd like to at least be more profitable. Your family owns most of the company and wants its dividends.",
+  "ticker": [
+    {
+      "value": "No. 2",
+      "label": "US brewer, behind Anheuser-Busch"
+    },
+    {
+      "value": "1957",
+      "label": "year Budweiser took the lead for good"
+    },
+    {
+      "value": "~100 years",
+      "label": "of Uihlein family control"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "Early 1970s",
+      "title": "Beat Budweiser on cost?",
+      "context": "Your brewers have a method that makes beer much faster, so each brewery can produce more. You could also replace some of the barley malt with corn syrup, and use cheaper hop pellets. Each change would be small. You think drinkers won't notice any single step.",
+      "options": [
+        {
+          "text": "Protect the recipe. Accept lower profits for now, and spend on advertising and new breweries to close the gap.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Make the changes one step at a time. Faster brewing and cheaper ingredients will lift profits without upsetting anyone.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Keep the main beer as it is, and use the cheaper methods only for your low-priced brand, Old Milwaukee.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Uihlein changed the beer in small steps. At first it worked: by 1973 Schlitz said it had the most efficient breweries in the world, and profits were strong. But the small steps added up to a big change in taste, and rivals said the beer was sold too young. There was a warning in Hawaii, where Schlitz changed how it made the local beer Primo. Primo's share there fell from about 70% in 1971 to 20% in 1975."
+    },
+    {
+      "year": "1976",
+      "title": "An ingredient you'd rather not list",
+      "context": "Because the beer is aged for less time, you add silica gel to stop it turning cloudy when chilled. Now you fear the government will make brewers list every ingredient. Budweiser, which sells itself as all natural, would surely point to yours.",
+      "options": [
+        {
+          "text": "Switch to a different additive that gets filtered out before bottling, so it wouldn't need to go on the label.",
+          "verdict": 0,
+          "ceo": true
+        },
+        {
+          "text": "Go back to longer aging, so the beer clears by itself. It costs more, but there would be nothing to hide.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Keep the silica gel and get ahead of the story by explaining what it does and that it's safe.",
+          "verdict": 1,
+          "ceo": false
+        }
+      ],
+      "reveal": "Schlitz switched to an additive called Chillgarde. Its brewers didn't know it would react with another ingredient, the one that kept the foam firm. Inside bottles and cans, the mix produced small white flakes. In the worst cases it looked like mucus. A change made to avoid an awkward label had damaged the beer itself."
+    },
+    {
+      "year": "Mid-1976",
+      "title": "Flakes in the beer",
+      "context": "Drinkers are finding white bits in their Schlitz and complaining. The flakes aren't harmful, and not every bottle shows them. A recall would be costly and embarrassing, and it would tell the whole country that something is wrong.",
+      "options": [
+        {
+          "text": "Recall the affected beer at once, say what went wrong, and announce a return to the old recipe.",
+          "verdict": 2,
+          "ceo": false
+        },
+        {
+          "text": "Quietly swap the affected beer in shops for fresh stock, and fix the formula without a public statement.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Hold off. The beer is safe, and most of it won't be stored cold enough to show the problem.",
+          "verdict": 0,
+          "ceo": true
+        }
+      ],
+      "reveal": "Schlitz kept quiet for months while complaints grew and sales slipped. It then removed the foam ingredient, which stopped the flakes but made the beer go flat quickly. In the end it recalled about 10 million bottles and cans, at a cost of about $1.4 million. The damage to its name cost far more. Uihlein died later in 1976, and new managers took over a brand in trouble."
+    }
+  ],
+  "epilogue": "A 1977 ad campaign meant to be funny came across as threatening, and was pulled after 10 weeks. A new boss, a former Budweiser brewmaster, improved the beer, but drinkers didn't come back. By 1980 sales were about 40% below their 1976 peak. Schlitz closed its Milwaukee brewery in 1981 and was sold to Stroh, a rival, in 1982.",
+  "takeaways": {
+    "summary": "Uihlein cheapened the beer in small steps, changed an additive to avoid an awkward label, then stayed quiet when it went wrong. Each choice protected profits and used up trust.",
+    "outcome": "Sales fell about 40% from 1976 to 1980, and Schlitz was sold to a rival in 1982.",
+    "points": [
+      "Compare today's product with the original, not just with last year's version.",
+      "If you'd be embarrassed to explain something, fix it instead of hiding it.",
+      "When customers find a problem, act fast. Silence costs more than the repair."
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Beer Connoisseur: How Milwaukee's Famous Beer Became Infamous",
+      "url": "https://beerconnoisseur.com/?p=4573"
+    },
+    {
+      "title": "VinePair: Molson Coors and the Long Shadow of the 'Schlitz Mistake'",
+      "url": "https://vinepair.com/articles/hop-take-extended-shelf-life-miller-lite-the-schlitz-mistake/"
+    },
+    {
+      "title": "Time: Battling Brewer (1981)",
+      "url": "https://time.com/archive/6700585/battling-brewer/"
+    },
+    {
+      "title": "Wikipedia: Joseph Schlitz Brewing Company",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Schlitz_Brewing_Company"
+    }
+  ]
+}

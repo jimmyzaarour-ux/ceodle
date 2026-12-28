@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-10",
+  "company": "Haier",
+  "era": "1984–2002",
+  "role": "You're Zhang Ruimin, a city official in Qingdao, China. In 1984 you're put in charge of a failing refrigerator factory that will later be called Haier.",
+  "brief": "The factory is deep in debt and struggles to pay its 600 workers. It rarely makes more than 80 refrigerators a month. Workers have little reason to care about quality. You've borrowed from nearby farming villages to cover some wages, and a German company, Liebherr, has agreed to supply modern technology.",
+  "ticker": [
+    {
+      "value": "~600",
+      "label": "workers, many owed wages"
+    },
+    {
+      "value": "80",
+      "label": "refrigerators in a good month"
+    },
+    {
+      "value": "¥1.4M+",
+      "label": "factory debt, early 1980s"
+    }
+  ],
+  "decisions": [
+    {
+      "year": "1985",
+      "title": "76 bad refrigerators",
+      "context": "A customer brings back a faulty refrigerator. You check the stock of about 400 and find 76 with defects. Refrigerators are still a rare luxury in China, so even faulty ones would sell. The factory badly needs the cash.",
+      "options": [
+        {
+          "text": "Have the workers who made them smash all 76 with sledgehammers, in front of everyone.",
+          "verdict": 2,
+          "ceo": true
+        },
+        {
+          "text": "Sell them cheaply as seconds, clearly marked. Use the money to pay wages and buy better parts.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Pay the workers a bonus for output first. Quality will follow once the factory is making money.",
+          "verdict": 0,
+          "ceo": false
+        }
+      ],
+      "reveal": "Zhang had the refrigerators smashed. He said that selling them would continue the mistakes that had nearly bankrupted the factory. Strict new quality rules followed, along with the German equipment. The factory made a profit by 1986, and in 1988 it won China's national gold medal for refrigerator quality. One of the sledgehammers is now on display at the company."
+    },
+    {
+      "year": "1995",
+      "title": "Take over a failing neighbor?",
+      "context": "You now lead a respected brand, but you mostly make refrigerators, freezers and air conditioners. The city wants you to take over Red Star, a local washing machine maker. It has lost more than ¥100 million and can't pay its debts.",
+      "options": [
+        {
+          "text": "Say no. Its debts and habits could drag you down, and you can build your own washing machine line slowly.",
+          "verdict": 1,
+          "ceo": false
+        },
+        {
+          "text": "Take it, but leave its managers alone. They know washing machines, and you don't.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Take it over, and bring in Haier's own management style and quality rules.",
+          "verdict": 2,
+          "ceo": true
+        }
+      ],
+      "reveal": "Haier took over Red Star and set about changing how it worked, using the same focus on quality that had fixed the refrigerator plant. It used this approach again and again, buying seven companies between 1995 and 1997. By 1998 Haier had nearly 36% of China's washing machine sales, as well as about 40% of its refrigerator sales."
+    },
+    {
+      "year": "1999",
+      "title": "How to win in America",
+      "context": "In the US, Haier does well with small refrigerators for dorm rooms and hotels, and with electric wine coolers. Full-size refrigerators are a much bigger market, but GE, Whirlpool, Frigidaire and Maytag control it. Few Americans know your name.",
+      "options": [
+        {
+          "text": "Compete on price. Ship full-size refrigerators from China and sell them for much less than the American brands.",
+          "verdict": 0,
+          "ceo": false
+        },
+        {
+          "text": "Build a $30 million factory in South Carolina and make full-size refrigerators under the Haier name.",
+          "verdict": 1,
+          "ceo": true
+        },
+        {
+          "text": "Stick to the small products you win with, and wait for a chance to buy a well-known American brand.",
+          "verdict": 2,
+          "ceo": false
+        }
+      ],
+      "reveal": "Zhang built the plant in Camden, South Carolina. It showed Haier was serious, but progress was slow. US sales passed $200 million by 2002, still a small part of the company's $7 billion total and far from its goal of $1 billion by the middle of the decade. Haier only became a major force in American kitchens in 2016, when it bought GE's appliance business and the right to use the GE name for 40 years."
+    }
+  ],
+  "epilogue": "Haier ranked first in the world for sales of large home appliances every year from 2009 to 2018. Besides GE Appliances, it bought Fisher & Paykel in New Zealand and Sanyo's appliance business in Japan and Southeast Asia. Zhang stepped down in 2021, after 37 years. The group had reported more than ¥300 billion in sales for 2020.",
+  "takeaways": {
+    "summary": "Zhang fixed quality first, used the same rules to repair other weak companies, then took on America by building his own factory. The first two worked quickly. The third took far longer.",
+    "outcome": "A nearly bankrupt factory became the world's top seller of large home appliances.",
+    "points": [
+      "A visible sacrifice shows what you stand for better than any speech.",
+      "Get one place working well, then use the same method to fix the next.",
+      "Being good at making something doesn't make you known. Trust in a new market takes years or a big purchase."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Encyclopedia.com: Haier Group Corporation",
+      "url": "https://encyclopedia.com/books/politics-and-business-magazines/haier-group-corporation"
+    },
+    {
+      "title": "The Irish Times: How Haier morphed from tiny operation into global corporation",
+      "url": "https://www.irishtimes.com/business/innovation/how-haier-morphed-from-tiny-operation-into-global-corporation-1.4103357"
+    },
+    {
+      "title": "Wikipedia: Zhang Ruimin",
+      "url": "https://en.wikipedia.org/wiki/Zhang_Ruimin"
+    },
+    {
+      "title": "Wikipedia: GE Appliances",
+      "url": "https://en.wikipedia.org/wiki/GE_Appliances"
+    }
+  ]
+}
